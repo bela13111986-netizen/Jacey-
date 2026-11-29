@@ -7,11 +7,11 @@
 ## Образы (от Беллы)
 - JACEY: длинное красное пальто-букле оверсайз, белая пушистая меховая сумка с золотыми ручками-цепочкой. Без очков.
 - ПАЛЬТО «как у Дэвида» (сам Дэвид в ролике не появляется): длинное шоколадное шерстяное пальто с большим рыжевато-коричневым меховым воротником и меховой отделкой бортов, белая водолазка в рубчик, чёрные брюки, чёрные лоферы.
-- ЕГО «ДВОЙНИК» (незнакомец): со спины = Дэвид (те же тёмные кудри, то же пальто), лицо другое.
+- НЕЗНАКОМЕЦ (фото кудрявого брюнета со щетиной): в пальто с меховым воротником; Jacey со спины принимает его за Дэвида.
 - ДЕВУШКА (фото шатенки с кудрями): бежевая шубка из лисы с тонким чёрным поясом, широкие синие джинсы, коричневые кожаные сапоги на каблуке, кремовые перчатки с меховыми манжетами, коричневая сумка под крокодила.
 
 ## Порядок референсов в Seedance
-@Image1 Jacey в красном пальто (Soul) · @Image2 пальто (образ «как у Дэвида») · @Image3 незнакомец (Soul) · @Image4 фото девушки · @Image5 образ девушки (коллаж) · @Image6 улица (Soul)
+@Image1 Jacey в красном пальто (Soul) · @Image2 пальто (образ «как у Дэвида») · @Image3 незнакомец (фото кудрявого брюнета от Беллы) · @Image4 фото девушки · @Image5 образ девушки (коллаж) · @Image6 улица (Soul)
 Фото самого Дэвида НЕ прикрепляем — Дэвида в ролике нет, она обозналась.
 
 ---
@@ -26,12 +26,8 @@ Standing on a snowy Fifth Avenue sidewalk in Manhattan on a December afternoon, 
 Medium shot from the knees up, three-quarter angle, 50mm lens, eye level. Soft overcast winter daylight, cool neutral tones, the red coat the only saturated color, fine 35mm film grain, gentle halation, natural skin texture, no HDR. One woman only. Vertical 9:16.
 ```
 
-### @Image3 — НЕЗНАКОМЕЦ (двойник Дэвида со спины)
-```
-Candid film still from an early-1990s American romantic comedy shot on 35mm. A completely ordinary-looking man of about 45: thick dark-brown curly hair worn the same length and shape as a fashionable young man's, but an unmistakably different face — round, soft, clean-shaven with a double chin, small tired eyes behind thin wire-rimmed glasses, ruddy cheeks, a friendly bewildered expression.
-He wears a long chocolate-brown wool overcoat with a large fluffy tawny-brown fur collar and fur-trimmed front edges, a white ribbed turtleneck, black trousers and black loafers.
-Standing on a snowy Fifth Avenue sidewalk in front of a boutique window glowing warm amber with pine garland and small white lights. Medium shot, three-quarter angle, 50mm lens, soft overcast winter daylight, fine 35mm grain, gentle halation, natural skin texture. One man only. Vertical 9:16.
-```
+### @Image3 — НЕЗНАКОМЕЦ
+Фото кудрявого брюнета со щетиной (от Беллы, Pinterest) — использовать как есть, Soul не нужен.
 
 ### @Image6 — FIFTH AVENUE
 ```
@@ -48,8 +44,8 @@ An early-1990s American romantic comedy, photorealistic live action, shot on 35m
 
 REFERENCES / IDENTITY LOCK
 @Image1 — JACEY: use the EXACT woman from the reference. Preserve her exact face, facial proportions, nose, very full lips, eyes, eyebrows, skin texture and hair exactly as in the reference — do not alter, beautify, slim or age her. LIP LOCK: full natural lip volume, no lip thinning. Long oversized cherry-red bouclé coat, small fluffy white fur handbag with gold chain handles on her left forearm. No sunglasses. Same outfit in every shot.
-@Image2 — THE COAT: the exact long chocolate-brown wool overcoat with the large tawny fur collar and fur-trimmed edges, white turtleneck, black trousers, black loafers — exactly what Jacey's boyfriend David wears. The stranger wears this identical outfit and has thick dark-brown curly hair, so from behind he looks exactly like David. David himself never appears.
-@Image3 — THE STRANGER: when the man turns around, his face is THIS man's face: round, clean-shaven, wire-rimmed glasses, about 45 — clearly NOT David.
+@Image2 — THE COAT: the exact long chocolate-brown wool overcoat with the large tawny fur collar and fur-trimmed edges, white turtleneck, black trousers, black loafers — exactly what Jacey's boyfriend David wears. The stranger wears this identical outfit and has thick dark-brown curly hair, so from behind Jacey takes him for her boyfriend David. David himself never appears.
+@Image3 — THE STRANGER: preserve this exact man's face — thick dark-brown curly hair, brown eyes, short beard stubble and mustache. He wears the coat from @Image2. He is a stranger Jacey has never seen; she only mistook his back for David's.
 @Image4 — THE BRUNETTE: the exact curly-haired brunette's face and voluminous chestnut curls.
 @Image5 — HER OUTFIT: belted beige fox-fur jacket, wide blue jeans, brown heeled leather boots, cream gloves with fur cuffs, brown croc-effect handbag.
 @Image6 — LOCATION: the exact snowy Fifth Avenue sidewalk, glowing amber boutique window with garland and lights, iron street lamp, snowy balustrade, packed snow along the curb, yellow taxis.
@@ -62,8 +58,8 @@ TIMELINE
 0:00–0:02.5 — CAMERA: medium close-up of Jacey, 85mm, eye level, snow drifting across the frame, a yellow taxi passing softly behind her. ACTION: she is walking, then stops dead; her eyes lock onto something off-screen right. Her face freezes: disbelief → hurt.
 0:02.5–0:04.5 — CAMERA: her POV, 50mm, slight handheld. ACTION: in front of the glowing boutique, a man seen ONLY FROM BEHIND — dark curls and the chocolate fur-collar coat exactly like David's — kisses the curly brunette in the beige fur jacket, his hand on her cheek. His face is completely hidden. To Jacey it is unmistakably David.
 0:04.5–0:07 — CAMERA: medium shot of Jacey, 50mm. ACTION: her jaw tightens, eyes fill with anger. Without looking away, she slides the white fur bag up to her elbow, bends to the snow pile, scoops snow with both hands, packs a tight snowball in two quick presses, straightens and throws it hard toward the couple, overarm, hair and red coat swinging with the movement.
-0:07–0:09 — CAMERA: medium-wide on the couple, 50mm, the snowball entering from screen-left. ACTION: at that exact moment the couple breaks the kiss and BOTH turn toward the sound of her steps — and the snowball smashes square into the man's FACE. A burst of white powder; snow on his glasses, cheeks and fur collar, flecks on the brunette's fur. He staggers half a step. His face is now clearly visible: round, clean-shaven, wire-rimmed glasses, about 45 — NOT David, a complete stranger.
-0:09–0:11 — CAMERA: medium close-up of the stranger, 65mm. ACTION: he pulls off his snowy glasses and wipes his eyes with the back of his hand, stunned; the brunette gapes beside him. STRANGER (offended, out of breath, New York accent): "What was that for?!"
+0:07–0:09 — CAMERA: medium-wide on the couple, 50mm, the snowball entering from screen-left. ACTION: at that exact moment the couple breaks the kiss and BOTH turn toward the sound of her steps — and the snowball smashes square into the man's FACE. A burst of white powder; snow in his stubble, eyebrows, curls and fur collar, flecks on the brunette's fur. He staggers half a step. His face is now clearly visible: the stranger from @Image3 — NOT David.
+0:09–0:11 — CAMERA: medium close-up of the stranger, 65mm. ACTION: he wipes snow from his eyes and stubble with the back of his hand, stunned; the brunette gapes beside him. STRANGER (offended, out of breath, New York accent): "What was that for?!"
 0:11–0:13.5 — CAMERA: close-up of Jacey, 85mm, locked off. ACTION: she sees his face. The recognition that it is NOT David hits her: eyes widen, both hands fly to her mouth, a sharp horrified inhale. Then she lowers her hands. JACEY (mortified, fast, sincere): "I'm sorry, I'm sorry! I mixed you up — I thought you were someone else!"
 0:13.5–0:15 — CAMERA: same close-up, very slow push-in. ACTION: she presses her lips together, cheeks burning, gives one tiny apologetic wince and pulls the red collar up toward her chin, wishing she could disappear. END ON HER MORTIFIED FACE.
 
