@@ -50,7 +50,7 @@ Copy the film look of image 2: early-1990s 35mm movie still, soft overcast late-
 
 ```
 WRONG GUY — 13 SECONDS — VERTICAL 9:16 — 24 FPS
-A shot-for-shot remake of a scene from an early-1990s American romantic comedy, photorealistic live action, shot on 35mm on a snowy street in December. Same shots, same camera, same blocking, same pacing as the original; only the ending is new. Jacey sees a man kissing a curly-haired brunette in front of a glowing mansion porch and is certain it is her boyfriend David — same dark curls, same chocolate fur-collar coat. She throws a snowball. It hits the man square in the face at the exact moment the couple turns around — and he is a complete stranger. She apologizes and dies of embarrassment.
+A shot-for-shot remake of a scene from an early-1990s American romantic comedy, photorealistic live action, shot on 35mm on a snowy street in December. Same shots, same camera, same blocking, same pacing as the original; only the ending is new. Jacey sees a man kissing a curly-haired brunette in front of a glowing mansion porch and is certain it is her boyfriend David — same dark curls, same chocolate fur-collar coat. She throws a snowball. It smashes into BOTH of their faces at the exact moment the couple turns around — and he is a complete stranger. She apologizes, turns her face away with an awkward frozen expression and whispers to herself.
 
 REFERENCES / IDENTITY LOCK
 @Image1 — JACEY'S FACE: use the EXACT woman from this photo. Preserve her exact face, facial proportions, nose, very full lips, eyes, eyebrows, skin texture and long dark wavy hair exactly as in the reference — do not alter, beautify, slim or age her. LIP LOCK: full natural lip volume, no lip thinning.
@@ -71,28 +71,27 @@ TIMELINE — SHOT FOR SHOT
 0:01.3–0:02.7 — SHOT 2. CAMERA: close-up of the kiss in profile, 85mm, slightly over the man's shoulder from behind, the glowing porch lights and garland bokeh behind them. ACTION: the man in the chocolate fur-collar coat holds the brunette's cheek with his hand and kisses her. Only the back and side of his dark curly head are visible; his face is hidden by the angle. The brunette's eyes are closed, her face partly hidden by his.
 0:02.7–0:03.3 — SHOT 3. CAMERA: static medium shot of Jacey from the waist up, 50mm. ACTION: her lips part in disbelief, a sharp inhale; hurt turns into anger.
 0:03.3–0:04.5 — SHOT 4. CAMERA: same static medium shot, it does not follow her down. ACTION: she quickly ducks DOWN OUT OF FRAME toward the snowbank, then springs back UP into frame with a packed snowball in her right hand and immediately throws it hard, overarm, toward screen-right; her hair whips across her face, the fur coat swings with the motion.
-0:04.5–0:06 — SHOT 5. CAMERA: static medium-wide shot of the glowing porch, 35mm, the couple in the center. ACTION: the couple breaks the kiss and BOTH turn toward camera-left — and the snowball smashes square into the man's FACE in a burst of white powder; snow in his stubble, eyebrows, curls and fur collar, flecks on the brunette's fur. He staggers half a step back.
-0:06–0:07.5 — SHOT 6. CAMERA: close-up of the man from the chest up, 85mm. ACTION: he wipes snow from his eyes and beard with his hand, then looks up offended — his face is clearly the stranger from @Image5, NOT David. STRANGER (offended, out of breath): "What was that for?!"
-0:07.5–0:08.5 — SHOT 7. CAMERA: over-the-shoulder from behind the stranger toward Jacey, his dark coat shoulder blurred in the foreground, 50mm. ACTION: Jacey sees his face. She claps one hand over her mouth, eyes wide in horror — he is not David.
-0:08.5–0:10.5 — SHOT 8. CAMERA: same over-the-shoulder, slow push-in. ACTION: she lowers her hand, steps half a step forward, both palms raised apologetically. JACEY (mortified, fast, sincere): "I'm sorry, I'm sorry! I mixed you up!"
-0:10.5–0:13 — SHOT 9 (NEW ENDING). CAMERA: close-up of Jacey from the chest up, 85mm, locked off, then a very slow push-in. ACTION: she cannot hold his gaze any longer. Her eyes slide away and down to the side — "oh God, what have I done" — and she presses one hand to her forehead, fingers in her hair, holding her head, eyes squeezing shut for a moment, a long embarrassed exhale. No words. END ON HER HOLDING HER HEAD, EYES AVERTED.
+0:04.5–0:06 — SHOT 5. CAMERA: static medium-wide shot of the glowing porch, 35mm, the couple in the center. ACTION: the couple breaks the kiss and BOTH turn toward camera-left — and the snowball smashes right between their faces in a burst of white powder, hitting BOTH of them: snow on his stubble, eyebrows and curls, snow on her cheek, freckles and chestnut curls, flecks on both fur collars. Both flinch back half a step.
+0:06–0:07.5 — SHOT 6. CAMERA: close two-shot of the couple from the chest up, 65mm. ACTION: both stand frozen with snow on their faces, blinking, mouths slightly open, staring at Jacey in stunned silence. His face is clearly the stranger from @Image5, NOT David. Nobody speaks.
+0:07.5–0:10 — SHOT 7. CAMERA: over-the-shoulder from behind the couple toward Jacey, their blurred fur shoulders in the foreground, 50mm, slow push-in. ACTION: Jacey sees his face — he is not David. Her eyes widen, one hand flies to her mouth, then lowers. JACEY (embarrassed, fast, sincere): "Oh, I'm so sorry — I thought you were someone else!"
+0:10–0:13 — SHOT 8 (NEW ENDING). CAMERA: close-up of Jacey from the chest up, 85mm, locked off. ACTION: she turns her face away from them toward camera-left with an awkward frozen "please, nothing happened" expression: lips pressed into a tight, wobbly, embarrassed half-smile, eyebrows slightly raised, eyes wide and darting sideways, a tiny stiff nod — the face of someone pretending to be calm in a deeply awkward moment. Then, barely moving her lips, she whispers to herself under her breath: "Oh God, what have I done." END ON HER FROZEN AWKWARD FACE, EYES AVERTED.
 
 ACTING — PRIMARY PRIORITY
-JACEY: shock → hurt → fury → impulsive throw → horror → rushed apology → mortified "what have I done" with hand on her head. Every change is caused by what she sees: the kiss makes her stop; the stranger's face makes her hands fly to her mouth; his offended stare makes her look away. Real breathing, natural blinks, believable mouth movement on her line. No cartoon mugging, no tears.
-STRANGER: confusion → offended surprise; not aggressive.
-BRUNETTE: open-mouthed surprise, no lines.
+JACEY: shock → hurt → fury → impulsive throw → horror → rushed apology → awkward frozen "nothing happened" face → whispered self-reproach. Every change is caused by what she sees: the kiss makes her stop; the stranger's face makes her hand fly to her mouth; their silent stare makes her look away. Real breathing, natural blinks, believable mouth movement. No cartoon mugging, no tears.
+COUPLE: stunned, snow on their faces, silent staring; no lines, not aggressive.
 
 VOICES AND SOUND
-Quiet snowy street, soft wind, distant sleigh bells, crunch of snow, the dull thud of the snowball hitting his face, a faint carol from the mansion. STRANGER: medium voice, offended. JACEY: natural American voice, breathless, embarrassed. No music sting, no laugh track.
+Quiet snowy street, soft wind, distant sleigh bells, crunch of snow, the dull thud of the snowball hitting their faces, a faint carol from the mansion. JACEY: natural American voice, breathless and embarrassed; the final line is a barely audible whisper. No music sting, no laugh track.
 
 EXACT DIALOGUE — NO ADDITIONS, EACH LINE ONCE
-STRANGER: "What was that for?!"
-JACEY: "I'm sorry, I'm sorry! I mixed you up!"
+JACEY: "Oh, I'm so sorry — I thought you were someone else!"
+JACEY (whispering to herself): "Oh God, what have I done."
+The couple says nothing.
 
 LOOK
 Authentic early-1990s Hollywood romantic comedy on 35mm: fine organic grain, soft optical rendering, low contrast, creamy highlights, slightly lifted blacks, soft overcast late-afternoon winter light; warm glowing windows and porch lamps are the only warm accents. Natural skin texture with pores. No HDR, no teal-orange, no rainbow flares, no glossy digital look.
 
 CONTINUITY / HARD CONSTRAINTS
-Exactly three people: Jacey, the stranger, the brunette. ONE snowball only. The man's face stays hidden until the snowball hits; after he turns, it is the stranger from @Image5. Jacey keeps the ginger fox coat, white knit dress and white bag. The couple stays at the porch; Jacey stays by the snowbank. No snowman, no children, no other characters, no subtitles, no on-screen text. Never speed up the actors.
-ORDER OF SHOTS: 1. Jacey close-up stops. 2. Kiss close-up, his face hidden. 3. Jacey medium reaction. 4. She ducks out of frame, rises, throws. 5. Wide: couple turns, snowball hits his face. 6. His close-up: "What was that for?!" 7. Over his shoulder: Jacey's hand over her mouth. 8. "I'm sorry, I'm sorry! I mixed you up!" 9. Close-up: eyes averted, hand holding her head. End.
+Exactly three people: Jacey, the stranger, the brunette. ONE snowball only, it hits both of them. Exactly three people, no passers-by. The man's face stays hidden until they turn; after he turns, it is the stranger from @Image5. Jacey keeps the ginger fox coat, white knit dress and white bag. The couple stays at the porch; Jacey stays by the snowbank. No snowman, no children, no other characters, no subtitles, no on-screen text. Never speed up the actors.
+ORDER OF SHOTS: 1. Jacey close-up stops. 2. Kiss close-up, his face hidden. 3. Jacey medium reaction. 4. She ducks out of frame, rises, throws. 5. Wide: couple turns, snowball hits BOTH their faces. 6. Couple two-shot, silent, snow on faces. 7. Over their shoulders: "Oh, I'm so sorry — I thought you were someone else!" 8. Close-up: she turns away with an awkward frozen face, whispers "Oh God, what have I done." End.
 ```
