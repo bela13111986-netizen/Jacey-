@@ -19,3 +19,12 @@ Extreme close-up, slow motion. A snowy Fifth Avenue sidewalk at blue hour. A glo
 ## Подпись (черновик)
 Wrote one letter to Santa. He delivered in 3 seconds 🎄💋
 My lips this winter: @laneige_us Lip Sleeping Mask Gingerbread 🍪
+
+## v2 — БЕЗ МИМИКИ (по просьбе Беллы: лицо неподвижно, губы не двигаются)
+
+FACE LOCK (в клипы 2 и 3):
+FACE LOCK: her face stays completely still and neutral the entire shot, like a high-fashion editorial portrait — calm, serene, lips softly closed and relaxed, no talking, no smiling, no laughing, no gasping, no pout, no winking, no lip movement at all, no change of expression. Head stays still. Only the eyes may blink once, slowly. All the motion comes from the camera, the falling snow, her coat, her hair moving gently in the wind and her hands.
+
+CLIP 2 v2: The exact woman from the reference image, same face, do not alter her. [HER LOOK] She stands still beside the red "LETTERS TO SANTA" mailbox on the snowy avenue, her face turned three-quarters to camera. Medium shot, slow cinematic dolly-in. The mail slot begins to glow warm gold, fine golden sparkles drift out, and the exact LANEIGE Lip Sleeping Mask Gingerbread jar from the reference floats out of the slot and gently settles into her open gloved-free palm held at chest height. Her hand closes softly around it. [FACE LOCK] Sound: magical chime, sparkle, music-box melody swells.
+
+CLIP 3 v2: The exact woman from the reference image, same face, do not alter her. Beauty close-up from the shoulders up, golden bokeh of New York behind, snow slowly falling and settling in her hair. She slowly raises the LANEIGE Lip Sleeping Mask Gingerbread jar into frame and holds it next to her cheek, label facing the camera. Very slow push-in on her face and the jar. [FACE LOCK] HOLD. Sound: soft snow ambience, music-box melody resolves.
