@@ -17,3 +17,19 @@ Are you open to paid collaborations? I'd be happy to share a couple of ideas for
 | Taller Marmo | @tallermarmo | 185K | 05.12 | ❌ сейчас итальянский бренд |
 | Shourouk | @shourouk | 114K | — | ❌ это личный аккаунт художницы из Туниса |
 | Bambah | @bambahboutique | 0 | — | ❌ закрытый/мёртвый |
+
+## Фильтр 15K–100K, активные, Дубай (05.12.2026, проверка №2)
+| Бренд | Instagram | Подписчики | Последний пост | Вердикт |
+|---|---|---|---|---|
+| L'Afshar (сумки) | @lilianafshar | 94K | 02.12 | ✅ |
+| Sand Dollar (купальники, магазин) | @sanddollardubai | 81K | 04.12 | ✅ много рилсов, любят видео |
+| Bil Arabi (украшения) | @bilarabi | 72K | 27.11 | ✅ слабое вовлечение |
+| Comptoir 102 (кафе+концепт-стор) | @comptoir102 | 63K | 05.12 | ✅ |
+| Mirzam (шоколад) | @mirzamchocolate | 63K | 03.12 | ✅ делают коллабы (Smiths) |
+| Apotheca Beauty (бьюти-магазин, Nakheel Mall) | @apotheca_beauty | 46K | 26.11 | ✅ |
+| TOKTAM (ювелирка) | @toktam.jewelry | 40K | 05.12 | ✅ почти ноль вовлечения |
+| Boom & Mellow (концепт-стор) | @boomandmellow | 29K | 20.11 | ✅ |
+| House of Flair (посуда/декор) | @houseofflairdubai | 20K | 03.12 | ✅ |
+| ODEEM (сумки) | @odeem_official | 13K | 05.12 | ⚠️ чуть меньше 15K, но активный |
+
+Отсеяны: illi.ae 55K (последний пост 19.10), ctzncosmetics 68K (бренд США), suncillo 11K (неактивен с 28.10), oscarkrayeatelier 13K, seawashed 6K, nyrahbespoke 0,8K, shopbeachcity 294K, chiclefrique 378K, bykarenwazen 258K, fixdessertchocolatier 555K.
