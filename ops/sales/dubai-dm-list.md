@@ -33,3 +33,7 @@ Are you open to paid collaborations? I'd be happy to share a couple of ideas for
 | ODEEM (сумки) | @odeem_official | 13K | 05.12 | ⚠️ чуть меньше 15K, но активный |
 
 Отсеяны: illi.ae 55K (последний пост 19.10), ctzncosmetics 68K (бренд США), suncillo 11K (неактивен с 28.10), oscarkrayeatelier 13K, seawashed 6K, nyrahbespoke 0,8K, shopbeachcity 294K, chiclefrique 378K, bykarenwazen 258K, fixdessertchocolatier 555K.
+
+## Персональные сообщения под ДНК страниц (05.12.2026)
+Каждое сообщение — по текущей ленте бренда: L'Afshar (люситовые клатчи MAUDE/AURORA), Sand Dollar (купальники + бельё/пижамы, новинки Mable), Bil Arabi (украшения с арабскими словами, коллекция Kayan, подарки), Comptoir 102 (healthy café + керамика + wellness + Soul Sessions), Mirzam (bean-to-bar, Freej Box, горячий шоколад), Apotheca (сезонные бьюти-подборки: бордовые губы, glass hair), TOKTAM (скульптурная ювелирка Ashkal), Boom & Mellow (кураторский концепт-стор, ear stacks, ZORÁE), House of Flair (сервировка столов по сезонам), ODEEM (клатч Carry Granulated Ring, коллаб с Alia Bin Omair).
+Тексты — в чате 05.12.
