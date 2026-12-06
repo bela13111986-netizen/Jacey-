@@ -21,3 +21,10 @@
 | Cutting Edge Ladies | салон | info@cuttingedgeladies.com | НЕ отправлено (заблокировано системой) |
 
 Фоллоу-ап: 08.12 тем, кто не ответил (одна строка + шоурил).
+
+## Волна 2 (05.12) — авто-прокат/яхты (с ящика Jacey)
+Отправлено: info@apsupercarrental.com (вернулось — ящик полон), info@luxuryrentcar.ae, info@luxurysupercarsdubai.com, rent@oneoonecarrental.com, info@supercarhiredubai.com, info@44uae.com, info@vipcar.ae, booking@rsyyachts.com (вернулось — ящик полон). charter@luxuryseaboats.com — возможно. Из волны 1 вернулось: info@zuribeautylounge.ae (адреса нет).
+
+## Волна 3 (06.12) — персональные письма по ДНК бренда, текст Беллы, без вложений
+Отправлено (9): info@lafshar.com, info@sanddollardubai.com, info@bilarabi.com, contact@comptoir102.com, cocoa@mirzam.com, press@apothecabeauty.com, ask@boomandmellow.com, info@house-of-flair.com, info@odeem.ae.
+Почты нет: TOKTAM — только директ @toktam.jewelry.
