@@ -21,7 +21,7 @@ SOUND: everything cuts to total silence, then a faint high crystalline hum.
 
 5.0–10.0s — SHE WALKS THROUGH THE FROZEN SECOND
 CAMERA: smooth Steadicam tracking beside her at shoulder height as she weaves through the frozen crowd, parallax with suspended confetti drifting past the lens, the illuminated tower always in the background, shallow depth of field.
-ACTION: she walks slowly, touches a floating piece of golden confetti, it stays in place; she stops, reaches up and gently touches a single frozen spark hanging just above her hand; it glows warmer under her fingertip.
+ACTION: she walks slowly, touches a floating piece of golden confetti, it stays in place; she passes beneath two aerial acrobats in shimmering gold costumes frozen mid-somersault high in the air above the crowd, their silk ribbons suspended in perfect arcs, and looks up at them in wonder; she stops, reaches up and gently touches a single frozen spark hanging just above her hand; it glows warmer under her fingertip.
 SOUND: soft breathing, the crystalline hum, her heels on stone.
 
 10.0–13.0s — THE SNAP
