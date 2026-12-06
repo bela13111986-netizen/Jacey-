@@ -30,3 +30,16 @@
 ## Волна 3 (06.12) — персональные письма по ДНК бренда, текст Беллы, без вложений
 Отправлено (9): info@lafshar.com, info@sanddollardubai.com, info@bilarabi.com, contact@comptoir102.com, cocoa@mirzam.com, press@apothecabeauty.com, ask@boomandmellow.com, info@house-of-flair.com, info@odeem.ae.
 Почты нет: TOKTAM — только директ @toktam.jewelry.
+
+## Волна 4 (06.12) — проверены в IG (≥11K, пост ≤3 нед.), персональные письма
+| Бренд | IG | Подп. | Посл. пост | Почта |
+|---|---|---|---|---|
+| Dima Ayad (платья) | @dimaayad | 90K | 03.12 | info@dimaayad.com |
+| Home & Soul (мебель) | @homeandsoulfurniture | 68K | 06.12 | info@homeandsouldubai.com |
+| Co Chocolat | @co_chocolat | 25K | 05.12 | info@cochocolat.com |
+| Ganache Chocolatier | @byganachechocolatier | 121K | 01.12 | ganache@aaent.me (с их Facebook) |
+| goshá (цветы) | @gosha.flowers | 100K | 04.12 | hello@goshaflowers.com |
+| LC (одежда) | @lcofficial | 112K | 04.12 | hello@lcofficial.com |
+| The Botanist (дом. уход) | @thebotanistdubai | 13K | 28.11 | hey@thebotanistdubai.com |
+
+Отсеяны: nuaimi_collective (посл. пост апрель), coleandcinder 12,6K (неактивен с 23.10), ivyandsilk_ 10,3K, megumi_matcha 6K, mawkini 3K, neverfarhome 1,5K, janthee (закрыт).
