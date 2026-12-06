@@ -43,3 +43,16 @@
 | The Botanist (дом. уход) | @thebotanistdubai | 13K | 28.11 | hey@thebotanistdubai.com |
 
 Отсеяны: nuaimi_collective (посл. пост апрель), coleandcinder 12,6K (неактивен с 23.10), ivyandsilk_ 10,3K, megumi_matcha 6K, mawkini 3K, neverfarhome 1,5K, janthee (закрыт).
+
+## Волна 5 — 06.12 (проверены в Instagram, ≥11K, активны)
+
+| Бренд | IG | Подписчики | Последний пост | Email | Крючок |
+|---|---|---|---|---|---|
+| Shoeq | @_shoeq_ | 17.7K | 04.12 | hello@shoeq.ae | Roxy wedge in Gold, sparkle season |
+| Neon Star | @neonstardubai | 20.4K | 05.12 | hello@neon-star.com | 24 Days of Neon Christmas, velvet jumpsuit |
+| Tabchilli | @tabchilli | 38K | 05.12 | customercare@tabchilli.com | Fermentation Friday, kimchi |
+| Little Majlis | @littlemajlis | 13.6K | 06.12 | hello@littlemajlis.com | Emirati designers, Al Fahidi |
+| Always On Holiday | @alwaysonholidayswim | 34.6K | 22.11 | contact@alwaysonholidayswim.com | Vogue Arabia / Grazia, Ava & Midnight one-piece |
+
+- KYDISWIM (@kydiswim, 13.6K, 01.12) — email не найден → только DM.
+- Отсеяны: ___blssd___ (неактивен с 30.09), natrlwater 2.4K, houseofhabanero 4.3K, bokakenia 6.5K, loch.life 8.1K, embossed.ae 1.8K, miamipitstop 3.1K; не найдены: suitedbooteddubai, yaomriswimwear.
