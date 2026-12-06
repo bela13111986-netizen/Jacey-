@@ -1,54 +1,47 @@
-# «Midnight Takes Flight» — концепт-фильм для Emaar (NYE 2027)
+# «Midnight Takes Flight» — концепт-ролик для Emaar (NYE 2027) · ВЕРСИЯ 2: ДРОН-ШОУ
 
-Модель: Higgsfield Seedance 2.5 · **20 s** · 9:16 · 480p (≈60 кредитов) · референс: лицо артистки от Беллы (не Jacey) — загрузить, вписать media ID.
-Статус: ждёт лицо + «запускай».
-Надписи «EMAAR» на фасаде и «2027» — композитингом на монтаже (AI искажает буквы); в генерации фасад и салют оставлены чистыми под надписи.
+Модель: Higgsfield Seedance 2.5 · 20 s · 9:16 · 480p (≈60 кредитов).
+Референс: картинка Беллы «артистка в бриллиантовом костюме за кулисами» (лицо в профиль, диадема, пучок, костюм с бахромой) — силуэт и костюм, не фотореалистичное лицо.
+Статус: ждёт «запускай». «EMAAR» на фасаде и «2027» — проверить в генерации, при искажении — композитинг на монтаже.
+Идея: артистка — не человек и не голограмма, а гигантская фигура из тысяч светящихся дронов (как вирусная «кошка из дронов»), рядом с Бурдж-Халифой. Снято «из толпы», чтобы выглядело как реальная съёмка шоу.
 
 ## PROMPT (EN)
 
-A single 20-second cinematic night film for New Year's Eve in Dubai, shot like a premium American feature on ARRI Alexa 65 with anamorphic lenses, lit only by the glowing tower, city lights and fireworks; deep blacks, warm gold highlights, organic film grain, no HDR, no on-screen text, no letters, no logos. It is night; the Burj Khalifa's full-height LED facade glows in warm gold.
+A 20-second vertical film of a real New Year's Eve drone light show in Dubai, shot from inside the crowd in the park at the foot of the Burj Khalifa, cinematic handheld on ARRI Alexa 35 with a 24mm lens, natural night exposure, organic film grain, no HDR. Foreground: silhouettes of excited people holding up phones filming the sky. The Burj Khalifa glows warm gold on the left of frame; deep black sky.
 
-PERFORMER: NOT a physical person — a life-size holographic projection of the woman from the reference image (keep her face, proportions and identity unchanged; she is beautiful, warm, serene, with alive, expressive eyes). Costume ("Diamond"): a world-class contemporary circus aerialist costume — a long-sleeved, figure-hugging silver-white unitard entirely hand-covered in thousands of clear crystals of graded sizes, so she looks carved from diamonds; sheer nude mesh panels at the waist and along the back with crystals scattered on them like frost; sculptural crystal shoulder pieces; long fine crystal-bead fringe falling from the sleeves that swings and sparkles with every move; a delicate crystal tiara; hair slicked back into a sleek low bun; barefoot. Against the gold fireworks she sparkles in cool white light with prismatic glints.
-HOLOGRAM LOOK (constant in every shot): photorealistic face and skin and completely natural human motion, but made of light — about 85% opaque, softly self-illuminated in warm white-gold, the night faintly visible through her body, delicate fine shimmer lines and tiny drifting light particles along her outline, a soft glow halo; she casts no shadow but her glow reflects on water and glass; edges flicker very subtly only during fast motion. She reads instantly as a stage hologram, yet as natural and alive as a real performer. One golden circle of light is the visual motif of the whole film.
+THE DRONE FIGURE: a giant woman, about half the height of the tower, formed entirely of thousands of tiny glowing drone lights (crisp white points with soft silver, gold and pale violet tints), modeled on the woman and costume in the reference image: elegant profile, sleek low bun, small tiara, long-sleeved crystal aerialist unitard, sculptural shoulders, and long fringe hanging from the sleeves and hips made of vertical strings of light points. Her body is a dense, readable 3D point cloud; the face is drawn by light points in clear graceful profile. She moves smoothly and naturally like a dancer; the light points shift in waves with every move, and the fringe strings swing and lag behind her motion.
 
-0.0–2.5s — THE DIVE (action from frame one)
-CAMERA: very low wide angle just above the mirror-still dark lake at the foot of the Burj Khalifa; the glowing tower rises behind, perfectly reflected in the water.
-ACTION: she is already falling head-first toward the water in a graceful straight dive, arms extended, silk tails streaming behind; her reflection rushes up to meet her. As her fingertips nearly touch it, a tiny point of gold light ignites between them.
-SOUND: sharp inhale, rushing air, rising tone.
+0.0–3.0s — FORMATION (hook)
+CAMERA: slow handheld push-in over the crowd.
+ACTION: thousands of scattered lights hover beside the tower, then rush together and snap into the giant woman in profile, her arm extended gracefully. The crowd gasps and raises more phones.
+SOUND: crowd murmur turning into a gasp, a deep rising synth.
 
-2.5–4.0s — THE DISAPPEARANCE
-CAMERA: same low angle, slight push-in.
-ACTION: she passes through the surface like through a mirror: NO splash, NO droplets, the water stays glass-smooth; she vanishes. A single thin ring of gold light spreads slowly across the black water.
-SOUND: music cuts to silence, one crystalline chime.
+3.0–7.0s — SHE COMES ALIVE
+CAMERA: steady tilt up, the tower and the figure both in frame.
+ACTION: she slowly turns her head, lifts her chin, raises one arm in a ballet port de bras; the fringe of lights sways in a long wave; the tiara sparkles.
+SOUND: soft strings enter, crowd cheering.
 
-4.0–7.0s — THE ASCENT OF LIGHT
-CAMERA: cut to the tower base, then a fast continuous crane-up along the facade.
-ACTION: the gold ring glides to the base of the tower, contracts into a bright point, and races up the facade leaving a glowing trail, accelerating toward the spire.
-SOUND: deep boom, building pulse, climbing strings.
+7.0–11.0s — THE AERIAL ACT
+CAMERA: wider, slight crane-up to the spire.
+ACTION: she rises into the air in a slow elegant somersault around the spire of the Burj Khalifa; a ring of light (aerial hoop) forms from drones; she catches it and holds a beautiful pose inside it, right above the spire.
+SOUND: airy whoosh, bright chime on the catch, music swell.
 
-7.0–9.5s — REBIRTH ABOVE THE SPIRE
-CAMERA: side tracking at spire height, city lights tiny far below.
-ACTION: at the tip of the spire the light bursts and becomes her again; she flies upward into a slow, elegant somersault, silk tails spiralling. Her light trail curls into a floating aerial hoop made purely of gold light.
-SOUND: airy whoosh, held tension.
+11.0–14.0s — THE IGNITION
+CAMERA: hold wide.
+ACTION: she reaches down and touches the tip of the spire with one finger; at that point gold fireworks ignite and race down, then two spirals of gold fireworks wind up around the entire tower like a double helix.
+SOUND: rapid ascending bursts, crowd roars.
 
-9.5–12.0s — THE HERO FRAME
-CAMERA: move slows almost to a stop; centred composition, spire directly beneath her.
-ACTION: she catches the hoop of light; a pulse of gold runs around it. She settles into a poised, beautiful pose inside it. The ring expands behind her into an enormous perfect circle of gold fireworks framing her silhouette.
-SOUND: chime on contact, orchestral swell.
+14.0–17.0s — THE CROWN
+ACTION: the spirals meet at the spire and explode into a gigantic crown of gold and white fireworks around the drone woman; a waterfall of glittering sparks pours down the full height of the tower; fountains rise from the lake below.
+SOUND: massive boom, crackling glitter rain, music climax.
 
-12.0–17.0s — THE NEVER-SEEN FIREWORKS
-CAMERA: smooth pull-back to an extreme wide of the whole Burj Khalifa and Downtown Dubai, then a slow rise.
-ACTION: a firework display never seen before: from the base of the tower, two spirals of gold fireworks wind upward around the whole tower like a double helix, reaching the spire at the same instant; at the top they erupt into a gigantic crown of gold and white fireworks; then a slow waterfall of glittering sparks pours down the full height of the tower while dancing fountains rise from the lake below. Her tiny gold silhouette remains in the ring above the spire.
-SOUND: rapid ascending bursts, a massive boom at the crown, crackling glitter rain.
+17.0–20.0s — 2027
+CAMERA: settle still, wide.
+ACTION: the drone woman dissolves into thousands of lights that flow upward and re-form into a giant, clean, perfectly legible "2027" in the sky above the spire. Vertically on the LED facade of the Burj Khalifa glows the word "EMAAR" in clean gold letters. The crowd cheers, phones raised.
+SOUND: final chord, cheering, sparkle tail.
 
-17.0–20.0s — THE CLEAN SKY FOR THE YEAR
-CAMERA: camera settles to a still, wide, perfectly framed shot.
-ACTION: the sparks fade; a large clean dark area of sky remains above the spire for a title; the facade glows evenly gold; she slowly dissolves into a cloud of gold light particles that drifts upward.
-SOUND: final chord, sparkle tail, silence.
+NEGATIVE: no solid human body, no photographic woman in the sky, no blurry glow blob, no cartoon, no CGI game look, no extra drone figures, no distorted tower, no garbled letters, no daylight.
 
-NEGATIVE: no solid opaque human body, no blue sci-fi hologram, no heavy glitch, no ghostly blur, no scary or empty eyes, no splash, no text, no letters, no logos, no watermark, no extra performers, no rigging wires, no morphing face or limbs, no distorted tower silhouette, no cartoon look, no daylight.
-
-## Монтаж (композитинг)
-- 4–20 с: «EMAAR» вертикально по LED-фасаду, трекинг за камерой, золотое свечение (как реальные надписи на Бурдж-Халифе).
-- 17–20 с: «2027» огромными искрящимися цифрами из фейерверка в чистом небе над шпилем + «MIDNIGHT TAKES FLIGHT».
-- Публикация у Джейси: в подписи «Concept film ✨ not an official ad» + @emaardubai #EmaarNYE2027.
+## Монтаж
+- Если «2027»/«EMAAR» вышли кривыми — заменить композитингом.
+- Подпись: «Midnight Takes Flight ✨ My concept ad for NYE in Dubai @emaardubai #specad #EmaarNYE2027».
