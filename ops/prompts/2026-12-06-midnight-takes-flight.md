@@ -13,7 +13,7 @@
 
 ## PROMPT (EN)
 
-A single 15-second cinematic night film for New Year's Eve in Dubai, shot like a premium American feature on ARRI Alexa 65 with anamorphic lenses, lit only by the glowing tower, city lights and fireworks; deep blacks, warm gold highlights, organic film grain, authentic skin texture, realistic fabric and hair physics, no HDR, no on-screen text, no logos. The performer is exactly the woman from the reference image; keep her face, proportions and identity unchanged. She is an aerial acrobat in a shimmering gold performance bodysuit. One golden circle of light is the visual motif of the whole film.
+A single 15-second cinematic night film for New Year's Eve in Dubai, shot like a premium American feature on ARRI Alexa 65 with anamorphic lenses, lit only by the glowing tower, city lights and fireworks; deep blacks, warm gold highlights, organic film grain, authentic skin texture, realistic fabric and hair physics, no HDR, no on-screen text, no logos. The performer is NOT a physical person: she is a life-size holographic projection of a woman, the woman from the reference image (keep her face, proportions and identity unchanged), an aerial acrobat in a shimmering gold performance bodysuit. HOLOGRAM LOOK (constant in every shot): photorealistic face, skin detail and completely natural human motion, but she is made of light — about 85% opaque, softly self-illuminated in warm white-gold, the night background faintly visible through her body, delicate horizontal shimmer lines and tiny drifting light particles along her outline, a soft glow halo, she casts no shadow but her glow reflects on the water and glass; her edges flicker very subtly only during fast motion. She must read instantly as a hologram, yet as natural and alive as a real performer, like a premium stage hologram concert. One golden circle of light is the visual motif of the whole film.
 
 0.0–2.5s — THE DIVE (hook, action from frame one)
 CAMERA: very low wide angle just above the mirror-still dark lake at the foot of the Burj Khalifa; the illuminated tower rises behind, perfectly reflected in the water.
@@ -45,7 +45,7 @@ CAMERA: smooth pull-back to an extreme wide of the whole Burj Khalifa and Downto
 ACTION: gold fireworks cascade down the entire height of the tower; dancing fountains rise from the same lake where she dived; sparks keep drifting down. She remains a tiny gold silhouette in the ring above the spire.
 SOUND: wide spatial boom, final chord, sparkle tail fading out.
 
-NEGATIVE: no splash, no text, no letters, no logos, no watermark, no extra performers, no rigging wires, no morphing face or limbs, no distorted tower silhouette, no cartoon or video-game look, no daylight.
+NEGATIVE: no solid opaque human body, no glitchy sci-fi blue hologram, no heavy scanline distortion, no ghostly blur, no splash, no text, no letters, no logos, no watermark, no extra performers, no rigging wires, no morphing face or limbs, no distorted tower silhouette, no cartoon or video-game look, no daylight.
 
 ## Монтаж
 - 13–15 с: титр «MIDNIGHT TAKES FLIGHT».
