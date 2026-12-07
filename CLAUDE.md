@@ -7,3 +7,6 @@
   Use a higher resolution only when Bella names it explicitly in that specific message.
 - Before every launch, give her the exact price, then wait for her "да".
 - Save credits: as few generations as possible, no "trial" variations without her request.
+- **Once something is launched, leave it as it is.** Don't relaunch, don't edit, don't cut a montage on top, don't add anything.
+  When it's ready, just send the result to Bella as is.
+- Never do anything twice (generation, montage) without her direct request.
