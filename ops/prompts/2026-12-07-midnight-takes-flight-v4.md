@@ -56,3 +56,5 @@ Notes for the video: the girl is made of LED points without outline lines and wi
 Bella's edits: people are back (reacting "wow", no phones), the girl does a trick (a full turn around the hoop bar, frame 2), the girl stays right next to the tower from the very start, and EMAAR is strictly as in the original.
 EMAAR rule for every prompt: "one word, bold white sans-serif capitals, rotated 90° counter-clockwise reading bottom to top, letters lying sideways, NOT stacked, lower-middle section of the tower".
 Frames: ops/refs/emaar/storyboard-v8/ (01–07 and 11 are new; 08, 09, 10 and 12 come from v7).
+
+Lasers (v8/lasers/): white, emerald, violet and amber beams from the setbacks and the podium, visible in haze. In the video: moderate during the girl beats, full fan from the facade light-up through to "2027".
