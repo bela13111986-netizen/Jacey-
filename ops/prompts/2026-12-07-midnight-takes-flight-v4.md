@@ -58,3 +58,8 @@ EMAAR rule for every prompt: "one word, bold white sans-serif capitals, rotated 
 Frames: ops/refs/emaar/storyboard-v8/ (01–07 and 11 are new; 08, 09, 10 and 12 come from v7).
 
 Lasers (v8/lasers/): white, emerald, violet and amber beams from the setbacks and the podium, visible in haze. In the video: moderate during the girl beats, full fan from the facade light-up through to "2027".
+
+## v8 Video (Seedance 2.5, 9:16, 720p, 3×10 s, 210 cr), launched with Bella's go-ahead
+- A 00284600-5d0f-446b-9ca4-96991fea5f54: assembly (NO lasers) → pullover on the hoop → crowd "wow" → dive along the tower
+- B 3cd83bfe-98bc-4ddd-9e9d-c5c4d5653c75: ring on the water → light wave up the facade + lasers open → out of the spire → comet
+- C f85a7448-adc0-46b4-b4d1-4f7d299acec7: firework silhouette → crown + lasers → crowd celebrating → 2027
