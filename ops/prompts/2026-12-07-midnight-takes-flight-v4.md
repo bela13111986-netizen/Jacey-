@@ -51,3 +51,8 @@ Rework requested by Bella: the Burj with vertical EMAAR (blue facade) behind eve
 Frames: ops/refs/emaar/storyboard-v7/frame_01..10.png, contact sheet: storyboard_v7_contact_sheet.jpg (gpt_image_2_6, 10 × 0.75 cr).
 Refs in Higgsfield: Burj-EMAAR 6dbe49c8-82e7-4da0-9a3f-fd83f745e5ca, colors 5a9195c5-b55d-4707-938e-2c5ed175fa78, air 3f33aa5f-c732-4c7c-9778-4b9fc1c4f712.
 Notes for the video: the girl is made of LED points without outline lines and without a tiara; the crown appears only in frame 9.
+
+## v8 Storyboard (12 frames)
+Bella's edits: people are back (reacting "wow", no phones), the girl does a trick (a full turn around the hoop bar, frame 2), the girl stays right next to the tower from the very start, and EMAAR is strictly as in the original.
+EMAAR rule for every prompt: "one word, bold white sans-serif capitals, rotated 90° counter-clockwise reading bottom to top, letters lying sideways, NOT stacked, lower-middle section of the tower".
+Frames: ops/refs/emaar/storyboard-v8/ (01–07 and 11 are new; 08, 09, 10 and 12 come from v7).
