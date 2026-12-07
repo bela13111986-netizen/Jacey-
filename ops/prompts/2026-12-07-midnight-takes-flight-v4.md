@@ -45,3 +45,9 @@ NEGATIVE: no yellow or gold fireworks, no garbled letters, no cartoon, no daylig
 Higgsfield media: drone-girl 23183f25-ed8a-41ea-a168-6d5740e18e1f, crown 312ec3bb-4f9a-482a-8b73-85f172ec8da7.
 Jobs (720p, 9:16, 10 с, 70 кр. каждая): A 01e68264-feee-44f4-875c-13b5314bd19a · B 7dd546c4-ea36-4ee3-a78d-cc74db254790.
 Финал после выбора дублей — 1080p (160 кр./часть).
+
+## v7 Storyboard: «Бурдж за спиной»
+Rework requested by Bella: the Burj with vertical EMAAR (blue facade) behind every shot, the crown from her photo, a multicolor palette in the Qatar-show style, and "air".
+Frames: ops/refs/emaar/storyboard-v7/frame_01..10.png, contact sheet: storyboard_v7_contact_sheet.jpg (gpt_image_2_6, 10 × 0.75 cr).
+Refs in Higgsfield: Burj-EMAAR 6dbe49c8-82e7-4da0-9a3f-fd83f745e5ca, colors 5a9195c5-b55d-4707-938e-2c5ed175fa78, air 3f33aa5f-c732-4c7c-9778-4b9fc1c4f712.
+Notes for the video: the girl is made of LED points without outline lines and without a tiara; the crown appears only in frame 9.
