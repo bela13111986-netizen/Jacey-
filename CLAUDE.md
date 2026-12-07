@@ -1,0 +1,9 @@
+# Bella's standing rules (mandatory)
+
+## Generation in Higgsfield
+- **NEVER generate anything without Bella's explicit command** for that specific step ("запускай", "генерируй", "да").
+  If her command is ambiguous (unclear resolution, duration, number of parts), ask first and do not launch anything.
+- **Video: always 480p and 9:16** (the cheapest option). Seedance 2.5, 10 s, 480p = 30 credits (720p = 70, 1080p = 160).
+  Use a higher resolution only when Bella names it explicitly in that specific message.
+- Before every launch, give her the exact price, then wait for her "да".
+- Save credits: as few generations as possible, no "trial" variations without her request.
