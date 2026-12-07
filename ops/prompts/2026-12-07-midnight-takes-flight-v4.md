@@ -1,0 +1,31 @@
+# «Midnight Takes Flight» v4 — сюжет Беллы (кольцо → нырок → исчезает в воде → вылетает из шпиля → становится салютом → корона)
+
+2 генерации × 10 с (Seedance 2.5, 9:16, 480p, ≈60 кредитов) → монтаж по биту 20 с.
+Референсы: ops/refs/emaar/drone-girl-keyframe.jpg, ops/refs/emaar/crown-emaar-keyframe.jpg.
+Логика «как реальное шоу»: она из дронов; у воды дроны гаснут, по озеру идёт подсветка фонтанов, вверх бежит свет LED-фасада, на шпиле дроны загораются снова — всё это реально существует в шоу у Бурдж-Халифы, поэтому выглядит правдоподобно.
+
+## Общий блок (в начало обеих частей)
+Vertical premium Dubai New Year's Eve film, fast multi-shot sequence cut on a driving beat, shot on ARRI Alexa 35, real night exposure, organic grain, no HDR. The Burj Khalifa at night: LED facade glowing deep royal violet-to-indigo with the word "EMAAR" in clean white capitals running vertically up the facade (bottom to top), thin white laser beams fanning from the upper tower, the dark mirror-like lake with dancing fountains at its foot, a cheering crowd with phones. The performer is a giant woman formed entirely of thousands of separate pin-sharp violet-lavender drone light points, exactly like the figure in the reference image (profile, tiara, bun, crystal costume, fringe made of hanging strings of light points). She moves like a real aerialist.
+
+## ЧАСТЬ A — «Нырок» (10 с) · ref: drone-girl
+SHOT 1 (0.0–1.5s): from the crowd: thousands of loose lights swarm above the lake beside the tower and on the beat SNAP into the giant woman, already posed inside a floating hoop of white light high above the water.
+SHOT 2 (1.5–3.0s): close-up: her face of light points in profile; she looks down at the lake; the tiara sparkles.
+SHOT 3 (3.0–5.0s): she lets go of the hoop and falls into a graceful head-first swan dive toward the lake, arms extended, fringe strings streaming upward.
+SHOT 4 (5.0–6.5s): very low angle just above the mirror-still water: her reflection rushes up to meet her; the instant her fingertips touch the surface, every light of her body goes dark at once — NO splash, the water stays glass-smooth — and a single violet ring of light spreads across the lake.
+SHOT 5 (6.5–8.0s): near-silence: the empty dark lake, the violet ring widening; faces in the crowd holding their breath, lit faintly violet.
+SHOT 6 (8.0–10.0s): the ring reaches the foot of the tower, contracts into a bright violet point and races up the LED facade past "EMAAR", camera tilting up after it toward the spire.
+NEGATIVE: no splash, no solid human body, no blur blob, no cartoon, no garbled letters, no daylight.
+
+## ЧАСТЬ B — «Вылет, салют, корона» (10 с) · ref: drone-girl + crown
+SHOT 1 (0.0–2.0s): at the tip of the spire a blinding white flash — she bursts out of the spire flying straight upward, re-formed from light points, arms raised. Bass drop.
+SHOT 2 (2.0–4.0s): aerial side shot: she soars higher; her legs and fringe begin turning into streams of white firework sparks trailing behind her like a comet.
+SHOT 3 (4.0–6.0s): her entire figure transforms into fireworks: for a moment a giant burst of diamond-white and violet sparks holds her silhouette in the sky, then scatters.
+SHOT 4 (6.0–6.8s): a beat of darkness and silence; a single white spark rises to the spire.
+SHOT 5 (6.8–9.0s): wide: the gigantic crown of fireworks explodes above the spire exactly like the reference image — diamond-white and platinum bursts with jewel-like glitter tips, violet and magenta inner peonies — lasers fan out, a waterfall of silver-white sparks pours down the tower, fountains shoot up.
+SHOT 6 (9.0–10.0s): the last sparks drift; thousands of drone lights rise above the crown and form a giant clean "2027"; the crowd roars.
+NEGATIVE: no yellow or gold fireworks, no garbled letters, no cartoon, no daylight.
+
+## Монтаж
+- Бит: SNAP (A1) — удар; нырок (A3) — speed-ramp; касание воды (A4) — обрыв музыки в тишину; бег света по фасаду (A6) — нарастание; вылет из шпиля (B1) — дроп; B4 — 0,8 с тишины; корона (B5) — кульминация.
+- «2027»/«EMAAR» при искажении — композитинг.
+- Подпись: «Midnight Takes Flight ✨ My concept ad for NYE in Dubai @emaardubai #specad #EmaarNYE2027».
