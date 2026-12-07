@@ -8,3 +8,7 @@ Vertical 9:16 cinematic film still, New Year's Eve night in Dubai, extreme wide 
 
 ## 3 — финальный кадр с надписями (проверка, как лягут EMAAR и 2027)
 Same scene as above, moments later, sparks fading. Vertically along the illuminated LED facade of the Burj Khalifa the word "EMAAR" glows in large clean gold letters. In the clear dark sky above the spire, a huge "2027" formed of sparkling gold firework particles. Elegant, symmetrical, premium.
+
+## ПРАВКА 07.12 — корона в цвете «бриллиант + фиолет» и EMAAR на фасаде
+(в «Изменить» к картинке с короной; референс — фото Бурдж-Халифы с вертикальной надписью EMAAR)
+Keep the same composition, the crown shape of the fireworks, the waterfall of sparks, the fountains and the lake exactly. Change the colors: no yellow and no gold at all. The fireworks crown becomes brilliant diamond-white and platinum-silver bursts with strobing glitter tips that twinkle like jewels, with inner peonies of deep royal violet and soft magenta, like a jewelled tiara made of light; the waterfall becomes crackling silver-white glitter. The Burj Khalifa LED facade glows in a deep royal violet-to-indigo gradient, and the word "EMAAR" runs vertically up the facade in clean white capital letters, reading bottom to top, exactly like in the reference photo. Thin white laser beams fan out from the upper tower into the sky. Smoke haze lit cool white and violet, black sky, realistic fireworks physics, luxurious, breathtaking.
