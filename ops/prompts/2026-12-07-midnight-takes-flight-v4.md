@@ -63,3 +63,7 @@ Lasers (v8/lasers/): white, emerald, violet and amber beams from the setbacks an
 - A 00284600-5d0f-446b-9ca4-96991fea5f54: assembly (NO lasers) → pullover on the hoop → crowd "wow" → dive along the tower
 - B 3cd83bfe-98bc-4ddd-9e9d-c5c4d5653c75: ring on the water → light wave up the facade + lasers open → out of the spire → comet
 - C f85a7448-adc0-46b4-b4d1-4f7d299acec7: firework silhouette → crown + lasers → crowd celebrating → 2027
+
+## Finale v14 video (08.12)
+Launched on Bella's command: Seedance 2.5, 15 s, 480p, 9:16, 45 credits. Job 5030e15e-1380-46fa-9dbb-f023c1ed9138.
+Prompt: ops/prompts/final/emaar-v10-C-finale.txt. Storyboard: ops/refs/emaar/finale-v14/.
