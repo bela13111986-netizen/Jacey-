@@ -35,3 +35,8 @@
 - Локации только реальный Даунтаун: Бульвар Мохаммеда бин Рашида, пальмы, Souk Al Bahar, озеро Бурдж, Бурдж-Халифа в кадре.
 - Детали Дубая: золотой полуденный свет, жаркое марево, финиковые пальмы, арабские узоры-машрабия в лобби, швейцар в униформе.
 - Формат: 9:16 на весь экран (правило Беллы).
+
+## Мимика 4,5–6,5 с — точно как в референсе (Белла, 08.12)
+Разбор референса по кадрам: она идёт прямо на камеру, смотрит точно в объектив; голова чуть наклонена вбок; ОДНА бровь медленно приподнимается; губы сомкнуты, уголок рта — в лёгкую самоуверенную полуулыбку («я знаю, что ты смотришь»); затем она продолжает идти, а камера плавно опускается сверху вниз: лицо → костюм → руки с ключами → туфли.
+Prompt: "She walks slowly straight toward the lens, looking directly into the camera; her head tilts slightly to one side; one eyebrow lifts slowly; lips stay closed, one corner of her mouth curls into a subtle self-assured half-smile, as if saying 'I know you're watching'. Then, as she keeps walking, the camera tilts smoothly down from her face to her outfit, her hand holding the keys, and her shoes on pale stone paving."
+Локация этого кадра: Дубай, у входа в башню в Даунтауне — за ней белый внедорожник, финиковые пальмы, фасад из стекла и камня, Бурдж-Халифа вдали; вместо садов с подстриженными кустами — пальмы и светлый камень.
