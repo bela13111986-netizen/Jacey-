@@ -11,3 +11,6 @@
   When it's ready, just send the result to Bella as is.
 - Never do anything twice (generation, montage) without her direct request.
 - **A storyboard is mandatory before ANY video.** Order: prompt → storyboard (frames) → Bella approves → video only on her command. Never offer "straight to video".
+- **Script first, for the whole film.** Before any video (even one part), write ONE complete script for the entire final film: one story, one hero, one visual style (colours, light, camera, lens), every shot listed in order with its timing, and the final montage plan.
+  Bella approves the script, then the storyboard of the whole film, and only then individual generations.
+  Never generate parts piecemeal and glue them together afterwards.
