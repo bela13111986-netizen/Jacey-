@@ -5,3 +5,4 @@ Frames: t1 street with vintage car and bougainvillea, t7_5 white villa facade wi
 t41 upper gallery and TV, t45 double-height gallery with glass rail, t49 lift hall, t52 kitchen island and shelves, t58 bedroom terrace with view of the frond.
 NB: every frame carries the realtor's burned-in caption at about 8-10% height; crop it before using a frame as a generation reference.
 Use only as a style and layout reference; never claim it is a specific developer's or agency's property.
+- exterior_t6.jpg / exterior_t9.jpg: car-free villa facades (6 s, 9 s), caption removed with delogo.

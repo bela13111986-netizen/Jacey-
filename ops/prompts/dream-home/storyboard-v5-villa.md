@@ -14,8 +14,8 @@ STYLE: the exact woman from reference image 1 — identical face, nose, lips, ey
 ## Кадры
 | # | Время | Кадр | Голос / субтитр | Реф виллы |
 |---|---|---|---|---|
-| 1 | 0–2,5 | Общий симметричный: улица ветви Пальмы, вашингтонии по обе стороны, белая вилла; подъезжает белый люкс-внедорожник без логотипов, валет открывает дверь. Титр «"Сама" ft. Jacey». | — | t7_5 |
-| 2 | 2,5–4,5 | Средне-общий: Jacey выходит из машины, выпрямляется, смотрит на виллу. | «Jacey buys things for herself.» | t7_5 |
+| 1 | 0–2,5 | Общий симметричный: улица ветви Пальмы, вашингтонии по обе стороны, белая вилла; подъезжает белый люкс-внедорожник без логотипов, валет открывает дверь. Титр «"Сама" ft. Jacey». | — | exterior_t6 |
+| 2 | 2,5–4,5 | Средне-общий: Jacey выходит из машины, выпрямляется, смотрит на виллу. | «Jacey buys things for herself.» | exterior_t6 |
 | 3 | 4,5–6,5 | Средне-крупный: идёт на камеру, наклон головы, одна бровь приподнята, полуулыбка. | — | t1 |
 | 4 | 6,5–9 | Наклон камеры вниз: костюм → рука с ключами → туфли на светлом камне. | «It started with the car.» | t1 |
 | 5 | 9–12 | Симметричный общий план гостиной, она одна в центре дивана, за стеклом бирюзовая вода. | «Then the villa.» | t30 |
@@ -28,7 +28,7 @@ STYLE: the exact woman from reference image 1 — identical face, nose, lips, ey
 | 12 | 28,5–30 | Ночь, терраса, средне-крупный взгляд в камеру, огни Дубая вдали. Титр «Сама.» | — | — |
 
 ## Промпты кадров (каждый + STYLE)
-1. `Wide symmetrical establishing shot, eye level, 35mm: a quiet residential street on a Palm Jumeirah frond in Dubai, tall Washingtonia palms lining both sides, a modern white villa with clean flat facade at the end; a white luxury SUV with no badges or logos has just pulled up at the gate, a valet in a white uniform opening the rear door. Midday golden light, light heat haze.`
+1. `Wide symmetrical establishing shot, eye level, 35mm: a quiet residential street on a Palm Jumeirah frond in Dubai, tall Washingtonia palms lining both sides, exactly the white symmetrical villa from the villa reference image (tall columns, central black glass entrance, trimmed cypress-like trees, low stone planters), shot head-on and centred; a white luxury SUV with no badges or logos has just pulled up at the gate, a valet in a white uniform opening the rear door. Midday golden light, light heat haze.`
 2. `Medium-wide shot, 50mm, low three-quarter angle: the woman steps out of the white SUV in the ivory suit with the satin sash, sunglasses in her hand, straightening up and looking at the white villa; the valet holds the door, palms and villa facade behind her.`
 3. `Medium close-up, 85mm, f/2: she walks slowly straight toward the lens and looks directly into the camera; head tilted slightly to one side, ONE eyebrow raised, lips closed, one corner of her mouth curled into a subtle self-assured half-smile, as if saying "I know you're watching". The ivory suit; palms and white villa softly out of focus behind her.`
 4. `Tilt-down detail shot, 50mm: from the satin sash at her waist down to her hand holding a single key on a minimal ring, then her nude pointed heels stepping on pale limestone paving; palm shadows on the stone.`
@@ -43,3 +43,6 @@ STYLE: the exact woman from reference image 1 — identical face, nose, lips, ey
 
 ## После раскадровки
 Белла присылает 12 кадров → собираю лист раскадровки с номерами, таймингом и репликами (локально, бесплатно) → утверждение → видео 2 × 15 с, Seedance 2.5, 480p, 9:16 — цена перед запуском, только по команде.
+
+## Фасад для въезда (Белла, 08.12)
+Кадры 1–4: фасад из ролика риелтора без машины — ops/refs/dream-home/palm-villa/exterior_t6.jpg (симметричная белая вилла, подпись риелтора удалена). Машину не вырезаем: взят кадр, где её нет. Белый внедорожник генерируется у входа.
