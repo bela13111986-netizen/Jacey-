@@ -14,3 +14,8 @@
 - **Script first, for the whole film.** Before any video (even one part), write ONE complete script for the entire final film: one story, one hero, one visual style (colours, light, camera, lens), every shot listed in order with its timing, and the final montage plan.
   Bella approves the script, then the storyboard of the whole film, and only then individual generations.
   Never generate parts piecemeal and glue them together afterwards.
+
+## Jacey's look (Bella, 08.12)
+- The nose is Jacey's signature: NEVER change it.
+- For ads Bella allows the lips to be made SLIGHTLY smaller, a subtle touch only. Everything else in the face stays exactly as in the reference.
+- Shoot her flatteringly: soft diffused light, three-quarter angles, elegant styling.
