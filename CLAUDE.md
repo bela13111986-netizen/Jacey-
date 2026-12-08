@@ -10,3 +10,4 @@
 - **Once something is launched, leave it as it is.** Don't relaunch, don't edit, don't cut a montage on top, don't add anything.
   When it's ready, just send the result to Bella as is.
 - Never do anything twice (generation, montage) without her direct request.
+- **A storyboard is mandatory before ANY video.** Order: prompt → storyboard (frames) → Bella approves → video only on her command. Never offer "straight to video".
