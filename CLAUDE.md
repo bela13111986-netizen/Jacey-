@@ -17,5 +17,6 @@
 
 ## Jacey's look (Bella, 08.12)
 - The nose is Jacey's signature: NEVER change it.
-- For ads Bella allows the lips to be made SLIGHTLY smaller, a subtle touch only. Everything else in the face stays exactly as in the reference.
+- Lips: do NOT make them smaller (Bella, 08.12, overrides the earlier allowance). The whole face stays exactly as in the reference.
+- Reference for ALL ads, brand and company videos: `assets/jacey_ref_2026-12-08.png` (Higgsfield media 7a617dd0-70e8-4725-a0c9-cd0d16021e77).
 - Shoot her flatteringly: soft diffused light, three-quarter angles, elegant styling.

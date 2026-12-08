@@ -3,7 +3,7 @@ Reference: assets/jacey_ref_2026-12-08.png (Higgsfield media 7a617dd0-70e8-4725-
 Model: auto (gpt_image_2_6), 9:16, 1 image = 0.75 credits. NOT launched; waiting for Bella's "да".
 
 ```
-Photorealistic editorial portrait of the exact woman from the reference image. Preserve her identity 1:1: the same face, the same nose exactly as in the reference (do not change its shape or size at all), the same eyes, brows, skin texture, age and hair. Lips: keep her own lip shape, only very subtly less full, a barely noticeable touch. No hat, no bandana: her hair is fully visible.
+Photorealistic editorial portrait of the exact woman from the reference image. Preserve her identity 1:1: the same face, the same nose exactly as in the reference (do not change its shape or size at all), the same eyes, brows, skin texture, age and hair. Lips exactly as in the reference: same shape, same fullness, do not reduce or alter them. No hat, no bandana: her hair is fully visible.
 
 Wardrobe: a strict, perfectly tailored white two-piece trouser suit — single-breasted jacket with sharp shoulders and peak lapels, one button closed, high-waisted straight trousers with a crisp front crease; a fine white silk top under the jacket; small gold hoop earrings; minimal jewellery. Matte wool-crepe fabric with natural folds at the elbows and waist.
 
