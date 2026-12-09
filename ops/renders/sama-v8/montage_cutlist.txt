@@ -1,0 +1,11 @@
+01 part1_arrival 0.30 2.92 1.10
+02 part1_arrival 3.00 5.50 1.00
+03 part1_arrival 5.58 7.55 1.00
+04 part2_tour 2.88 6.66 1.20
+05 part2_tour 6.75 9.85 1.00
+06 insert_tour_handshake 0.05 3.79 1.15
+07 insert_tour_handshake 3.87 7.66 1.10
+08 insert_tour_handshake 7.75 11.45 1.00
+09 insert_tour_handshake 11.55 15.00 1.00
+10 part3_contract_view 0.05 2.92 1.00
+11 part3_contract_view 3.00 6.84 1.00
