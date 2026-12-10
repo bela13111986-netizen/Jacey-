@@ -49,3 +49,5 @@ NOTE: restaurant footage belongs to another creator — get permission/credit be
 ## v7 (10.12) — bite shot grade-matched to iPhone footage (sat x1.6, warmer U-3.5/V+2.5), cropped to face 2.2–4.0 s so the chunky fingers are out of frame. 15.6 s.
 
 ## v8 (10.12) — bite back to original colour, tighter crop (252x448 @150,110) so only fingertips show; flat lay J removed (cups+pouch already in final balcony shot). Venue → G H I → tear → D → bite 3.0 → K. 15.6 s.
+
+## v9 (10.12) — v8 with the bare-finger tear (IMG_0747) replaced by manicured hands from the JOE source: B opening the pouch (1.2–2.4) + start of C pulling the sandwich out (2.4–3.6). 15.6 s. v8 kept.
