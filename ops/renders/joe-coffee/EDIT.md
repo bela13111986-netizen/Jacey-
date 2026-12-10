@@ -21,3 +21,15 @@
   - чистые белые;
   - лёгкая резкость.
 - Звук: исходная музыка непрерывно, −14 LUFS, затухание в конце.
+
+## v2 (10.12) — with Bella's raw iPhone clips (IMG_0744/0746/0747/0748)
+16.2 s, 1080x1920, 30 fps, same grade, same music track (src 0–16.2 s, -14 LUFS).
+Order (cuts on 0.6 s beat):
+1. 0748 salmon sandwich close-up — hook (1.2)
+2. G pink bag top view (1.2) → 3. H cup out (1.2) → 4. I silver pouch (1.2)
+5. 0747 hands tear open pouch, 1.5x (2.4)
+6. C sandwich pulled out (1.8) → 7. D kraft wrap (1.2)
+8. 0748 sandwich hero, salmon + arugula (1.8)
+9. J flat lay, 2 cups + pouch (1.2)
+10. K cup "Cool. Calm. Caffeinated." vs Dubai view — payoff (3.0, fade out)
+Dropped: 0746 (duplicate of D), 0744 (same take as K).
