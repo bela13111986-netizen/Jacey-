@@ -43,3 +43,5 @@ NOTE: restaurant footage belongs to another creator — get permission/credit be
 ## v4 (10.12) — only 3 venue shots (storefront, counter, barista; 1.8 s), no audio from that reel; D restored. 18.0 s.
 
 ## v5 (10.12) — sandwich shown ONCE: only D (manicure hand, kraft, src 4.8–6.6). Removed 0748 hook, C, 0748 hero. Venue 1.8 → G H I → 0747 tear → D → J → K. 13.8 s.
+
+## v6 (10.12) — v5 + Jacey bite (closeup crop, 1.0–4.0 s of the render) right after the manicure shot D, bite audio mixed at 0.7 under the music. 16.8 s.
