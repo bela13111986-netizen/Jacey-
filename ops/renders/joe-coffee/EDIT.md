@@ -39,3 +39,5 @@ Dropped: 0746 (duplicate of D), 0744 (same take as K).
 (5 x 0.6 s, cropped 540x960 top area to remove burned-in subtitles, no girl) → G, H, I, 0747 tear, C,
 0748 hero, J, K. D (kraft wrap) dropped to fit 18 s music.
 NOTE: restaurant footage belongs to another creator — get permission/credit before paid posting.
+
+## v4 (10.12) — only 3 venue shots (storefront, counter, barista; 1.8 s), no audio from that reel; D restored. 18.0 s.
