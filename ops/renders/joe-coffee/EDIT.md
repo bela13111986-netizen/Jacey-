@@ -33,3 +33,9 @@ Order (cuts on 0.6 s beat):
 9. J flat lay, 2 cups + pouch (1.2)
 10. K cup "Cool. Calm. Caffeinated." vs Dubai view — payoff (3.0, fade out)
 Dropped: 0746 (duplicate of D), 0744 (same take as K).
+
+## v3 (10.12) — + restaurant shots from ref/joe_restaurant.mp4 (third-party "set the table" reel)
+18.0 s. Hook sandwich (1.2) → store: storefront, counter, barista, pastries, pink drink at storefront
+(5 x 0.6 s, cropped 540x960 top area to remove burned-in subtitles, no girl) → G, H, I, 0747 tear, C,
+0748 hero, J, K. D (kraft wrap) dropped to fit 18 s music.
+NOTE: restaurant footage belongs to another creator — get permission/credit before paid posting.
