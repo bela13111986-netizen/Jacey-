@@ -56,3 +56,6 @@ NOTE: restaurant footage belongs to another creator — get permission/credit be
 - Base: v9. Voice: Higgsfield text2speech_v2 (ElevenLabs), saved voice Jacey-2 (element 2fd92fed…), 3 lines, 0.6 credits.
 - Lines at 0.15 s / 5.8 s / 13.0 s; music ducked under voice (sidechaincompress), bite crunch kept at 9.6 s; loudnorm −14 LUFS.
 - Burned-in subtitles (Inter Display Medium, 58 px, y=70%).
+
+## v11 — no background music (joe_coffee_montage_v11_nomusic.mp4)
+- v10 picture + subtitles; audio = Jacey-2 voice lines + bite crunch only (music removed per Bella). 15.6 s.
