@@ -47,3 +47,5 @@ NOTE: restaurant footage belongs to another creator — get permission/credit be
 ## v6 (10.12) — v5 + Jacey bite (closeup crop, 1.0–4.0 s of the render) right after the manicure shot D, bite audio mixed at 0.7 under the music. 16.8 s.
 
 ## v7 (10.12) — bite shot grade-matched to iPhone footage (sat x1.6, warmer U-3.5/V+2.5), cropped to face 2.2–4.0 s so the chunky fingers are out of frame. 15.6 s.
+
+## v8 (10.12) — bite back to original colour, tighter crop (252x448 @150,110) so only fingertips show; flat lay J removed (cups+pouch already in final balcony shot). Venue → G H I → tear → D → bite 3.0 → K. 15.6 s.
