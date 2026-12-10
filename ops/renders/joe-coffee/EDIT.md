@@ -59,3 +59,6 @@ NOTE: restaurant footage belongs to another creator — get permission/credit be
 
 ## v11 — no background music (joe_coffee_montage_v11_nomusic.mp4)
 - v10 picture + subtitles; audio = Jacey-2 voice lines + bite crunch only (music removed per Bella). 15.6 s.
+
+## v12 — Sienna voice, no music (joe_coffee_montage_v12_sienna.mp4)
+- Preset voice Sienna (41023a48…), 3 lines, 0.6 credits. Line 1 pause tightened + atempo 1.04. Lines at 0.15 / 6.4 / 13.0 s; bite crunch 9.6 s; subtitles retimed.
