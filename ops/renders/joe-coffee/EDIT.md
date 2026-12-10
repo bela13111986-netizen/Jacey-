@@ -41,3 +41,5 @@ Dropped: 0746 (duplicate of D), 0744 (same take as K).
 NOTE: restaurant footage belongs to another creator — get permission/credit before paid posting.
 
 ## v4 (10.12) — only 3 venue shots (storefront, counter, barista; 1.8 s), no audio from that reel; D restored. 18.0 s.
+
+## v5 (10.12) — sandwich shown ONCE: only D (manicure hand, kraft, src 4.8–6.6). Removed 0748 hook, C, 0748 hero. Venue 1.8 → G H I → 0747 tear → D → J → K. 13.8 s.
