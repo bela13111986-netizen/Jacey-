@@ -1,0 +1,10 @@
+01 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/d592fadd-video_part_1.mov 4.6 1.8 1.05 own_creek_towers
+02 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/117870b6-video_part_3.mov 0.2 1.8 1.1 own_blue_towers
+03 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/cdeed721-2451613866373470833.mp4 5.0 1.8 1.0 IG_fountains
+04 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/103a430c-video_part_2.mov 27.0 1.8 1.05 own_xmas_tree
+05 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/103a430c-video_part_2.mov 30.2 1.6 1.1 own_tower_lights
+06 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/cdeed721-2451613866373470833.mp4 7.0 1.0 1.0 IG_abra_boat
+07 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/103a430c-video_part_2.mov 35.9 2.0 1.1 own_skyline_water
+08 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/5d855b9d-IMG_0545.mov 0.0 2.2 1.05 own_palms_creek
+09 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/9e79ff44-6337337304471195787.mp4 1.0 2.0 1.45 IG_terrace_burj
+10 /root/.claude/uploads/ea5b4c48-70b2-5a62-b4cb-198ad79ba601/5d855b9d-IMG_0545.mov 4.6 2.0 1.05 own_white_promenade
