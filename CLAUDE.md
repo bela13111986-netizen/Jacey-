@@ -1,6 +1,7 @@
 # Bella's standing rules (mandatory)
 
 ## Generation in Higgsfield
+- **NEVER generate images (pictures) in Higgsfield at all** (Bella, 11.12: "Никогда больше картинки не генерируй там"). No storyboard frames, no edits of photos, no image models. Storyboards are text only or built for free from existing files.
 - **NEVER generate anything without Bella's explicit command** for that specific step ("запускай", "генерируй", "да").
   If her command is ambiguous (unclear resolution, duration, number of parts), ask first and do not launch anything.
 - **Video: always 480p and 9:16** (the cheapest option). Seedance 2.5, 10 s, 480p = 30 credits (720p = 70, 1080p = 160).
