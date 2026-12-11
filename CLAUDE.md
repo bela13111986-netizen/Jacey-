@@ -20,3 +20,13 @@
 - Lips: do NOT make them smaller (Bella, 08.12, overrides the earlier allowance). The whole face stays exactly as in the reference.
 - Reference for ALL ads, brand and company videos: `assets/jacey_ref_2026-12-08.png` (Higgsfield media 7a617dd0-70e8-4725-a0c9-cd0d16021e77).
 - Shoot her flatteringly: soft diffused light, three-quarter angles, elegant styling.
+
+## Outreach to brands (Bella, 11.12) — no mistakes allowed
+Act as a senior marketer from the first message. Checklist before ANY outreach, every point mandatory:
+1. Recipient = a decision maker (marketing / brand / social media manager by name, or a marketing@/pr@/partnerships@ address). Never reservations@, customercare@, booking@ etc.
+2. Brand checked in Instagram: ≥11K followers, posted in the last 2–3 weeks, based in Dubai.
+3. Each message personal: names a current product/campaign of the brand and offers one concrete idea for it.
+4. Proof inside: showreel link and, for priority brands, a ready sample video made for that brand.
+5. Max 10–12 emails a day, spaced out (never batches within minutes), from Jacey's mailbox.
+6. Follow-up planned at send time: day 3–4, then day 8; logged in ops/sales with dates, then actually sent on those dates.
+7. Every send only after Bella's explicit "да".
