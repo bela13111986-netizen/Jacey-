@@ -1,6 +1,6 @@
 # «Night Drive» — ремейк 1:1 (11.12), Seedance 2.5, 13 с, 480p, 9:16 = 39 кредитов
 Исходник: видео Беллы 11.12 (12,9 с, 720×1280). Песня: оригинальная дорожка исходника (ops/renders/night-drive/ref_song.m4a) — накладывается на готовое видео при сборке (часть плана, не правка).
-Референсы: @image1 = assets/jacey_ref_redlips_2026-12-11.jpg (новое фото Беллы), @image2 = assets/jacey_ref_2026-12-08.png (официальный, media 7a617dd0-…).
+Референс (единственный, по решению Беллы 11.12): @image1 = assets/jacey_ref_redlips_2026-12-11.jpg — лицо, красная помада и красная повязка на шее именно как на этом фото.
 
 ## Покадровый разбор исходника
 - 0,0–3,0 — съёмка из соседней машины, едущей слева рядом. Камера на уровне окна водителя, движется вдоль двери чёрного угловатого внедорожника; сверху смазанная листва и фонари. Она за рулём, в профиль, смотрит вперёд, лёгкая улыбка.
@@ -14,10 +14,11 @@
 - 10,8–12,9 — нижний ракурс сзади-сбоку: внедорожник уезжает по ночной улице, горят задние фонари, над ним фонарь, камера слегка покачивается.
 
 ## Изменения (по ТЗ Беллы)
-- Лицо — Jacey по @image1/@image2; в профиле нос с горбинкой как на референсах (Белла попросила указать).
+- Лицо — только по @image1 (фото с красной помадой); в профиле нос с горбинкой (Белла попросила указать).
+- Образ как на фото: красная помада, красная повязка-чокер на шее, красный топ.
 - Машина белая, без значков и номеров.
 - Смех — мягкий и женственный, без широкого хохота (правило Jacey). Брекетов нет.
-- Одежда скромная: чёрный пиджак, закрытая горловина.
+- Одежда скромная: красный топ с закрытой линией груди + красный чокер, сверху чёрный пиджак.
 
 ## Промпт (Seedance 2.5)
 ```
@@ -25,7 +26,7 @@
 
 STORY: A woman drives a white luxury SUV at night; a friend films her from the car alongside. She notices the camera, waves playfully, laughs softly and drives ahead. FINAL GOAL: carefree, glamorous night-drive energy that makes the viewer want to replay it.
 
-IDENTITY: SHE ALWAYS means the woman in @image1 and @image2 — the same person; face, nose, full lips, eyes, brows, skin and hair exactly as in the references, never altered. In profile her nose keeps its distinctive bridge hump exactly as in the references — never straighten or shorten it. Do not make the lips smaller. DO NOT use any reference as the first frame. She is alone in the car. Wardrobe: black tailored blazer over a black high-neck top, thin gold watch on her left wrist.
+IDENTITY: SHE ALWAYS means the woman in @image1 — face, nose, full lips, eyes, brows, skin and hair exactly as in @image1, never altered. In profile her nose keeps its distinctive bridge hump exactly as in @image1 — never straighten or shorten it. Do not make the lips smaller. Makeup exactly as in @image1: bold matte red lipstick. DO NOT use any reference as the first frame. She is alone in the car. Wardrobe exactly as in @image1: red fitted top with the red fabric band (choker) around her neck, plus an open black tailored blazer over it; thin gold watch on her left wrist. Chest covered.
 
 CAR: a white, boxy, luxury off-road SUV with square windows and a round side mirror; no badges, no logos, no readable plates. It stays white in every frame.
 
@@ -42,7 +43,7 @@ GEOGRAPHY: the camera car drives on HER left, parallel, in the next lane; we see
 10.8–13.0 s — CAMERA: low angle from road level behind and to the left of the SUV, slight upward tilt, gentle handheld sway: the white SUV drives away down the boulevard, red tail lights glowing, a tall streetlight and dark trees above. FINAL FRAME: the white SUV moving away into the night, tail lights glowing, streetlight flare top-left. Hard cut.
 
 NEGATIVE: no face change, no straightened nose, no smaller lips, no extra passengers, no second woman, no black car, no logos, no readable plates, no text, no duplicated hands, no wide laugh, no squint, no wink, no slow motion, no HDR.
-HARD RULES: face = @image1/@image2; nose hump visible in profile; car always white; she is the driver; one continuous shot until the white flash, then the low rear shot; no dialogue audio, no music.
+HARD RULES: face, red lipstick and red neck band = @image1; nose hump visible in profile; car always white; she is the driver; one continuous shot until the white flash, then the low rear shot; no dialogue audio, no music.
 ```
 
 ## Раскадровка (Nano Banana Pro, 4 кадра, 9:16 = 8 кредитов)
