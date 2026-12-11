@@ -10,7 +10,7 @@
 | 2 | Dima Ayad | Dima Ayad, founder | dima@dimaayad.com | 11.12 07:57 UTC | |
 | 3 | goshá | Natalia Shustova, founder | natalia@goshaflowers.com | 11.12 08:09 UTC | |
 | 4 | Tabchilli | Maher El-Tabchy, founder | maher@tabchilli.com | 11.12 08:21 UTC | |
-| 5 | Shoeq | Kate Tavener, founder | kate@shoeq.ae | | |
+| 5 | Shoeq | Kate Tavener, founder | kate@shoeq.ae | 11.12 08:33 UTC | |
 | 6 | Co Chocolat | Iman Suguitan, CEO | iman.s@cochocolat.com | | |
 | 7 | L'Afshar | Lilian Afshar, founder | lilian@lafshar.com | | |
 | 8 | Bil Arabi | Nadine Kanso, founder | nadine@bilarabi.com | | |
