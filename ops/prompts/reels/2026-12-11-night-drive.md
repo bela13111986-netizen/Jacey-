@@ -24,6 +24,8 @@
 ```
 13-second photorealistic vertical 9:16 night car-to-car tracking reel, shot like a real handheld phone/gimbal clip from a neighbouring car: night city boulevard lined with trees and warm sodium streetlights, motion-blurred foliage and bokeh lights, natural low-light grain, authentic skin micro-texture, natural colour, no HDR, no plastic skin, no yellow or orange cast. Ambient road sound only, no music.
 
+REFERENCE VIDEO: @video1 is the motion, camera and timing reference. Recreate it one-to-one: the same camera path, framing, focus breathing, white flash transition, final low rear shot, the same gestures and timing of the driver. Replace the woman in @video1 with the woman from @image1 and the black SUV with a white one. Do not copy the face, hair or clothes of the woman in @video1.
+
 STORY: A woman drives a white luxury SUV at night; a friend films her from the car alongside. She notices the camera, waves playfully, laughs softly and drives ahead. FINAL GOAL: carefree, glamorous night-drive energy that makes the viewer want to replay it.
 
 IDENTITY: SHE ALWAYS means the woman in @image1 — face, nose, full lips, eyes, brows, skin and hair exactly as in @image1, never altered. In profile her nose keeps its distinctive bridge hump exactly as in @image1 — never straighten or shorten it. Do not make the lips smaller. Makeup exactly as in @image1: bold matte red lipstick. DO NOT use any reference as the first frame. She is alone in the car. Wardrobe exactly as in @image1: red fitted top with the red fabric band (choker) around her neck, plus an open black tailored blazer over it; thin gold watch on her left wrist. Chest covered.
@@ -56,3 +58,7 @@ HARD RULES: face, red lipstick and red neck band = @image1; nose hump visible in
 Готовое видео 13 с + оригинальная песня из исходника (обрезка по 13 с, лёгкое затухание в конце), loudnorm −14. Больше ничего.
 
 ## Итого: раскадровка 8 кр. + видео 39 кр. = 47 кредитов.
+
+## Запуск (11.12, команда Беллы: «сразу создавай, видео как референс, 480, 9:16»)
+Раскадровку Белла отменила. @image1 = Higgsfield e60dcf5e-d8c2-4944-93a3-20e433f42e27, @video1 = b0303f55-b152-4b7a-8dca-5e0aa4c6e5be. generate_audio=false (песня накладывается из исходника).
+Job: ff945138-77f4-48fc-b8f9-11eafcd3932f (39 кредитов), запущено 14:44 UTC.
