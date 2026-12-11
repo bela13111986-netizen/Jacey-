@@ -13,4 +13,4 @@
 | 5 | Shoeq | Kate Tavener, founder | kate@shoeq.ae | 11.12 08:33 UTC | |
 | 6 | Co Chocolat | Iman Suguitan, CEO | iman.s@cochocolat.com | 11.12 08:45 UTC | |
 | 7 | L'Afshar | Lilian Afshar, founder | lilian@lafshar.com | 11.12 08:57 UTC | |
-| 8 | Bil Arabi | Nadine Kanso, founder | nadine@bilarabi.com | | |
+| 8 | Bil Arabi | Nadine Kanso, founder | nadine@bilarabi.com | 11.12 09:09 UTC | |
