@@ -1,0 +1,57 @@
+# «Night Drive» — ремейк 1:1 (11.12), Seedance 2.5, 13 с, 480p, 9:16 = 39 кредитов
+Исходник: видео Беллы 11.12 (12,9 с, 720×1280). Песня: оригинальная дорожка исходника (ops/renders/night-drive/ref_song.m4a) — накладывается на готовое видео при сборке (часть плана, не правка).
+Референсы: @image1 = assets/jacey_ref_redlips_2026-12-11.jpg (новое фото Беллы), @image2 = assets/jacey_ref_2026-12-08.png (официальный, media 7a617dd0-…).
+
+## Покадровый разбор исходника
+- 0,0–3,0 — съёмка из соседней машины, едущей слева рядом. Камера на уровне окна водителя, движется вдоль двери чёрного угловатого внедорожника; сверху смазанная листва и фонари. Она за рулём, в профиль, смотрит вперёд, лёгкая улыбка.
+- 3,0–5,0 — камера подтягивается к окну; она слегка поворачивает голову, улыбается сама себе.
+- 5,0–6,0 — фокус «дышит», картинка уходит в мягкий расфокус.
+- 6,0–7,0 — фокус возвращается; окно крупно, она касается шеи / поправляет волосы, улыбается.
+- 7,0–8,3 — поворачивается в камеру, игриво машет ладонью у лица («привет»), смотрит прямо в объектив.
+- 8,3–9,5 — тёплая открытая улыбка, плечи разворачиваются к камере.
+- 9,5–10,6 — отворачивается вперёд, смеётся, что-то говорит; машина уходит чуть вперёд, в окне видно салон, свет плафонов, её рука на руле.
+- 10,6–10,8 — белая вспышка-переход.
+- 10,8–12,9 — нижний ракурс сзади-сбоку: внедорожник уезжает по ночной улице, горят задние фонари, над ним фонарь, камера слегка покачивается.
+
+## Изменения (по ТЗ Беллы)
+- Лицо — Jacey по @image1/@image2; в профиле нос с горбинкой как на референсах (Белла попросила указать).
+- Машина белая, без значков и номеров.
+- Смех — мягкий и женственный, без широкого хохота (правило Jacey). Брекетов нет.
+- Одежда скромная: чёрный пиджак, закрытая горловина.
+
+## Промпт (Seedance 2.5)
+```
+13-second photorealistic vertical 9:16 night car-to-car tracking reel, shot like a real handheld phone/gimbal clip from a neighbouring car: night city boulevard lined with trees and warm sodium streetlights, motion-blurred foliage and bokeh lights, natural low-light grain, authentic skin micro-texture, natural colour, no HDR, no plastic skin, no yellow or orange cast. Ambient road sound only, no music.
+
+STORY: A woman drives a white luxury SUV at night; a friend films her from the car alongside. She notices the camera, waves playfully, laughs softly and drives ahead. FINAL GOAL: carefree, glamorous night-drive energy that makes the viewer want to replay it.
+
+IDENTITY: SHE ALWAYS means the woman in @image1 and @image2 — the same person; face, nose, full lips, eyes, brows, skin and hair exactly as in the references, never altered. In profile her nose keeps its distinctive bridge hump exactly as in the references — never straighten or shorten it. Do not make the lips smaller. DO NOT use any reference as the first frame. She is alone in the car. Wardrobe: black tailored blazer over a black high-neck top, thin gold watch on her left wrist.
+
+CAR: a white, boxy, luxury off-road SUV with square windows and a round side mirror; no badges, no logos, no readable plates. It stays white in every frame.
+
+GEOGRAPHY: the camera car drives on HER left, parallel, in the next lane; we see the SUV's left side and the driver's window. She sits in the driver's seat (left-hand drive), facing forward = frame right.
+
+0.0–3.0 s — CAMERA: medium shot of the SUV's driver door and window from the next lane, lens at window height, slow lateral drift along the door toward the window; motion-blurred trees and streetlights above the roofline. ACTION: she drives in profile, both hands on the wheel, eyes on the road, a calm private smile. Her expression says: "This is my night."
+3.0–5.0 s — CAMERA: gentle push toward the open window. ACTION: she tilts her head slightly, smiles to herself.
+5.0–6.0 s — CAMERA: natural focus breathing — the image drifts softly out of focus, then starts to return.
+6.0–7.0 s — CAMERA: sharp again, window fills most of the frame. ACTION: she touches the side of her neck lightly with her right hand, still smiling forward.
+7.0–8.3 s — CAMERA: steady on the window. ACTING: EVENT — she senses the camera. REACTION — her eyes find the lens first. BEAT. RESPONSE — she turns her face to the camera and gives a quick playful wave with her right palm near her face, looking straight into the lens. Her expression says: "I see you."
+8.3–9.5 s — CAMERA: steady, slight handheld sway. ACTING: a warm open smile, shoulders turn slightly toward the camera, a soft breathy laugh — feminine, not wide, no squint.
+9.5–10.6 s — CAMERA: the SUV pulls slightly ahead, the camera slides past the window to see the lit interior — soft cabin dome lights, her right hand back on the steering wheel. ACTING: she faces the road again, laughing softly, lips moving as if saying something light.
+10.6–10.8 s — a quick white flash transition (camera exposure flare).
+10.8–13.0 s — CAMERA: low angle from road level behind and to the left of the SUV, slight upward tilt, gentle handheld sway: the white SUV drives away down the boulevard, red tail lights glowing, a tall streetlight and dark trees above. FINAL FRAME: the white SUV moving away into the night, tail lights glowing, streetlight flare top-left. Hard cut.
+
+NEGATIVE: no face change, no straightened nose, no smaller lips, no extra passengers, no second woman, no black car, no logos, no readable plates, no text, no duplicated hands, no wide laugh, no squint, no wink, no slow motion, no HDR.
+HARD RULES: face = @image1/@image2; nose hump visible in profile; car always white; she is the driver; one continuous shot until the white flash, then the low rear shot; no dialogue audio, no music.
+```
+
+## Раскадровка (Nano Banana Pro, 4 кадра, 9:16 = 8 кредитов)
+1. 0,5 с — профиль за рулём белого внедорожника, ночь, смазанная листва.
+2. 7,5 с — машет ладонью в камеру, смотрит в объектив.
+3. 9,0 с — мягкий смех, плечи к камере.
+4. 12,0 с — нижний ракурс сзади: белый внедорожник уезжает, задние фонари, фонарь.
+
+## Монтаж
+Готовое видео 13 с + оригинальная песня из исходника (обрезка по 13 с, лёгкое затухание в конце), loudnorm −14. Больше ничего.
+
+## Итого: раскадровка 8 кр. + видео 39 кр. = 47 кредитов.
