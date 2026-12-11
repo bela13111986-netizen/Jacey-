@@ -62,3 +62,6 @@ HARD RULES: face, red lipstick and red neck band = @image1; nose hump visible in
 ## Запуск (11.12, команда Беллы: «сразу создавай, видео как референс, 480, 9:16»)
 Раскадровку Белла отменила. @image1 = Higgsfield e60dcf5e-d8c2-4944-93a3-20e433f42e27, @video1 = b0303f55-b152-4b7a-8dca-5e0aa4c6e5be. generate_audio=false (песня накладывается из исходника).
 Job: ff945138-77f4-48fc-b8f9-11eafcd3932f (39 кредитов), запущено 14:44 UTC.
+
+## Замена лица (11.12, «да» Беллы)
+Seedance 2.5 video_edit, 480p, 46 кр. Источник: ff945138 (наш ролик). Лицо: 0b7049bf (эталон с красными губами). Job: 606234b6-84c7-4fd6-a651-b098a281669d.
