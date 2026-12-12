@@ -16,6 +16,14 @@
   Bella approves the script, then the storyboard of the whole film, and only then individual generations.
   Never generate parts piecemeal and glue them together afterwards.
 
+## Every Jacey video speaks to brands (Bella, 12.12)
+Every Jacey video must show brands what she can do for them. Before any script, name:
+1. the brand category it sells to (beauty, fashion, F&B/cafe, hotel/resort, car, real estate, jewellery, tech);
+2. the product moment: Jacey uses, wears, tastes or presents a product in a way a brand could buy as an ad;
+3. the hook in the first 2 s with her face, and an end frame with space for a logo or packshot;
+4. a caption that ends with a soft offer (e.g. "Brands: this could be your product. DM for collabs").
+No video that is only scenery or mood without a sellable product moment.
+
 ## Jacey's look (Bella, 08.12)
 - The nose is Jacey's signature: NEVER change it.
 - Lips: do NOT make them smaller (Bella, 08.12, overrides the earlier allowance). The whole face stays exactly as in the reference.
