@@ -82,3 +82,5 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 ## RELAUNCH 13.12 (Bella: "давай попробуем", look exactly as photo except bag)
 - Dress ref changed to blue chiffon ruffle dress, bag removed: 96060f65-faaa-4bf2-bbb2-857ef5ffa9da (blue_dress_nobag.png). Her watch on LEFT wrist, silver heeled mules, no bag/rings/bracelets.
 - Part A job 843fbdb0-fdf0-46fa-aacf-bb274b05bbb7 (45 credits)
+- Part A completed (passed filter). File ops/renders/portofino97/partA.mp4.
+- Check: Portofino aerial and bottle macro strong; man face/outfit/watch on left OK; dress came out halter-neck. Flaws: spray bottle in her hand in shot 1 is a small round atomiser, not the flask; a gold bracelet on her RIGHT wrist (shot 1, also shot 5); her hair curlier in shot 5 than in shot 1.
