@@ -116,3 +116,4 @@ Order: fix 0–3.2 (spray, master face) → A 3.0–5.375 (bottle macro) → fix
 Grade: memory warm + grain + vignette; present clean. Old-face shots removed. Segments + script in ops/renders/portofino97/edit/.
 - v2: Bella's own Polaroid with handwritten 'Portofino 97' (edit/polaroid_bella.png), 1.8 s. Final films are kept out of git (too large); rebuild from edit/ segments with edit/list.txt.
 - v3: twirl (s07) removed at Bella's request; hands → kiss directly. 39.7 s. list: edit/list_v3.txt
+- v4: Bella rejected the fix clip entirely. Opening back to original Part A spray 0–3 + bottle macro 3–5.375 → white flash → aerial; old face CU (A 5.375–7.29) left out. No twirl. 37.5 s. list: edit/list_v4.txt
