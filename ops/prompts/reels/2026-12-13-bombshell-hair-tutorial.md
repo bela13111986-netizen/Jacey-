@@ -96,3 +96,9 @@ HARD RULES: face identical to @image1 in every frame; lips never smaller; robe w
 ```
 
 Jobs: Part A a2acb87c-2257-48c1-9bff-8a426ec76f9f, Part B 1d58a0f6-2505-4811-9a16-745717e8f879 (2 x 45 credits).
+
+## RESULT (13.12)
+- Both parts completed. Voice: text2speech_v2 elevenlabs, element Jacey-2, 5 lines, 0.75 credits.
+- Montage (free, ffmpeg): A+B = 30.08 s, upscaled to 1080x1920, VO at 0.3/5.2/9.2/12.5/25.5 s, handwritten "Big hair secret" 0-3 s, product captions 5.3-9 s and 9.2-12.5 s, soft dryer noise 12.6-17.2 s.
+- File: ops/renders/bombshell-hair/bombshell_hair_v1.mp4
+- Known flaws: Part B opens on a blurred frizz ball (~0-1 s); hot rollers instead of pin curls; hair darker when wet than when finished.
