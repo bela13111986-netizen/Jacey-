@@ -115,3 +115,4 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 Order: fix 0–3.2 (spray, master face) → A 3.0–5.375 (bottle macro) → fix 3.2–5.17 (mist, white flash) → A 7.29–10.83 (aerial) → A 10.83–15.04 (quay, back view) → B 0–4.1 (hand, palms) → fix 5.17–10.04 (twirl) → B 11.8–15.04 (kiss) → C 0–5.79 (wave, boat) → C 5.79–9.0 cropped (hides hull lettering) → Polaroid 1.6 s (no text) → C 9.0–15.04 (present terrace, packshot).
 Grade: memory warm + grain + vignette; present clean. Old-face shots removed. Segments + script in ops/renders/portofino97/edit/.
 - v2: Bella's own Polaroid with handwritten 'Portofino 97' (edit/polaroid_bella.png), 1.8 s. Final films are kept out of git (too large); rebuild from edit/ segments with edit/list.txt.
+- v3: twirl (s07) removed at Bella's request; hands → kiss directly. 39.7 s. list: edit/list_v3.txt
