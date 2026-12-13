@@ -119,3 +119,4 @@ Grade: memory warm + grain + vignette; present clean. Old-face shots removed. Se
 - v4: Bella rejected the fix clip entirely. Opening back to original Part A spray 0–3 + bottle macro 3–5.375 → white flash → aerial; old face CU (A 5.375–7.29) left out. No twirl. 37.5 s. list: edit/list_v4.txt
 - v5: Part A restored in full (0–15.04, incl. face CU + mist), then B hands, B kiss, C with Bella's Polaroid. 39.4 s. list: edit/list_v5.txt
 - v6: v5 + 0.35 s dissolve at the A→B join (frame jump while she walks to him). 39.1 s. list: edit/list_v6.txt
+- v7: removed stray last frames (terrace frame before the Polaroid at end of boat shot; quay frame at end of aerial). 39.0 s.
