@@ -1,7 +1,7 @@
 # Portofino '97 — Part C: storyboard prompt for ChatGPT (Bella makes the frames herself)
 
 Attach in this order:
-1. assets/jacey_etalon_2026-12-11.png — HER face
+1. assets/jacey_ref_ponytail_2026-12-09.jpg — HER face (ads reference, Bella 13.12)
 2. assets/refs_incoming/perfume-portofino/blue_dress_nobag.png — HER look
 3. assets/refs_incoming/perfume-portofino/man_face.png — HIS face
 4. assets/refs_incoming/perfume-portofino/man_outfit.png — HIS outfit
