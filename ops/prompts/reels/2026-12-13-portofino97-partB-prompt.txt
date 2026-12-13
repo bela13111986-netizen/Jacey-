@@ -1,0 +1,33 @@
+PORTOFINO '97 — PART B "THE RUN TO THE SEA". 15 seconds, one continuous cinematic memory sequence, summer 1997, Portofino harbour. Shot on 35mm Kodak Vision3 250D, natural film grain, soft halation on highlights, warm late-afternoon golden sun, believable natural light, authentic skin microtexture, realistic chiffon fabric physics, no HDR, no plastic skin, no beauty filter.
+
+OPENING FRAME: the video begins EXACTLY on the provided start frame (the last frame of Part A): same quay, same light, same positions, same people, same clothes. Continue the motion from it seamlessly, no jump, no new location at second 0.
+
+REFERENCES (never merge faces, never swap clothes between people):
+@image1 = THE WOMAN. Her face, nose, lips, eyes, jawline, chin and skin exactly as in @image1, unchanged in every frame. Same hairstyle as in the start frame, unchanged.
+@image2 = HER LOOK, FRONT, exactly as in @image2: the powder-blue chiffon dress with cascading diagonal ruffles and asymmetric high-low ruffled hem, thin straps, the same neckline as @image2; the two-tone wristwatch on her LEFT wrist; the silver embellished heeled mules. NO handbag, NO bag, NO purse anywhere, her hands are empty.
+@image3 = THE SAME DRESS FROM THE BACK, exactly as in @image3: whenever we see her back, the dress back must look exactly like @image3.
+@image4 = THE MAN. His face exactly as in @image4, unchanged in every frame.
+@image5 = HIS OUTFIT exactly as in @image5: navy polo shirt, white trousers, brown belt, brown loafers, steel wristwatch on his LEFT wrist.
+Nobody else is a main character. A few distant background passers-by are allowed, small and out of focus.
+
+GEOGRAPHY (keep it logical): they are on the flat stone harbour quay beside moored wooden boats, the pastel Portofino houses behind them. They run along the same flat stone promenade, boats on their left side of frame, toward the harbour mouth, and stop on a flat, smooth stone platform at the water's edge at the end of the promenade. Flat even stone only, no jagged rocks, no climbing, no stairs — she is in heels.
+
+TIMELINE:
+0.0–2.0s — CAMERA: medium two-shot, 40mm, eye level, gentle handheld drift forward, continuing from the start frame. ACTION: she takes the last two steps toward him, smiling with shy disbelief; he holds out his RIGHT hand to her, palm open, a warm half smile. Her eyes go to his hand first, then to his eyes. SOUND: harbour ambience, gulls, water lapping against hulls, her heels on stone.
+2.0–4.5s — CAMERA: close-up insert on the hands, 85mm, shallow depth of field, the sunlit harbour bokeh behind. ACTION: his RIGHT hand takes her LEFT hand (her watch visible on her left wrist, his watch on his left wrist out of this frame); palms press together and their fingers interlace one by one, firmly, palm to palm. No rings, no bracelets on either hand. Then he gives a gentle pull and both hands start moving out of frame to the right — a motivated cut on the pull. SOUND: soft fabric rustle, a breath of laughter.
+4.5–8.5s — CAMERA: side tracking shot at running speed, 35mm, waist height, smooth like a dolly on the quay, then the camera lets them run slightly ahead. ACTION: they run hand in hand, still interlocked, along the flat stone promenade past the moored boats toward the harbour mouth, both laughing naturally (soft laugh, no wide open mouth, no grimace). Her chiffon ruffles and hem flow back in the wind with real weight; she runs lightly and carefully in her heels. He glances back at her as he runs. SOUND: footsteps on stone, wind, their laughter, gulls.
+8.5–11.0s — CAMERA: medium wide, 35mm, the camera arrives with them and begins a slow arc around them. ACTION: they stop on the flat stone platform at the water's edge; a small wave breaks against the stone below and a fine spray rises in the sunlight behind them; she gasps and laughs as the spray catches the light; he draws her close by the interlocked hand, his other hand settling gently at her waist. Eye contact; the laughter softens into a quiet look. Her expression says: "this is the moment." SOUND: the wave crash, spray hiss, wind.
+11.0–15.0s — CAMERA: slow continuous 180-degree circle around the couple, 50mm, low sun behind them so they become near-silhouettes with golden rim light and halation, sea sparkle behind. ACTION: a tender, unhurried kiss, foreheads touching first, then the kiss; the wind moves her hair and the dress ruffles; tiny drops of spray drift through the backlight. Hold the kiss until the very end. FINAL FRAME: backlit silhouette of the kiss against the glittering sea, golden haze, hard end.
+DIALOGUE: none. No spoken words, no voiceover. SOUND only as described, with a soft romantic ambient tone.
+
+PACING: no static hold longer than 2 seconds, every cut is motivated by movement (the offered hand, the pull, the stop, the wave). Calm, elegant, cinematic, not rushed.
+
+HARD RULES:
+- Her face always exactly @image1; his face always exactly @image4; never merge or change faces, never change her nose or make her lips smaller.
+- Dress exactly as @image2 from the front and @image3 from the back, identical through the whole clip.
+- NO bag, NO perfume bottle, NO product anywhere in this clip.
+- NO rings, NO bracelets on either person. Her watch on her LEFT wrist, his watch on his LEFT wrist, always.
+- She keeps the silver heeled mules; flat smooth stone ground only, no rocks to climb.
+- Hands: his RIGHT hand with her LEFT hand, fingers interlaced palm to palm, exactly five fingers each, no extra hands.
+- No text, no captions, no logos, no watermarks, no split screen.
+- No teleporting, no location jump, no extra main characters, no slow motion of faces, no plastic skin, no HDR.

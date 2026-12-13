@@ -84,3 +84,9 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - Part A job 843fbdb0-fdf0-46fa-aacf-bb274b05bbb7 (45 credits)
 - Part A completed (passed filter). File ops/renders/portofino97/partA.mp4.
 - Check: Portofino aerial and bottle macro strong; man face/outfit/watch on left OK; dress came out halter-neck. Flaws: spray bottle in her hand in shot 1 is a small round atomiser, not the flask; a gold bracelet on her RIGHT wrist (shot 1, also shot 5); her hair curlier in shot 5 than in shot 1.
+
+## PART B — launched 13.12 (Bella: "Ну давай тогда делай…")
+- Job 69c8077a-2821-4168-8690-301187b114cb, seedance_2_5 omni_reference, 15 s, 480p, 9:16, audio, 45 credits.
+- start_image = Part A last frame (media 3cd6e329-2f0a-40c1-9647-6560639f9652).
+- refs: etalon ee3c7131, dress front 96060f65, dress back from Part A c2829bf6-1c2a-42ce-9bd4-682e2e88d33a, David face 516daf14, David outfit b3ce41c8. No bottle.
+- Full prompt: ops/prompts/reels/2026-12-13-portofino97-partB-prompt.txt
