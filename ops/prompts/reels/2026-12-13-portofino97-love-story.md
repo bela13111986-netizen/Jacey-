@@ -78,3 +78,7 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 ## LAUNCHED 13.12: Part A job ae022128-90fd-45c7-8e93-b78d2c724736 (45 credits)
 - Result: job ae022128 blocked by Higgsfield filter ("Output may contain sensitive content"), 45 credits REFUNDED (21:19 UTC). Not relaunched.
 - Likely trigger: dress reference (off-shoulder, see-through lace showing skin/legs) + couple romance. Fix proposal: drop dress photo, describe dress in words with opaque lining; keep other refs.
+
+## RELAUNCH 13.12 (Bella: "давай попробуем", look exactly as photo except bag)
+- Dress ref changed to blue chiffon ruffle dress, bag removed: 96060f65-faaa-4bf2-bbb2-857ef5ffa9da (blue_dress_nobag.png). Her watch on LEFT wrist, silver heeled mules, no bag/rings/bracelets.
+- Part A job 843fbdb0-fdf0-46fa-aacf-bb274b05bbb7 (45 credits)
