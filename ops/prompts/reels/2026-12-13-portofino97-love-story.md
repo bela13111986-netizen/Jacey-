@@ -98,3 +98,6 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - Job 764474e8-b748-4ee2-b8f2-c48b72b7a47c, seedance_2_5 omni_reference, 15 s, 480p, 9:16, audio, 45 credits.
 - start_image = Part B last frame (4c4ea004-c798-45ed-8ee2-1b7518faa824); Jacey = NEW MASTER photo (678c9163-b774-42df-b913-396fe7c5e387); dress front 96060f65, back c2829bf6, David 516daf14 + b3ce41c8, bottle d720369a.
 - Prompt: ops/prompts/reels/2026-12-13-portofino97-partC-video-prompt.txt (+ "ignore the white top in @image1").
+- RESULT Part C (ops/renders/portofino97/partC.mp4, 15.04 s). Sent as is.
+  Good: seamless start from kiss silhouette; wave transition; Riva boat wide + Portofino; head-on-shoulder shot; present terrace with NEW master face, blue dress, watch on left; packshot bottle shape/colour/cap/label correct, clear sky.
+  Flaws: gibberish lettering "Lernahuha" on the boat hull (≈6.5–8 s); packshot bottle is centred and large, no free stone beside it for the Polaroid; present-day face differs from Parts A/B (old etalon there).
