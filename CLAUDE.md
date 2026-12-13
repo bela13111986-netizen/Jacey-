@@ -27,7 +27,8 @@ No video that is only scenery or mood without a sellable product moment.
 ## Jacey's look (Bella, 08.12)
 - The nose is Jacey's signature: NEVER change it.
 - Lips: do NOT make them smaller (Bella, 08.12, overrides the earlier allowance). The whole face stays exactly as in the reference.
-- ADS MASTER REFERENCE (Bella, 13.12: "она в белой кофте… нормально, красиво выглядит"): `assets/jacey_ref_ponytail_2026-12-09.jpg` (white tank top, hair gathered; Higgsfield media 8d7c39ee-f374-4fd6-8c80-27630a462eeb). Use THIS face for every brand/ad video and storyboard. Do NOT use `jacey_etalon_2026-12-11.png` for ads (Bella: "больше не бери это страшное лицо для реклам").
+- **THE ONLY MASTER REFERENCE (Bella, 13.12): `assets/jacey_MASTER_2026-12-13.jpg`** — white ribbed tank top, loose long waves, field at sunset. "Всегда это фото использую… для реклам, для каких-то красивых роликов. Только это фото." Use it for EVERY ad, brand video, beautiful reel and storyboard. Never swap in another Jacey photo; if unsure, ask Bella first.
+- Do NOT use `jacey_etalon_2026-12-11.png` or `jacey_ref_ponytail_2026-12-09.jpg` for ads (Bella: "больше не бери это страшное лицо для реклам").
 - Former master reference: `assets/jacey_etalon_2026-12-11.png` (Higgsfield media ee3c7131-3b94-417e-99c1-6364e9d533fb). The face must be exactly this one, never distorted (keep the chin and jawline).
 - Older reference: `assets/jacey_ref_2026-12-08.png` (Higgsfield media 7a617dd0-70e8-4725-a0c9-cd0d16021e77).
 - Shoot her flatteringly: soft diffused light, three-quarter angles, elegant styling.
