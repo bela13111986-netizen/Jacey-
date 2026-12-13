@@ -107,3 +107,6 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - Shot 1 (0–5): new present-day spray hook with MASTER face (replaces Part A 0–3 and 5.5–7, old face).
 - Shot 2 (5–10): static wide twirl at the water's edge (replaces Part B run 4.5–8.5 and 8.5–11.8); end_image = Part B frame 11.8 s (1217321a-718a-410c-8e2c-9932d222a901).
 - Planned film: new spray → Part A bottle macro → aerial → quay → Part B hands → twirl → Part B kiss 11.8–15 → Part C.
+- RESULT fix clip (ops/renders/portofino97/fix_hook_twirl.mp4, 10.04 s). Sent as is.
+  Good: master face in three-quarter, mist fills frame; static-camera twirl, dress flares, ends in embrace matching Part B 11.8 s.
+  Flaws: bracelet on her right wrist in the spray shot; bottle in hand is a small turquoise atomiser, not the exact flask; high slit shows leg during the twirl (~6.5 s).
