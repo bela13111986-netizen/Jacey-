@@ -120,3 +120,4 @@ Grade: memory warm + grain + vignette; present clean. Old-face shots removed. Se
 - v5: Part A restored in full (0–15.04, incl. face CU + mist), then B hands, B kiss, C with Bella's Polaroid. 39.4 s. list: edit/list_v5.txt
 - v6: v5 + 0.35 s dissolve at the A→B join (frame jump while she walks to him). 39.1 s. list: edit/list_v6.txt
 - v7: removed stray last frames (terrace frame before the Polaroid at end of boat shot; quay frame at end of aerial). 39.0 s.
+- v8_music: Cher feat. Eros Ramazzotti 'Più che puoi' (Bella's mp3, kept out of git). Song from 38.23 s so chorus 'Più' (45.52 s, word timestamps via faster-whisper) lands on the white flash at film 7.29 s. Original sound 22 %, music fade-in 0.6 s, fade-out 2.5 s, loudnorm -14.
