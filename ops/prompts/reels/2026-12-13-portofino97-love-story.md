@@ -93,3 +93,8 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - RESULT Part B (ops/renders/portofino97/partB.mp4, 15.04 s, 480x854, audio). Sent to Bella as is.
   Good: seamless start from Part A last frame; faces consistent; his outfit + watch on LEFT wrist; her two-tone watch on the hand he holds; no bag, no bottle, no rings; silver mules; logical route quay → promenade → flat stone edge; golden backlit kiss finale.
   Flaws: hands are clasped (his hand wraps hers), fingers NOT fully interlaced; possible thin band on her right wrist in the run (6–8 s); chiffon reads more sheer in backlight.
+
+## PART C — launched 13.12 (Bella: "Да")
+- Job 764474e8-b748-4ee2-b8f2-c48b72b7a47c, seedance_2_5 omni_reference, 15 s, 480p, 9:16, audio, 45 credits.
+- start_image = Part B last frame (4c4ea004-c798-45ed-8ee2-1b7518faa824); Jacey = NEW MASTER photo (678c9163-b774-42df-b913-396fe7c5e387); dress front 96060f65, back c2829bf6, David 516daf14 + b3ce41c8, bottle d720369a.
+- Prompt: ops/prompts/reels/2026-12-13-portofino97-partC-video-prompt.txt (+ "ignore the white top in @image1").
