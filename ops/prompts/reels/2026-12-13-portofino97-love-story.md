@@ -101,3 +101,9 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - RESULT Part C (ops/renders/portofino97/partC.mp4, 15.04 s). Sent as is.
   Good: seamless start from kiss silhouette; wave transition; Riva boat wide + Portofino; head-on-shoulder shot; present terrace with NEW master face, blue dress, watch on left; packshot bottle shape/colour/cap/label correct, clear sky.
   Flaws: gibberish lettering "Lernahuha" on the boat hull (≈6.5–8 s); packshot bottle is centred and large, no free stone beside it for the Polaroid; present-day face differs from Parts A/B (old etalon there).
+
+## FIX CLIP — launched 13.12 (Bella: "давай делай, создавай")
+- Job 7446b48d-d3d9-4a96-a504-6adb088161a2, seedance_2_5 omni_reference, 10 s, 480p, 9:16, audio, 30 credits.
+- Shot 1 (0–5): new present-day spray hook with MASTER face (replaces Part A 0–3 and 5.5–7, old face).
+- Shot 2 (5–10): static wide twirl at the water's edge (replaces Part B run 4.5–8.5 and 8.5–11.8); end_image = Part B frame 11.8 s (1217321a-718a-410c-8e2c-9932d222a901).
+- Planned film: new spray → Part A bottle macro → aerial → quay → Part B hands → twirl → Part B kiss 11.8–15 → Part C.
