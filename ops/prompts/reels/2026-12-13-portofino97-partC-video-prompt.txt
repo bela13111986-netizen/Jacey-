@@ -1,0 +1,51 @@
+PORTOFINO '97 — PART C "THE MEMORY, BOTTLED". 15 seconds, vertical 9:16, luxury fragrance film finale. Shot on ARRI Alexa 35 with a Kodak Vision3 250D 35mm film look, natural Mediterranean golden-hour sunlight, authentic skin microtexture, realistic chiffon fabric physics, organic film grain, soft halation on highlights, correct shallow depth of field. Palette: rich turquoise sea, ivory stone, natural gold. No HDR, no plastic skin, no beauty filter, no yellow or orange skin cast. Shots 1–3 are the 1997 memory (warmer, more grain, gentle vignette); shots 4–5 are the present day (cleaner, brighter, crisp).
+
+OPENING FRAME: the video begins EXACTLY on the provided start frame: the backlit kiss silhouette at the water's edge, same light, same pose. Continue from it seamlessly.
+
+REFERENCES (never merge faces, never swap clothes):
+@image1 = THE WOMAN. SHE ALWAYS means @image1. Her face, nose, lips, eyes, brows, chin, jawline and skin exactly as in @image1 in every shot where her face is visible. Her hair: long loose dark waves exactly as in @image1. Never change, beautify, slim or rejuvenate her face.
+@image2 = HER LOOK, FRONT, exactly as in @image2: the powder-blue chiffon ruffle dress, its neckline and ruffles exactly as shown; the two-tone wristwatch on her LEFT wrist; the silver embellished heeled mules. NO handbag, NO bag, NO purse.
+@image3 = THE SAME DRESS FROM THE BACK, exactly as in @image3.
+@image4 = THE MAN. HE ALWAYS means @image4. His face exactly as in @image4.
+@image5 = HIS OUTFIT ONLY: navy polo shirt, white trousers, brown leather belt, brown loafers, steel wristwatch on his LEFT wrist.
+@image6 = THE PRODUCT: the Portofino '97 perfume bottle exactly as in @image6 — flat rectangular turquoise lacquered flask, thin gold edge bands, tall ribbed gold cap, gold label "PORTOFINO '97 / VICTORIA BECKHAM". One bottle only, never in anyone's hand.
+Jewelry: her only jewelry is earrings and her watch. NO rings and NO bracelets on either person.
+
+TIMELINE:
+0.0–2.5s | SHOT 1 – THE WAVE (transition)
+CAMERA: from the kiss silhouette the camera pans smoothly right and down to the water's edge, ending low at water level, 35mm.
+ACTION: a clear turquoise wave rolls in and crashes on dark smooth rocks in slow motion, white spray flying toward the lens, sun sparkling in every drop. No people in the wave shot.
+SOUND: the deep rush and crash of the wave, spray hiss.
+
+2.5–6.0s | SHOT 2 – THE BOAT, WIDE
+CAMERA: hard cut on the spray. Tracking shot from a camera boat running parallel at the same speed, 35mm, slowly closing the distance, natural gentle sway of the sea.
+ACTION: a classic varnished mahogany 1960s Italian runabout speedboat glides across the calm turquoise sea at golden hour, a long white wake behind it, Portofino's green headland and pastel houses far in the background. He drives, she sits close beside him.
+SOUND: the soft purr of the boat engine, water rushing along the hull, wind.
+
+6.0–9.0s | SHOT 3 – HER HEAD ON HIS SHOULDER
+CAMERA: medium two-shot from the front three-quarter angle, 50mm, the camera boat now close and steady, very slow push-in.
+ACTION: he steers with his RIGHT hand on the wooden wheel; his LEFT arm (with his watch) rests around her shoulders. She sits at his left side, her head resting on his shoulder, eyes closed, a soft private smile of complete happiness. The wind moves her hair and the chiffon ruffles. He glances down at her tenderly. In the last 0.5 seconds both are almost still.
+SOUND: engine purr, wind, a soft breath.
+
+9.0–12.0s | SHOT 4 – PRESENT
+CAMERA: hard cut. Present day, the same pale limestone terrace high above Portofino from the first scene, 85mm, three-quarter close-up, soft sun behind her shoulder, very slow push-in.
+ACTION: the woman (@image1, same blue dress) stands alone at the balustrade with her eyes closed. She slowly opens her eyes as if waking from the memory; the faintest smile; her gaze lowers toward the balustrade in front of her.
+SOUND: light breeze, distant sea, one soft breath.
+
+12.0–15.0s | SHOT 5 – PACKSHOT
+CAMERA: hard cut. Completely static camera, 65mm, eye level with the top of the balustrade.
+ACTION: the Portofino '97 bottle (@image6) stands upright on the weathered limestone balustrade, label facing camera, sharp and legible. To the right of the bottle, an empty flat patch of stone in sunlight. The turquoise sea glitters softly out of focus behind; the upper third of the frame is clear pale sky with nothing in it. A band of warm sunlight slowly glides across the gold cap. No people, no hands. Hold to the end.
+SOUND: soft airy shimmer, breeze. FINAL FRAME: the bottle on the balustrade, clear sky above, hard end.
+
+DIALOGUE: none. No voiceover, no music.
+
+PACING: no static hold longer than 2 seconds except the final packshot; every cut is motivated (the spray, the boat, the closed eyes opening).
+
+HARD RULES:
+- Her face always exactly @image1; his face always exactly @image4; never merge or change faces; never change her nose; never make her lips smaller.
+- Dress exactly as @image2 from the front and @image3 from the back.
+- Bottle exactly as @image6, one bottle only, only in shot 5, never held.
+- NO bag, NO rings, NO bracelets. Her watch on her LEFT wrist, his watch on his LEFT wrist.
+- No running, no walking scenes, no exaggerated smiles, no wink.
+- No text, no captions, no logos, no watermarks, no split screen.
+- No teleporting, no extra main characters, no HDR, no plastic skin.
