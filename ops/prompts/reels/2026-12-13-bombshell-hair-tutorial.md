@@ -42,13 +42,12 @@ SOUND: none (voiceover added in post).
 HARD RULES: face identical to @image1 in every frame and every head angle, including upside down and profile; lips never smaller; robe wrapped high, no cleavage; correct hands with five fingers, never more than two hands; products keep their exact labels, no extra brands or text; the dryer and iron cords behave physically; no other people; no teleporting objects; the room stays the same in every shot.
 ```
 
-## VOICEOVER (Jacey, English, warm and calm, ~55 words)
-- 0.3 s: "Here's how I get my bombshell curls."
-- 3.2 s: "Start with damp hair."
-- 5.2 s: "A little L'Oréal Volume Extra Full mousse through the lengths…"
-- 9.2 s: "…and Queen For A Day by TIGI right at the roots."
-- 12.5 s: "Blow-dry upside down. That's the volume."
-- 18.5 s: "Big barrel, curl away from your face, pin it to cool."
-- 25.5 s: "Let them down… and that's it."
+## VOICEOVER (Jacey, English, warm, short; own words, not copied from the reference) — Bella 13.12
+- 0.3 s: "My secret to insane volume."
+- 5.2 s: "L'Oréal Volume mousse…"
+- 9.2 s: "…TIGI Queen For A Day at the roots."
+- 12.5 s: "Blow-dry upside down."
+- 25.5 s: "And that's it. Big hair, zero effort."
 
-Titles (ffmpeg, free): 0–3 s "Bombshell Hair ✨" in handwritten script; the product names on screen at 5–12 s.
+Titles (ffmpeg, free): 0–3 s "Big hair secret" in handwritten script; the product names on screen at 5–12 s.
+Robe: orange silk with lace (Bella confirmed). Background: Bella's apartment (curtain photo).
