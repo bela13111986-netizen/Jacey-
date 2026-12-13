@@ -90,3 +90,6 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 - start_image = Part A last frame (media 3cd6e329-2f0a-40c1-9647-6560639f9652).
 - refs: etalon ee3c7131, dress front 96060f65, dress back from Part A c2829bf6-1c2a-42ce-9bd4-682e2e88d33a, David face 516daf14, David outfit b3ce41c8. No bottle.
 - Full prompt: ops/prompts/reels/2026-12-13-portofino97-partB-prompt.txt
+- RESULT Part B (ops/renders/portofino97/partB.mp4, 15.04 s, 480x854, audio). Sent to Bella as is.
+  Good: seamless start from Part A last frame; faces consistent; his outfit + watch on LEFT wrist; her two-tone watch on the hand he holds; no bag, no bottle, no rings; silver mules; logical route quay → promenade → flat stone edge; golden backlit kiss finale.
+  Flaws: hands are clasped (his hand wraps hers), fingers NOT fully interlaced; possible thin band on her right wrist in the run (6–8 s); chiffon reads more sheer in backlight.
