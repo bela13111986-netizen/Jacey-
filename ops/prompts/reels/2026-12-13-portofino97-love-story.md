@@ -122,3 +122,4 @@ Grade: memory warm + grain + vignette; present clean. Old-face shots removed. Se
 - v7: removed stray last frames (terrace frame before the Polaroid at end of boat shot; quay frame at end of aerial). 39.0 s.
 - v8_music: Cher feat. Eros Ramazzotti 'Più che puoi' (Bella's mp3, kept out of git). Song from 38.23 s so chorus 'Più' (45.52 s, word timestamps via faster-whisper) lands on the white flash at film 7.29 s. Original sound 22 %, music fade-in 0.6 s, fade-out 2.5 s, loudnorm -14.
 - v9_cher: song from 97.57 s so Cher's chorus 'All you can' (104.86 s) lands on the flash at 7.29 s; before the flash Cher's verse 'Don't trade your soul…'.
+- v10_eros: Eros timing (song from 38.23 s); music full from the first frame (0.15 s fade-in); original sound 7 % before the flash, 12 % after — music now clearly over the spray.
