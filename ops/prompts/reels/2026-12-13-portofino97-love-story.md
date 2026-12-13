@@ -76,3 +76,5 @@ HARD RULES: her face = @image1 in every shot; his face = @image3; her dress = @i
 ```
 
 ## LAUNCHED 13.12: Part A job ae022128-90fd-45c7-8e93-b78d2c724736 (45 credits)
+- Result: job ae022128 blocked by Higgsfield filter ("Output may contain sensitive content"), 45 credits REFUNDED (21:19 UTC). Not relaunched.
+- Likely trigger: dress reference (off-shoulder, see-through lace showing skin/legs) + couple romance. Fix proposal: drop dress photo, describe dress in words with opaque lining; keep other refs.
