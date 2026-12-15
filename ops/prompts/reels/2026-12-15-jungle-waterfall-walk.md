@@ -113,3 +113,5 @@ HARD RULES: one continuous 6 s take; identity, hair and outfit exactly as @image
 PART 2 RESULT: completed, 6.041667 s. Saved ops/renders/jungle/part2_hair.mp4. Sent to Bella as is.
 
 # LEAVES INSERT LAUNCHED 15.12 (Bella: "Ну давай сними") — text-to-video macro leaves + rack focus to waterfall. Job c96902e5-5664-4683-8873-112f54aa8d1d, 4 s, 12 credits. Placement: between walk and rock.
+LEAVES RESULT: completed 4.04 s, ops/renders/jungle/part_leaves.mp4.
+MONTAGE v2: walk 9.04 → fade 0.5 → leaves 4.04 → fade 0.5 → rock 6.04 = 18.1 s, 1080x1920, native ambient audio, no music (music via IG "Use audio"). ops/renders/jungle/jungle_v2_full.mp4
