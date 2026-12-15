@@ -38,7 +38,7 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 - Honest risk: 480p softens lip-line detail in close-ups; 720p for 30 s = 210 credits.
 
 ## References (upload order)
-- @image1 = `assets/jacey_MASTER_2026-12-13.jpg` (face identity ONLY)
+- @image1 = `assets/refs_incoming/lipstick-maybelline/jacey_face_nude_2026-12-15.jpg` (Bella approved 15.12 for this video; bare-lip version of `jacey_face_redlips_2026-12-15.jpg`, face identity ONLY)
 - @image2 = `product_box.png`
 - @image3 = `product_bottle_open.png`
 - @image4 = `product_liner_pencil.png`
@@ -57,7 +57,7 @@ REFERENCES
 - DO NOT use any reference as the first frame.
 
 LOOK & SET
-Warm evening interior: dark chocolate-brown leather sofa softly out of focus behind her, warm golden key light from camera-left like low sun through a window, gentle falloff into shadow on her right cheek, no ring light. She wears a black fine-knit high-neck top (fully covered), small silver hoop earrings, two chunky silver rings, neat almond nails in deep emerald-green gloss. Her eye makeup is soft, cheeks lightly flushed, lips start completely BARE (@image6).
+Bright, quiet living room in soft overcast daylight: a large frosted window camera-right gives a soft wrap key light, a light neutral wall and ceiling behind her, softly out of focus. She wears the same red fine-knit high-neck sweater, large polished silver hoop earrings and glossy red almond nails as in @image1. Her eye makeup is as in @image1, but her lips start completely BARE, natural nude with no product (@image6).
 Framing: chest-up to tight face close-up, lens ~26mm phone wide at arm's length, face fills upper two-thirds, slight handheld micro-drift. Authentic skin microtexture, visible pores, natural colour, subtle grain, no HDR, no plastic skin, no beauty filter.
 
 ACTING NOTE
@@ -66,7 +66,7 @@ She is doing her lips while watching herself in the phone screen, which works as
 TIMELINE
 0.0-2.0s | CAMERA: tight chest-up, face slightly tilted to her left. ACTION: bare nude lips. Right hand brings the liner pencil (@image4) to the left corner of her upper lip and draws the first short line; eyes half-lowered to the screen. Her expression says: "let's start."
 2.0-6.0s | CAMERA: frontal, same distance. ACTION: she lines the cupid's bow with two short careful strokes, then the full lower lip outline from centre to corners; lips softly parted for precision, jaw relaxed; eyes move screen -> lens once at 4.5s, then back. Liner leaves a clean deep cherry-red line on bare lips.
-6.0-8.0s | JUMP CUT. CAMERA: her head turned three-quarter to her right, light rakes across the cheek. ACTION: she lines the outer corner of the lower lip, mouth slightly open, focused.
+6.0-8.0s | JUMP CUT. CAMERA: her head turned three-quarter to her right, window light wraps across the cheek. ACTION: she lines the outer corner of the lower lip, mouth slightly open, focused.
 8.0-9.0s | CAMERA: frontal. ACTION: liner lowered below the chin, lips gently pressed together, she checks the line in the screen; a faint, private half-smile of approval.
 9.0-11.0s | JUMP CUT. CAMERA: three-quarter to her left. ACTION: she lines the remaining corner, mouth open, steady hand, tiny breath.
 11.0-13.0s | CAMERA: frontal. ACTION: she fills the whole lips with the liner in short soft strokes; lips now evenly stained deep cherry, matte, not yet glossy.
@@ -77,7 +77,7 @@ TIMELINE
 20.0-24.0s | JUMP CUT. CAMERA: three-quarter to her right. ACTION: with the wand tip she precisely traces the upper-lip edge from the corner to the cupid's bow, then fills the upper lip; mouth open, eyes on the screen.
 24.0-26.5s | CAMERA: between frontal and three-quarter. ACTION: small touch-up on the cupid's bow; eyes go down to the screen, then up to the lens.
 26.5-27.5s | ACTION: wand lowered; she presses her lips together once, softly, and releases; a quiet closed-lip half-smile. Both lips now fully glossy deep cherry vinyl with the crisp darker lined edge (@image5).
-27.5-30.0s | JUMP CUT. CAMERA: extreme close-up, three-quarter, lips and lower face fill the frame, products held at her chin in her right hand: the Vinyl Ink bottle (closed) and the liner pencil side by side, labels readable. ACTION: lips softly parted showing the shine, then a slow, natural smile that opens to show the teeth. Hold. Last frame: smile, products sharp, free dark area in the upper-left corner. Hard end.
+27.5-30.0s | JUMP CUT. CAMERA: extreme close-up, three-quarter, lips and lower face fill the frame, products held at her chin in her right hand: the Vinyl Ink bottle (closed) and the liner pencil side by side, labels readable. ACTION: lips softly parted showing the shine, then a slow, natural smile that opens to show the teeth. Hold. Last frame: smile, products sharp, free calm wall area in the upper-left corner. Hard end.
 
 SOUND
 Quiet room tone, a soft click of the cap at 15.5s, subtle wand-on-lips sound. No music, no voice, no speech.
@@ -88,7 +88,7 @@ HARD RULES
 - Final lips = @image5: deep cherry red, wet vinyl shine, crisp darker liner edge; no bleeding, no smudging on teeth or skin.
 - Exactly one liner and one Vinyl Ink bottle; correct colour, square shape and text; objects never duplicate, morph or vanish; cap and wand stay one piece.
 - Correct hands: five fingers each, no extra hands, natural grip.
-- Black high-neck top, fully covered; same rings, earrings, nails all through.
+- Red high-neck sweater, fully covered; same hoops and nails as @image1 all through.
 - No text, no captions, no logos added, no stickers, no filters, no HDR, no plastic skin, no exaggerated expressions.
 ```
 
