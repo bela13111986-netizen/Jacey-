@@ -85,3 +85,4 @@ Part 1, 9 s, 480p, 9:16, 27 credits. Job 299d637b-cde9-4467-b309-6048c06ca5eb. S
 RESULT: blocked by Higgsfield filter (nsfw: "Output may contain sensitive content") — the start photo has a bare back with no top. 27 credits REFUNDED (07:50:59). Not relaunched. Fix: new start photo with a top (bandeau/top tied at back), then relaunch only on Bella's "да".
 
 # RELAUNCH 15.12 08:16 UTC (Bella: "Да") — new start frame with bandeau top (media 0cb9a2a6-a240-4cd0-80f2-0f846cd368f0). Job 1e4b808a-0ef7-4b76-b4c9-ffa1dd43f063, 9 s, 27 credits.
+RESULT: nsfw block again (bandeau version too). 27 credits REFUNDED 08:17:56. Not relaunched. Cause: lots of bare skin (open back + sarong low on hips) + walking hip motion -> Seedance output filter. Next: more covered wardrobe (silk camisole/closed-back top, sarong at the waist) only on Bella's "да".
