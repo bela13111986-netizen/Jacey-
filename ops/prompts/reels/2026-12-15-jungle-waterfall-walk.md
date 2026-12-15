@@ -110,3 +110,4 @@ NEGATIVE: she never turns around, no face visible, no change of hair, outfit or 
 HARD RULES: one continuous 6 s take; identity, hair and outfit exactly as @image1; back view only; slow and soft movement.
 
 # PART 2 LAUNCHED 15.12 11:13 UTC (Bella: "давай 6 секунд") — start frame jacey_rock_pose_bright.jpg (media ca684db7-eee7-4c79-81ba-c8bbe9e7fb4f). Job ba2cfb86-01d7-4455-a8ae-e122cd37c071, 6 s, 18 credits.
+PART 2 RESULT: completed, 6.041667 s. Saved ops/renders/jungle/part2_hair.mp4. Sent to Bella as is.
