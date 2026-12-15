@@ -88,3 +88,4 @@ RESULT: blocked by Higgsfield filter (nsfw: "Output may contain sensitive conten
 RESULT: nsfw block again (bandeau version too). 27 credits REFUNDED 08:17:56. Not relaunched. Cause: lots of bare skin (open back + sarong low on hips) + walking hip motion -> Seedance output filter. Next: more covered wardrobe (silk camisole/closed-back top, sarong at the waist) only on Bella's "да".
 
 # RELAUNCH 3 — 15.12 09:56 UTC (Bella: "Да, запускай") — start frame v3 camisole (media 0bfaa169-744d-4ed7-82bb-52fd1739525a). Job 045b193d-722d-4a2b-8b71-a0faadc94c14, 9 s, 27 credits. Prompt: waist-up framing, gliding steps, no hip sway.
+RESULT: completed, passed the filter. 9.04 s. Saved ops/renders/jungle/part1_walk.mp4. Sent to Bella as is.
