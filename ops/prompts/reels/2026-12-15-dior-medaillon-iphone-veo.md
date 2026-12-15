@@ -115,29 +115,31 @@ The left hand holds the silver iPhone 17 Pro Max from the phone reference, back 
 No face, no extra hands, the medallion never sticks out past the phone's edges.
 ```
 
-### 2C — phone at the gold mirror (5 s) · uploads: hands, closed medallion, phone
+### 2C — phone at the gold mirror (5 s) · uploads: bathroom face photo (for the background), hands, closed medallion
 ```
 Vertical 9:16 close-up, 5 seconds, iPhone UGC look, soft warm daylight, shallow depth of field, no filters.
-A light oak table; an ornate gold baroque mirror frame stands behind, softly out of focus.
+SETTING: the luxury bathroom from the bathroom photo reference: a cream marble vanity, the ornate gold baroque mirror on the wall behind, warm recessed lights, softly out of focus. No person and no face in frame, only one hand.
 One hand like the hands reference (deep cherry-red nails, cream knit cuff) holds the silver iPhone 17 Pro Max upright, back facing camera, no case. The small CLOSED gold Dior medallion sits flat on the center of the back, bow up, one third of the phone's width.
 0–5s: she slowly tilts the phone a little left, then a little right; light glides over the gold. The medallion never moves on the phone.
 No face, no second phone, no extra hands.
 ```
 
-### 2D — the colour, open (5 s) · uploads: face, hands, open medallion
+### 2D — the colour, open (5 s) · uploads: bathroom face photo, hands, open medallion
 ```
-Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, soft daylight, blush-pink wall, shallow depth of field, real skin texture, no filters.
-The woman from the face reference, cream knit sweater, holds the silver iPhone 17 Pro Max close in front of her face with both hands, back facing camera. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone. Her face is never shown.
+Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, warm soft light, shallow depth of field, real skin texture, no filters.
+SETTING: exactly the luxury bathroom from the face reference: warm cream marble walls and vanity, an ornate gold baroque mirror on the wall behind, warm recessed ceiling lights, a glass shower door with gold hinges, softly out of focus. Same background in every shot.
+The woman from the face reference wears a soft cream chunky knit sweater with a high round neck and long sleeves (ignore the black top in the photo). She holds the silver iPhone 17 Pro Max close in front of her face with both hands, back facing camera. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone. Her face is never shown.
 On the center of the phone's back the gold Dior medallion is ALREADY OPEN from the first frame, exactly like the open medallion reference: the coral-pink balm pan lies flat on the phone, and the opened gold lid lies flat right beside it, joined by the small hinge. Both stay flat on the back of the phone, inside its edges.
 0–2s: she turns the phone very slightly left and right; the coral balm catches the light.
 2–5s: the camera slowly pushes in toward the medallion until the coral-pink balm fills the center of the frame, sharp and glossy. Nothing opens, closes or moves on the phone.
 Hands exactly like the hands reference (deep cherry-red oval nails). No extra hands, no second phone.
 ```
 
-### 2E — final hold (5 s) · uploads: face, hands, closed medallion
+### 2E — final hold (5 s) · uploads: bathroom face photo, hands, closed medallion
 ```
-Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, soft daylight, blush-pink wall, shallow depth of field, real skin texture, no filters.
-The woman from the face reference, cream knit sweater, holds the silver iPhone 17 Pro Max with both hands close in front of her face, back facing camera, fingers softly spread along its edges. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone.
+Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, warm soft light, shallow depth of field, real skin texture, no filters.
+SETTING: exactly the luxury bathroom from the face reference: warm cream marble walls and vanity, an ornate gold baroque mirror on the wall behind, warm recessed ceiling lights, a glass shower door with gold hinges, softly out of focus. Same background in every shot.
+The woman from the face reference wears a soft cream chunky knit sweater with a high round neck and long sleeves (ignore the black top in the photo). She holds the silver iPhone 17 Pro Max with both hands close in front of her face, back facing camera, fingers softly spread along its edges. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone.
 The small CLOSED gold Dior medallion sits flat on the center of the phone's back, bow up, engraved "Dior" facing camera.
 0–5s: she holds still; only a tiny natural sway. The top third of the frame stays calm.
 Hands exactly like the hands reference (deep cherry-red oval nails). No extra hands, no second phone, her face is never shown.
