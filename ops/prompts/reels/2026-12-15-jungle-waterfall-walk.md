@@ -59,3 +59,22 @@ HARD RULES: three shots in this exact order; identity, curly hair and gold saron
 
 ## COST
 Part 1: 12 s, 480p = 36 credits. Part 2: 10 s, 480p = 30 credits. Total 66 credits. Montage = free. Nothing launched.
+
+---
+# UPDATE 15.12 — Part 1 shortened to 9 s (Bella). Quote: 27 credits (quote:eILvBSosvsR-Zj9PYRCcnA). NOT launched.
+Start frame: jacey_jungle_start.png (Bella's photo, resent 15.12).
+
+## PART 1 VIDEO PROMPT — FINAL (9 s)
+@image1 is the exact first frame and the only identity reference: the same woman, the same voluminous long curly hair, the same gold satin sarong, the same location, light and color. Keep her body, skin, hair and wardrobe identical in every frame. Her face is never shown.
+
+STYLE: one continuous handheld gimbal shot, no cuts, 35mm lens, f/2.8, natural depth of field. Overcast rainforest light, soft diffused top light, deep natural greens, dark moody shadows, misty air. Organic 35mm film grain, natural muted color, low contrast. Real skin microtexture, realistic satin and hair physics. No HDR, no orange cast, no plastic skin.
+
+TIMELINE (9 s):
+0–3 s — CAMERA: follows directly behind her at about 2.5 meters, chest height, smooth gentle forward glide. ACTION: she walks slowly away from camera into the dense jungle, both hands lightly gathering the sarong fabric at her hips so it does not catch on the leaves; wet leaves she brushes sway and spring back.
+3–6 s — CAMERA: keeps the same distance, drifts slightly left and slowly tilts up a few degrees. ACTION: unhurried steps, soft hip movement, the curls bounce gently with each step, satin folds catch the soft light; a giant elephant-ear leaf passes along the right edge; the dark cliff with thin white waterfalls rises into the top of the frame.
+6–9 s — CAMERA: almost stops, gentle settle. ACTION: she takes two more slow steps and slows down, still holding the sarong. FINAL FRAME: her back in the lower half of the frame among the leaves, waterfall filling the top third. Hold.
+
+SOUND: rainforest ambience, distant waterfall roar, soft rain drips on leaves, rustle of leaves against the satin, quiet barefoot steps. No music, no voice.
+
+NEGATIVE: she never turns around, no face visible, no change of hair or sarong, no extra people, no animals, no text, no watermark, no camera cuts, no sudden speed changes, no sunlight beams, no extra hands.
+HARD RULES: one continuous 9 s take; identity, hair and wardrobe exactly as @image1; back view only; final frame holds.
