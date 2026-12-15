@@ -26,3 +26,36 @@ SOUND: rainforest ambience, distant waterfall roar, soft rain drips on leaves, r
 NEGATIVE: she never turns around, no face visible, no change of hair or sarong color, no extra people, no animals, no text, no watermark, no camera cuts, no sudden speed changes, no sunlight beams, no teleporting, no extra hands.
 
 HARD RULES: one continuous 12 s take; identity, hair and wardrobe exactly as @image1; back view only; final frame holds on the waterfall composition.
+
+---
+# UPDATE 15.12 — second reference added, whole film = 2 generations + free montage
+Reference 2: assets/refs_incoming/jungle-waterfall/ref_video2.mp4 (12.1 s, cuts ≈2.0 / 5.0 / 8.0 / 9.0 s):
+crouch on rock at waterfall → wet leaves close-up with rack focus to the waterfall → leg-up pose under the waterfall → wide waterfall → she sits on a dark rock, back to camera, hair flip with raised arm.
+Bella wants from it: the flowers/leaves close-up and the beautiful sitting pose on the rock.
+Visual style for the WHOLE film stays as reference 1: overcast, misty, deep greens, moody (no blue sky, no sun beams). Wardrobe stays the gold satin sarong (no bikini).
+
+## FILM SCRIPT (≈18 s)
+| # | Time in film | Source | Shot |
+|---|---|---|---|
+| 1 | 0.0–8.0 | Part 1 (0–8 s) | walk into the jungle, back view, camera follows |
+| 2 | 8.0–11.0 | Part 2, shot A | macro: wet tropical flower & leaves with drops, rack focus to the waterfall |
+| 3 | 11.0–13.0 | Part 2, shot B | wide: the waterfall and dark boulder at its foot, mist |
+| 4 | 13.0–18.0 | Part 2, shot C | she sits on the boulder, back to camera, lifts one arm, hair flip, waterfall above — end frame, logo space top |
+Cut 1→2: hard cut on her step. Music: added in Instagram from its library.
+
+## PART 2 VIDEO PROMPT (Seedance 2.5, 10 s, 480p, 9:16)
+@image1 is the identity and wardrobe reference only, not the first frame: the same woman with the same voluminous long curly hair and the same gold satin sarong wrapped low on her hips. Her face is never shown. Same place as @image1: dense rainforest with a tall dark cliff and thin white waterfalls.
+
+STYLE: overcast rainforest light, soft diffused top light, misty air, deep natural greens, dark moody shadows, organic 35mm film grain, natural muted color, low contrast. Real skin microtexture, realistic satin and hair physics, real water motion. No HDR, no blue sky, no sun beams, no orange cast, no plastic skin.
+
+0–3 s — SHOT A, macro close-up, 100mm macro lens, static with a slow drift. A single pale white tropical flower among dark glossy wet leaves, water drops on the petals; a drop rolls off a leaf. Focus racks slowly from the flower to the soft white waterfall behind it.
+3–5 s — SHOT B, hard cut, wide shot, 24mm lens, low angle, very slow push in. The tall waterfall pouring down the dark cliff into mist, a large dark wet boulder at its foot, ferns around. No person yet.
+5–10 s — SHOT C, hard cut, medium-wide shot from behind and slightly below, 35mm lens, static with a slow push in. She sits on top of the dark boulder with her back to the camera, facing the waterfall, the gold sarong draped around her hips and over the rock, back straight, one hand resting on the stone. She slowly raises her right arm above her head and gently tilts her head, her curly hair swinging and falling across her back; mist drifts past. She lowers her arm softly and stays still, gazing at the waterfall. FINAL FRAME: her back in the lower third, waterfall filling the frame above. Hold.
+
+SOUND: continuous waterfall roar, rain drips, a soft gust of wind on the hair. No music, no voice.
+
+NEGATIVE: she never turns to camera, no face visible, no bikini, no change of hair or sarong, no extra people, no text, no watermark, no blue sky, no sunlight, no extra limbs, no teleporting between shots.
+HARD RULES: three shots in this exact order; identity, curly hair and gold sarong exactly as @image1; back view only; end frame holds.
+
+## COST
+Part 1: 12 s, 480p = 36 credits. Part 2: 10 s, 480p = 30 credits. Total 66 credits. Montage = free. Nothing launched.
