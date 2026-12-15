@@ -58,7 +58,7 @@ REFERENCES
 - DO NOT use any reference as the first frame.
 
 LOOK & SET
-Quiet room at home in late-afternoon sun: warm low sunlight from a window camera-right falls across her face, the other side in soft natural shadow, a plain warm-grey wall behind her, softly out of focus. She wears the same black fitted top with a high round neckline, polished silver hoop earrings and glossy red almond nails as in @image1, and her hair as in @image1. Eye makeup as in @image1. Her lips start completely BARE, exactly as in @image1, no liner, no lipstick.
+LIGHT = EXACTLY THE LIGHT OF @image1 in every second: warm golden late-afternoon sunlight from a window camera-right, falling directly across her face and making the skin glow with soft natural highlights on the cheekbone, nose and forehead; the other side of the face in soft warm natural shadow; a plain warm-grey wall behind her, softly out of focus. Same colour, direction, warmth and contrast as @image1 for all 30 seconds; the light never changes, never turns flat, cold or grey. She wears the same black fitted top with a high round neckline and polished silver hoop earrings as in @image1. HER NAILS: glossy bright red almond nails exactly as in @image1 on BOTH hands, clearly visible in every shot where her hands appear; the red nails are a signature of this video (red nails + red lips), and her hair as in @image1. Eye makeup as in @image1. Her lips start completely BARE, exactly as in @image1, no liner, no lipstick.
 Framing: chest-up to tight face close-up, phone front camera ~26mm at arm's length, face in the upper two-thirds, slight handheld micro-drift. Authentic skin microtexture, visible pores, natural colour, subtle grain, no HDR, no plastic skin, no beauty filter.
 
 ACTING (the most important layer: a real woman doing her lips alone at home, filmed for her followers)
@@ -97,7 +97,9 @@ HARD RULES
 - PRODUCT FIDELITY: exactly one Lifter Liner and one Vinyl Ink; same colour, square shape, raised "VINYL" letters, white prints and labels, black stem and flocked tip as in @image2/@image3/@image4 in EVERY frame; text never warps, melts, mirrors, swaps letters or drifts; no invented logos or extra text.
 - The twisting-off of the cap is never shown (jump cut at 15.0s); the liner is capped at 12.6-13.6s and tossed away at 13.6-14.2s.
 - Physics: cap + black stem + tip are one piece; bottle body + neck are one piece; the liquid comes only from the tip; nothing duplicates, morphs, teleports or vanishes; fingers never pass through the product; the closed product at 27.5s is one whole unit again.
-- Same black high-neck top, hoops, nails and hair as @image1 all through.
+- RED NAILS: glossy bright red almond nails as in @image1 on every finger of both hands in every frame; never nude, never another colour, never missing or chipped.
+- LIGHT: the warm golden sunlight of @image1 from camera-right in every frame; never flat, cold, grey or changing.
+- Same black high-neck top, hoops and hair as @image1 all through.
 - No text overlays, captions, stickers, filters, HDR, plastic skin or exaggerated expressions.
 ```
 
