@@ -89,6 +89,60 @@ SOUND: a soft magnetic click at 3.5s, a faint hinge click at 9.5s and at 12.0s, 
 NEVER: any change to her face, nose or lips; open mouth, teeth, wink, pout, exaggerated expressions; extra hands or fingers; nail color other than deep cherry red; a phone case or a second phone; the medallion changing size, shape, position or orientation; the medallion opening any other way than the lid swinging to the lower left; the balm leaving the phone; balm color other than coral pink; misspelled or melting "Dior" or "CD"; low neckline; yellow or orange cast; plastic skin; rushed movements.
 ```
 
+## PART 2 v2 — split into 5 short shots (15.12, after a failed 15 s Omni 1.2 Flash attempt)
+Failures of the 15 s take: face fully shown, the medallion stuck out from the phone's side, the open balm hung off the phone, wrong framing.
+Fix: one action per shot, 5 s each, short prompts, the open state shown already open (no opening animation).
+Edit order: 2A → 2B → 2C → 2D → 2E (~ 7–9 s after trimming).
+
+### 2A — turn the medallion (5 s) · uploads: hands, closed medallion, open medallion
+```
+Vertical 9:16 close-up, 5 seconds, iPhone UGC look, soft daylight, shallow depth of field, real skin texture, no filters.
+A pair of hands exactly like the hands reference (deep cherry-red oval nails, cream knit cuffs) above a cream faux-fur rug; a white Dior bag softly blurred in the background.
+The right thumb and index finger hold the CLOSED gold medallion from the references by its edges, bow on top. The medallion is small: about the size of a large coin, 3 by 4.5 cm.
+0–2.5s: she slowly turns it over to show the smooth gold back with a small round engraved "CD" in the center.
+2.5–5s: she slowly turns it back to the front with the engraved "Dior" and holds still.
+It stays closed the whole time. No face, no phone, no extra hands, no text besides "Dior" and "CD".
+```
+
+### 2B — attach to the phone (5 s) · uploads: hands, closed medallion, phone
+```
+Vertical 9:16 close-up, 5 seconds, iPhone UGC look, soft daylight, shallow depth of field, real skin texture, no filters.
+Hands exactly like the hands reference (deep cherry-red oval nails, cream knit cuffs) above a cream faux-fur rug.
+The left hand holds the silver iPhone 17 Pro Max from the phone reference, back facing camera, no case.
+0–2.5s: the right hand brings the CLOSED gold medallion from the reference, bow pointing up, and lays it flat on the center of the phone's back, slightly below the middle, well below the cameras.
+2.5–3s: it snaps on flat with a soft magnetic click.
+3–5s: the fingers lift away; the medallion stays flat on the back, small (one third of the phone's width), upright, not moving.
+No face, no extra hands, the medallion never sticks out past the phone's edges.
+```
+
+### 2C — phone at the gold mirror (5 s) · uploads: hands, closed medallion, phone
+```
+Vertical 9:16 close-up, 5 seconds, iPhone UGC look, soft warm daylight, shallow depth of field, no filters.
+A light oak table; an ornate gold baroque mirror frame stands behind, softly out of focus.
+One hand like the hands reference (deep cherry-red nails, cream knit cuff) holds the silver iPhone 17 Pro Max upright, back facing camera, no case. The small CLOSED gold Dior medallion sits flat on the center of the back, bow up, one third of the phone's width.
+0–5s: she slowly tilts the phone a little left, then a little right; light glides over the gold. The medallion never moves on the phone.
+No face, no second phone, no extra hands.
+```
+
+### 2D — the colour, open (5 s) · uploads: face, hands, open medallion
+```
+Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, soft daylight, blush-pink wall, shallow depth of field, real skin texture, no filters.
+The woman from the face reference, cream knit sweater, holds the silver iPhone 17 Pro Max close in front of her face with both hands, back facing camera. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone. Her face is never shown.
+On the center of the phone's back the gold Dior medallion is ALREADY OPEN from the first frame, exactly like the open medallion reference: the coral-pink balm pan lies flat on the phone, and the opened gold lid lies flat right beside it, joined by the small hinge. Both stay flat on the back of the phone, inside its edges.
+0–2s: she turns the phone very slightly left and right; the coral balm catches the light.
+2–5s: the camera slowly pushes in toward the medallion until the coral-pink balm fills the center of the frame, sharp and glossy. Nothing opens, closes or moves on the phone.
+Hands exactly like the hands reference (deep cherry-red oval nails). No extra hands, no second phone.
+```
+
+### 2E — final hold (5 s) · uploads: face, hands, closed medallion
+```
+Vertical 9:16 mirror-selfie shot, 5 seconds, iPhone UGC look, soft daylight, blush-pink wall, shallow depth of field, real skin texture, no filters.
+The woman from the face reference, cream knit sweater, holds the silver iPhone 17 Pro Max with both hands close in front of her face, back facing camera, fingers softly spread along its edges. THE PHONE HIDES HER FACE from forehead to chin: only a thin edge of her cheek, one ear and her hair show at the right side of the phone.
+The small CLOSED gold Dior medallion sits flat on the center of the phone's back, bow up, engraved "Dior" facing camera.
+0–5s: she holds still; only a tiny natural sway. The top third of the frame stays calm.
+Hands exactly like the hands reference (deep cherry-red oval nails). No extra hands, no second phone, her face is never shown.
+```
+
 ## Edit
 Cut both clips to the reference tempo; optional hook: 1 s of Clip 2 (12–13 s, her face with the open medallion) at the very start. Music in Instagram.
 
