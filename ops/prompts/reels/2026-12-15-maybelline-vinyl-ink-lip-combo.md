@@ -36,12 +36,11 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 - Montage (planned now): 0–2.5 s hook = the generation's own 17.0–19.5 s fragment; then the full 30 s; then 1.5 s real-product packshot from Bella's official photos (true labels). Final ≈ 34 s. Music added in Instagram.
 
 ## References (upload order)
-- @image1 = `jacey_face_nude_2026-12-15.jpg` (Bella's photo in red, lip colour removed locally; face identity ONLY)
+- @image1 = `jacey_face_bare_blacktop_2026-12-15.jpg` (Bella 15.12: "в этом фото идеально всё"; bare lips, black top, no product in hand)
 - @image2 = `product_vinyl_closed_official.png` (Vinyl Ink closed)
 - @image3 = `product_vinyl_open_official.png` (bottle open + cap with wand)
 - @image4 = `product_liner_official.png` (Maybelline Lifter Liner + its cap)
 - @image5 = `lips_result_ref.png` (final lip colour/finish swatch ONLY)
-- @image6 = `lips_bare_before_ref.png` (starting bare-lip swatch ONLY)
 
 ## PROMPT (EN)
 
@@ -49,17 +48,17 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 30-second vertical 9:16 beauty UGC, one handheld selfie-mode take with natural jump cuts, filmed on a phone front camera propped at face height, real Instagram creator tutorial, NOT an advert look.
 
 REFERENCES
-- SHE ALWAYS means @image1. Her face, nose, lip shape and lip size, eyes, skin and hair come ONLY from @image1. Never alter, slim, reshape or beautify them. Never merge with any other face. The applicator and black cap in her hand in @image1 are NOT the product: ignore them completely.
+- SHE ALWAYS means @image1. Her face, nose, lip shape and lip size, eyes, skin and hair come ONLY from @image1. Never alter, slim, reshape or beautify them. Never merge with any other face. Her lips at the start look exactly as in @image1: bare, natural nude.
 - PRODUCTS (the hero of the ad, copy exactly, in every frame):
   @image2 = Maybelline SuperStay Vinyl Ink, CLOSED: a tall square-section, glossy deep cherry-red unit; huge raised letters "VINYL" run vertically along the front; the upper part is the cap, printed in white "SUPER STAY / VINYL / INK" at the top, with a white vertical label "MAYBELLINE NEW YORK".
   @image3 = the same product OPEN: left, the bottle body (glossy deep cherry-red square block with raised "VIN" letters, a round cherry-red threaded neck on top); right, the cap held upside-down: the square cherry-red cap with the white "MAYBELLINE NEW YORK" label and white "SUPER STAY VINYL INK" print, a thin glossy BLACK stem, a flocked doe-foot tip loaded with glossy cherry liquid.
   @image4 = Maybelline Lifter Liner: a slim matte cherry-red pencil, large pale-peach "LIFTER LINER" lettering and small "MAYBELLINE NEW YORK" along the barrel, sharpened tip with peach wood and a cherry-red lead, plus its pale-nude cap.
   Use ONLY these objects; ignore any hands, nails or faces in reference images.
-- @image5 = colour and finish swatch of the FINAL lips only (deep cherry red, high-shine wet vinyl, crisp darker lined edge). @image6 = swatch of the STARTING lips only (bare, natural nude, no product). @image5 and @image6 are never faces.
+- @image5 = colour and finish swatch of the FINAL lips only (deep cherry red, high-shine wet vinyl, crisp darker lined edge). @image5 is never a face.
 - DO NOT use any reference as the first frame.
 
 LOOK & SET
-Bright, quiet living room in soft overcast daylight: a large frosted window camera-right gives a soft wrap key light, a light neutral wall and ceiling behind her, softly out of focus. She wears the same red fine-knit high-neck sweater, large polished silver hoop earrings and glossy red almond nails as in @image1. Eye makeup as in @image1. Her lips start completely BARE, natural nude, no product (@image6).
+Quiet room at home in late-afternoon sun: warm low sunlight from a window camera-right falls across her face, the other side in soft natural shadow, a plain warm-grey wall behind her, softly out of focus. She wears the same black fitted top with a high round neckline, polished silver hoop earrings and glossy red almond nails as in @image1, and her hair as in @image1. Eye makeup as in @image1. Her lips start completely BARE, exactly as in @image1, no liner, no lipstick.
 Framing: chest-up to tight face close-up, phone front camera ~26mm at arm's length, face in the upper two-thirds, slight handheld micro-drift. Authentic skin microtexture, visible pores, natural colour, subtle grain, no HDR, no plastic skin, no beauty filter.
 
 ACTING (the most important layer: a real woman doing her lips alone at home, filmed for her followers)
@@ -73,7 +72,7 @@ ACTING (the most important layer: a real woman doing her lips alone at home, fil
 TIMELINE
 0.0-2.0s | CAMERA: tight chest-up, face slightly tilted to her left. ACTION: bare nude lips. Her right hand brings the uncapped Lifter Liner (@image4) to the left corner of her upper lip and draws the first short line; eyelids heavy and relaxed, eyes half-lowered to the screen, one slow blink. Motive: she starts a routine she loves. Her expression says: "okay, let's do this properly."
 2.0-6.0s | CAMERA: frontal, same distance. ACTION: two short careful strokes on the cupid's bow, then the lower-lip outline from the centre to each corner; lips softly parted, jaw relaxed; at 3.5s she half-closes one eye and tilts her head a little to see the corner better (pure concentration); at 4.5s her eyes flick to the lens for a split second, then back to the screen. Her expression says: "careful... nice and sharp." The liner leaves a clean deep cherry line on the bare lips.
-6.0-8.0s | JUMP CUT. CAMERA: head turned three-quarter to her right, window light wraps across the cheek. ACTION: she lines the outer corner of the lower lip, mouth slightly open, focused.
+6.0-8.0s | JUMP CUT. CAMERA: head turned three-quarter to her right, the sunlight wraps across the cheek. ACTION: she lines the outer corner of the lower lip, mouth slightly open, focused.
 8.0-9.0s | CAMERA: frontal. ACTION: liner lowered below the chin, lips gently pressed together, she checks the line in the screen; her eyes soften first, then a faint, private, one-sided half-smile appears and fades. Motive: the line came out clean. Her expression says: "yes, that's good."
 9.0-11.0s | JUMP CUT. CAMERA: three-quarter to her left. ACTION: she lines the remaining corner, mouth open, steady hand, a tiny breath.
 11.0-13.0s | CAMERA: frontal. ACTION: she fills the whole lips with the liner in short soft strokes; the lips are now evenly stained deep cherry, matte, not glossy.
@@ -91,11 +90,11 @@ Quiet room tone, a soft twist-click of the cap at 15.5s, subtle sound of the app
 
 HARD RULES
 - Face = @image1 only, unchanged; never alter the nose, never make the lips smaller; no other faces.
-- Lips start bare (@image6) and turn cherry only where the liner / applicator touches; never red before 2.0s, never glossy before 16.5s.
+- Lips start bare (as in @image1) and turn cherry only where the liner / applicator touches; never red before 2.0s, never glossy before 16.5s.
 - Final lips = @image5: deep cherry, wet vinyl shine, crisp darker lined edge; no bleeding, no smudging on teeth or skin.
 - PRODUCT FIDELITY: exactly one Lifter Liner and one Vinyl Ink; same colour, square shape, raised "VINYL" letters, white prints and labels, black stem and flocked tip as in @image2/@image3/@image4 in EVERY frame; text never warps, melts, mirrors, swaps letters or drifts; no invented logos or extra text.
 - Physics: cap + black stem + tip are one piece; bottle body + neck are one piece; the liquid comes only from the tip; nothing duplicates, morphs, teleports or vanishes; fingers never pass through the product; the closed product at 27.5s is one whole unit again.
-- Red high-neck sweater, fully covered; same hoops and nails as @image1 all through.
+- Same black high-neck top, hoops, nails and hair as @image1 all through.
 - No text overlays, captions, stickers, filters, HDR, plastic skin or exaggerated expressions.
 ```
 
