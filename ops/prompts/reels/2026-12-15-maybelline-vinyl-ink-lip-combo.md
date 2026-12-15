@@ -39,11 +39,12 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 
 ## References (upload order)
 - @image1 = `assets/refs_incoming/lipstick-maybelline/jacey_face_nude_2026-12-15.jpg` (Bella approved 15.12 for this video; bare-lip version of `jacey_face_redlips_2026-12-15.jpg`, face identity ONLY)
-- @image2 = `product_box.png`
-- @image3 = `product_bottle_open.png`
+- @image2 = `product_box.png` (NOT a box: the closed Vinyl Ink product, front with prints)
+- @image3 = `product_bottle_open.png` (bottle body, cap off, black threaded neck)
 - @image4 = `product_liner_pencil.png`
 - @image5 = `lips_result_ref.png` (final lip colour/finish swatch ONLY)
 - @image6 = `lips_bare_before_ref.png` (starting bare-lip state swatch ONLY)
+- @image7 = `product_cap_wand.png` (the cap with the wand, held as when applying)
 
 ## PROMPT (EN)
 
@@ -52,7 +53,12 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 
 REFERENCES
 - SHE ALWAYS means @image1. Her face, nose, lips shape and size, eyes, skin and hair come ONLY from @image1. Never alter, slim, reshape or beautify them. Never merge with any other face. Any lip colour visible in @image1 is NOT part of her identity: take only the lip SHAPE and SIZE from it, never its colour. The applicator and black cap in her hand in @image1 are NOT the product: ignore them completely; the only lip products in the video are the ones in @image2-@image4.
-- @image2 = the Maybelline SuperStay Vinyl Ink box, @image3 = the Vinyl Ink bottle (deep cherry-red square glass bottle, matching cherry-red square cap, dark inner neck, doe-foot wand), @image4 = the matching deep cherry-red lip liner pencil. Reproduce these objects exactly: colour, square shape, proportions, printed text. Use ONLY the objects from @image2-@image4, ignore any hands or nails in them.
+- PRODUCTS (copy exactly, they are the hero of the ad):
+  @image2 = the CLOSED Maybelline SuperStay Vinyl Ink: a tall square-section deep cherry-red unit, faceted body with large raised zigzag letters running along its length, white print "SUPER STAY / VINYL INK" near the top, white vertical label "MAYBELLINE NEW YORK" on the side.
+  @image3 = the same product OPEN: the cherry-red faceted bottle body with its black threaded neck showing.
+  @image7 = the cap with the applicator: a short cherry-red square cap with a small white label on one side, a slim deep-red stem coming out of it, ending in a doe-foot tip loaded with glossy red liquid.
+  @image4 = the matching slim deep cherry-red lip liner pencil with printed text along the barrel and a light sharpened tip.
+  Use ONLY these objects from @image2/@image3/@image4/@image7; ignore every hand, nail and face in them.
 - @image5 = colour and finish swatch of the FINAL lips only (deep cherry red, high-shine wet vinyl, crisp darker lined edge). @image6 = swatch of the STARTING lips only (bare, natural nude, no product). @image5 and @image6 are never faces.
 - DO NOT use any reference as the first frame.
 
@@ -70,14 +76,14 @@ TIMELINE
 8.0-9.0s | CAMERA: frontal. ACTION: liner lowered below the chin, lips gently pressed together, she checks the line in the screen; a faint, private half-smile of approval.
 9.0-11.0s | JUMP CUT. CAMERA: three-quarter to her left. ACTION: she lines the remaining corner, mouth open, steady hand, tiny breath.
 11.0-13.0s | CAMERA: frontal. ACTION: she fills the whole lips with the liner in short soft strokes; lips now evenly stained deep cherry, matte, not yet glossy.
-13.0-15.0s | ACTION: she lowers the liner out of frame with her right hand and lifts the Vinyl Ink bottle (@image3) into frame with the same hand; as she does, a short genuine closed-mouth smile, eyes briefly off to the side, then back. Her expression says: "now the good part."
-15.0-16.5s | CAMERA: chest-up. ACTION: at chin level she holds the bottle in her left hand and twists the cherry-red cap off with her right; the doe-foot wand comes out of the bottle attached to the cap, glossy red liquid on its tip; the bottle stays in her left hand.
+13.0-15.0s | ACTION: she lowers the liner out of frame with her right hand and lifts the closed Vinyl Ink (@image2) into frame with the same hand and holds it still beside her cheek for one beat, front print facing the lens, sharp and readable; as she does, a short genuine closed-mouth smile, eyes briefly off to the side, then back. Her expression says: "now the good part."
+15.0-16.5s | CAMERA: chest-up. ACTION: at chin level she holds the bottle body (@image3) in her left hand and twists the cherry-red cap off with her right; the wand comes out attached to the cap exactly as @image7, glossy red liquid on its tip; the open bottle body with its black neck stays in her left hand, low in frame.
 16.5-19.0s | CAMERA: frontal close-up. ACTION: she applies the liquid to the centre of her lower lip and sweeps outward to each corner, mouth relaxed open; the lips turn wet high-shine cherry red exactly like @image5 where the wand passes.
 19.0-20.0s | ACTION: she lifts the wand away and holds a soft open "o" mouth toward the lens for one beat, eyes into the lens. Calm, confident.
 20.0-24.0s | JUMP CUT. CAMERA: three-quarter to her right. ACTION: with the wand tip she precisely traces the upper-lip edge from the corner to the cupid's bow, then fills the upper lip; mouth open, eyes on the screen.
 24.0-26.5s | CAMERA: between frontal and three-quarter. ACTION: small touch-up on the cupid's bow; eyes go down to the screen, then up to the lens.
 26.5-27.5s | ACTION: wand lowered; she presses her lips together once, softly, and releases; a quiet closed-lip half-smile. Both lips now fully glossy deep cherry vinyl with the crisp darker lined edge (@image5).
-27.5-30.0s | JUMP CUT. CAMERA: extreme close-up, three-quarter, lips and lower face fill the frame, products held at her chin in her right hand: the Vinyl Ink bottle (closed) and the liner pencil side by side, labels readable. ACTION: lips softly parted showing the shine, then a slow, natural smile that opens to show the teeth. Hold. Last frame: smile, products sharp, free calm wall area in the upper-left corner. Hard end.
+27.5-30.0s | JUMP CUT. CAMERA: extreme close-up, three-quarter, lips and lower face fill the frame, products held perfectly still at her chin in her right hand: the closed Vinyl Ink (@image2) and the liner pencil (@image4) side by side, fronts squarely facing the lens, in sharp focus, every print legible. ACTION: lips softly parted showing the shine, then a slow, natural smile that opens to show the teeth. Hold. Last frame: smile, products sharp, free calm wall area in the upper-left corner. Hard end.
 
 SOUND
 Quiet room tone, a soft click of the cap at 15.5s, subtle wand-on-lips sound. No music, no voice, no speech.
@@ -86,7 +92,8 @@ HARD RULES
 - Face = @image1 only, unchanged; never alter nose, never make lips smaller; no other faces.
 - Lips start bare (@image6), turn cherry only where the liner / wand touches; never red before 2.0s, never pre-glossed before 16.5s.
 - Final lips = @image5: deep cherry red, wet vinyl shine, crisp darker liner edge; no bleeding, no smudging on teeth or skin.
-- Exactly one liner and one Vinyl Ink bottle; correct colour, square shape and text; objects never duplicate, morph or vanish; cap and wand stay one piece.
+- PRODUCT FIDELITY: exactly one liner and one Vinyl Ink; same cherry-red colour, square faceted shape, raised letters, white prints and labels as @image2/@image3/@image4/@image7 in EVERY frame; text never warps, melts, mirrors, swaps letters or drifts; no invented logos.
+- Physics: cap + wand are one piece, bottle body + neck are one piece; the cap goes back on only at 27.5s; nothing duplicates, morphs, teleports or vanishes; fingers never pass through the product.
 - Correct hands: five fingers each, no extra hands, natural grip.
 - Red high-neck sweater, fully covered; same hoops and nails as @image1 all through.
 - No text, no captions, no logos added, no stickers, no filters, no HDR, no plastic skin, no exaggerated expressions.
