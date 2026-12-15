@@ -111,3 +111,5 @@ HARD RULES: one continuous 6 s take; identity, hair and outfit exactly as @image
 
 # PART 2 LAUNCHED 15.12 11:13 UTC (Bella: "давай 6 секунд") — start frame jacey_rock_pose_bright.jpg (media ca684db7-eee7-4c79-81ba-c8bbe9e7fb4f). Job ba2cfb86-01d7-4455-a8ae-e122cd37c071, 6 s, 18 credits.
 PART 2 RESULT: completed, 6.041667 s. Saved ops/renders/jungle/part2_hair.mp4. Sent to Bella as is.
+
+# LEAVES INSERT LAUNCHED 15.12 (Bella: "Ну давай сними") — text-to-video macro leaves + rack focus to waterfall. Job c96902e5-5664-4683-8873-112f54aa8d1d, 4 s, 12 credits. Placement: between walk and rock.
