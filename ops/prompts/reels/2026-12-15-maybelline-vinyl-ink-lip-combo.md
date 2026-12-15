@@ -106,3 +106,15 @@ HARD RULES
 ## Launch log
 - 15.12 ~16:48 UTC, Bella "Да, запускай": job 5f8ed771-d8de-4358-93a0-9ab625b1c1de, seedance_2_5 omni_reference, 30 s, 480p, 9:16, audio on, 90 credits.
   Media: face d44ec249-bdb7-4253-b3c2-a27616f56cc5, closed 4d1446ad-8a46-4afa-ae8e-67f5c7e3f6de, open d1c61539-3f32-4b9f-9a98-eb8bbf61ad1a, liner 4cc78114-13f7-4367-9e51-2d460a9fc0de, lips 1f494033-17c2-4f9f-9d8b-46431dbe8946.
+
+## Final edit (15.12)
+- v7 = gen1 minus liner toss, minus open-mouth teeth moments, minus pencil-to-pencil capping; script "lip combo" (Great Vibes) at the bottom. 27.6 s.
+- `lipstick_v7_silent.mp4` = same without audio, for adding music in Instagram.
+- Music: "All I Want for Christmas Is You" (Mariah Carey), added in Instagram via the reference reel's "Use audio" (same sound as the original). Alternative: "Santa Tell Me" (Ariana Grande).
+- Caption:
+  The perfect Christmas red 💋🎄
+  Lifter Liner + SuperStay Vinyl Ink — my holiday lip combo.
+  Save it for your next party ✨
+  Brands: this could be your product. DM for collabs 💌
+  @maybelline
+  #lipcombo #redlips #christmasmakeup #holidaymakeup #maybelline #vinylink #lifterliner #beautyugc #ugccreator #dubaibeauty
