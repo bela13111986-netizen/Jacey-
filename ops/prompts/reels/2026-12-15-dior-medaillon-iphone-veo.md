@@ -60,27 +60,33 @@ NEVER: opening the box like a lid box, a jewelry case or a drawer; the front pan
 
 ## CLIP 2 — Click on, open, Jacey (15 s)
 ```
-Vertical 9:16 luxury lifestyle UGC video, 15.0 seconds, the same look as the unboxing clip: soft diffused daylight, natural skin texture with real pores, gentle handheld micro-movement, shallow depth of field, light natural grain. Calm, unhurried real-time pace. No HDR, no beauty filter, no color filter, no slow or fast motion.
+Vertical 9:16 luxury lifestyle UGC video, 15.0 seconds, the same look as the unboxing clip: soft diffused daylight, natural skin texture with real pores, gentle handheld micro-movement, shallow depth of field, light natural grain. Calm, unhurried real-time pace: every action is slow and complete. No HDR, no beauty filter, no color filter, no slow or fast motion.
 
 REFERENCES — follow them exactly:
 • FACE reference = the woman. Her face is ALWAYS exactly this face: same nose, same full lips, same eyes, brows, jawline, skin and proportions. Never change, slim or beautify any feature. Ignore the clothing in this photo.
 • HANDS reference = her hands: same skin, glossy deep cherry-red oval nails. Two hands, ten fingers.
-• MEDALLION reference = THE product: oval gold compact, twisted-rope gold rim, small gold bow, "Dior" engraved on the lid, coral-pink balm pan inside, opening on its hinge exactly as shown.
-• PHONE reference = THE phone: iPhone 17 Pro Max in silver, white-silver back, full-width silver camera plateau with three lenses, NO case. One phone only.
-WARDROBE: soft cream ribbed knit sweater, long sleeves, high round neckline, fully covered.
+• MEDALLION reference = THE product: oval gold compact with a twisted-rope gold rim, a small gold bow and "Dior" engraved on the lid; inside, a coral-pink balm pan.
+• PHONE reference (if given) = THE phone. Otherwise: one iPhone 17 Pro Max in silver, white-silver back, full-width silver camera plateau with three lenses, NO case. One phone only.
+WARDROBE: soft cream fuzzy knit sweater, long sleeves, high round neckline, fully covered.
+
+MEDALLION RULES (critical, identical in every shot):
+• SIZE: small, about 3 cm wide and 4.5 cm tall including the bow: on the phone it covers about one third of the phone's width and about one quarter of its height. Never bigger, never smaller, never changes size.
+• BACK: smooth polished gold with a small engraved round "CD" monogram in the center.
+• POSITION ON THE PHONE: upright, long axis vertical, bow on top pointing toward the cameras, horizontally centered, its center slightly below the middle of the phone's back, with clear space between the bow and the camera plateau. Once attached it never slides, tilts or moves.
+• HOW IT OPENS: it opens like a locket. The fixed base with the coral-pink balm pan stays glued to the phone exactly where the closed medallion was. Only the engraved "Dior" lid moves: it swings out to the LOWER LEFT on a small hinge at its lower-left edge, about 120 degrees, like a tiny door, revealing the full coral-pink balm oval. The lid stays attached to the base by the hinge. It is NOT a pop-socket, NOT a ring holder, NOT a sliding cover, nothing spins or detaches.
 
 TIMELINE:
-0.0–2.0s — Close-up over the cream faux-fur rug, the open black Dior box soft in the background: her right hand slowly turns the closed gold medallion to show its smooth gold back, then back to the engraved "Dior" front.
-2.0–4.0s — Her left hand holds the phone back-up. The right hand presses the medallion onto the center of the back, just below the camera plateau, bow pointing up; it snaps on magnetically with a soft click; her fingers lift away and it stays perfectly in place.
-4.0–6.5s — Hard cut. She holds the phone upright with both hands, back with the medallion facing camera, in front of an ornate gold baroque mirror standing on a light oak vanity; she turns the phone slowly left, then right, and the gold catches the light. Only hands and sleeves in frame.
-6.5–7.5s — Hard cut. Chest-up shot of her facing camera, soft window light from her left. She holds the phone vertically with both hands at chin height, its back to camera, covering her mouth and chin; her eyes and nose are visible, eyes on the lens.
-7.5–9.5s — With her right thumb she flips the medallion open on its hinge: the engraved gold lid swings down and the coral-pink balm pan is revealed, exactly as in the medallion reference. Her eyes smile softly.
-9.5–12.0s — She slowly lowers the phone to chest level beside her face so her whole face is visible, both hands holding it, the open medallion and coral balm facing camera and in focus. She looks into the lens, calm and warm.
-12.0–15.0s — A soft closed-lip smile; a tiny head tilt at 12.5s; then she holds perfectly still to the end. The top third of the frame stays calm and empty.
+0.0–2.5s — Close-up over the cream faux-fur rug, the white Dior bag and the open black box soft in the background. Her right hand holds the closed medallion by its edges between thumb and index finger, bow up, and slowly turns it over to show the gold back with the "CD" monogram, then turns it back to the engraved "Dior" front.
+2.5–5.0s — Her left hand holds the phone back-up, slightly tilted toward camera. The right hand brings the medallion in, bow up, and places it exactly at the position above; it snaps on magnetically with a soft click. Her right index finger taps it once, then lifts away; it stays perfectly in place.
+5.0–7.0s — Hard cut. A light oak table with an ornate gold baroque mirror standing behind. Her right hand holds the phone upright, back with the medallion toward camera; she tilts it slowly left, then right, and the gold catches the light. Only hand and sleeve in frame.
+7.0–9.0s — Hard cut. Mirror-selfie framing, chest-up, in a softly lit room with a blush-pink wall. She holds the phone at face height in her right hand, its back with the medallion toward camera, the phone covering the left half of her face; her right eye is visible beside the phone, calm, looking toward the lens.
+9.0–11.0s — Her left hand comes up; with the tip of her index fingernail she opens the medallion exactly as described: the engraved lid swings out to the lower left and the coral-pink balm pan is revealed, fixed on the phone. She holds it open, still, for one second.
+11.0–12.5s — With the same fingertip she swings the lid back and closes it with a soft click; the closed medallion is in exactly the same place and size as before.
+12.5–15.0s — Both hands hold the phone, fingers softly spread along its edges, the closed medallion facing camera, the phone in front of the lower half of her face; her eyes are visible above it, looking into the lens, calm and quietly pleased. She holds perfectly still to the end.
 
-SOUND: a soft magnetic click at 3.0s, a faint hinge click at 8.0s, quiet room tone. No music, no voice.
+SOUND: a soft magnetic click at 3.5s, a faint hinge click at 9.5s and at 12.0s, quiet room tone. No music, no voice.
 
-NEVER: any change to her face, nose or lips; open-mouth smile, teeth, wink, pout, exaggerated expressions; extra hands or fingers; nail color other than deep cherry red; a phone case or a second phone; the medallion changing shape, size or position; balm color other than coral pink; misspelled or melting "Dior"; low neckline; yellow or orange cast; plastic skin; rushed movements.
+NEVER: any change to her face, nose or lips; open mouth, teeth, wink, pout, exaggerated expressions; extra hands or fingers; nail color other than deep cherry red; a phone case or a second phone; the medallion changing size, shape, position or orientation; the medallion opening any other way than the lid swinging to the lower left; the balm leaving the phone; balm color other than coral pink; misspelled or melting "Dior" or "CD"; low neckline; yellow or orange cast; plastic skin; rushed movements.
 ```
 
 ## Edit
