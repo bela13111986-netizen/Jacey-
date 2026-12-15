@@ -86,3 +86,5 @@ RESULT: blocked by Higgsfield filter (nsfw: "Output may contain sensitive conten
 
 # RELAUNCH 15.12 08:16 UTC (Bella: "Да") — new start frame with bandeau top (media 0cb9a2a6-a240-4cd0-80f2-0f846cd368f0). Job 1e4b808a-0ef7-4b76-b4c9-ffa1dd43f063, 9 s, 27 credits.
 RESULT: nsfw block again (bandeau version too). 27 credits REFUNDED 08:17:56. Not relaunched. Cause: lots of bare skin (open back + sarong low on hips) + walking hip motion -> Seedance output filter. Next: more covered wardrobe (silk camisole/closed-back top, sarong at the waist) only on Bella's "да".
+
+# RELAUNCH 3 — 15.12 09:56 UTC (Bella: "Да, запускай") — start frame v3 camisole (media 0bfaa169-744d-4ed7-82bb-52fd1739525a). Job 045b193d-722d-4a2b-8b71-a0faadc94c14, 9 s, 27 credits. Prompt: waist-up framing, gliding steps, no hip sway.
