@@ -115,3 +115,4 @@ PART 2 RESULT: completed, 6.041667 s. Saved ops/renders/jungle/part2_hair.mp4. S
 # LEAVES INSERT LAUNCHED 15.12 (Bella: "Ну давай сними") — text-to-video macro leaves + rack focus to waterfall. Job c96902e5-5664-4683-8873-112f54aa8d1d, 4 s, 12 credits. Placement: between walk and rock.
 LEAVES RESULT: completed 4.04 s, ops/renders/jungle/part_leaves.mp4.
 MONTAGE v2: walk 9.04 → fade 0.5 → leaves 4.04 → fade 0.5 → rock 6.04 = 18.1 s, 1080x1920, native ambient audio, no music (music via IG "Use audio"). ops/renders/jungle/jungle_v2_full.mp4
+MONTAGE v3 (Bella: walk slightly faster): walk sped up x1.2 (setpts + framerate blend, atempo) 9.04→7.54 s; total 16.6 s. ops/renders/jungle/jungle_v3_full.mp4
