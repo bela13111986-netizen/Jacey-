@@ -89,3 +89,22 @@ RESULT: nsfw block again (bandeau version too). 27 credits REFUNDED 08:17:56. No
 
 # RELAUNCH 3 — 15.12 09:56 UTC (Bella: "Да, запускай") — start frame v3 camisole (media 0bfaa169-744d-4ed7-82bb-52fd1739525a). Job 045b193d-722d-4a2b-8b71-a0faadc94c14, 9 s, 27 credits. Prompt: waist-up framing, gliding steps, no hip sway.
 RESULT: completed, passed the filter. 9.04 s. Saved ops/renders/jungle/part1_walk.mp4. Sent to Bella as is.
+
+---
+# PART 2 (changed by Bella 15.12): rock pose, hair gesture only, 6 s. Quote 18 credits (quote:R5sz1KSjsrtY5CPaoyswlg). NOT launched.
+Start frame: assets/refs_incoming/jungle-waterfall/jacey_rock_pose.jpg
+
+## PROMPT
+@image1 is the exact first frame and the only identity reference: the same woman seen from behind, the same long voluminous curly hair, the same gold satin camisole and gold satin skirt, the same pose on the dark wet boulder, the same twin waterfalls, pool, light and color. Keep everything identical; only her raised arm, hand, head and hair move. Her face is never shown. Elegant, expensive, slow luxury fashion film.
+
+STYLE: locked-off camera behind her on a tripod, 35mm lens, with a very slow, barely noticeable push in. Moody overcast rainforest light, soft mist from the waterfalls, deep greens, dark rich shadows, organic 35mm film grain, natural muted color, low contrast. Real hair physics, realistic satin sheen. No HDR, no orange cast.
+
+TIMELINE (6 s):
+0-2 s - ACTION: her raised right hand moves gracefully down to her hairline above her forehead; her fingers slide into the hair at the front.
+2-4 s - ACTION: in one slow, soft motion she sweeps her fingers back through her hair from the front to the crown, lifting the curls slightly, then lets them go; the curls fall softly and bounce on her back. At the same time she tilts her head slightly back and gently sways it from side to side once, relaxed and sensual in an elegant way.
+4-6 s - ACTION: her hand slides down from her hair and rests lightly on her shoulder, the last curls settle, she stays still gazing at the waterfalls; mist drifts across the pool. FINAL FRAME: calm, still, waterfalls above her. Hold.
+
+SOUND: steady waterfall roar, soft water splashes, faint rustle of hair. No music, no voice.
+
+NEGATIVE: she never turns around, no face visible, no change of hair, outfit or pose of the legs, no extra people, no text, no watermark, no cuts, no fast movement, no extra hands or fingers.
+HARD RULES: one continuous 6 s take; identity, hair and outfit exactly as @image1; back view only; slow and soft movement.
