@@ -78,3 +78,7 @@ SOUND: rainforest ambience, distant waterfall roar, soft rain drips on leaves, r
 
 NEGATIVE: she never turns around, no face visible, no change of hair or sarong, no extra people, no animals, no text, no watermark, no camera cuts, no sudden speed changes, no sunlight beams, no extra hands.
 HARD RULES: one continuous 9 s take; identity, hair and wardrobe exactly as @image1; back view only; final frame holds.
+
+---
+# LAUNCHED 15.12 07:50 UTC (Bella: "Сделай 9 секунд")
+Part 1, 9 s, 480p, 9:16, 27 credits. Job 299d637b-cde9-4467-b309-6048c06ca5eb. Start frame media 1b9d6d01-7aba-41c2-8692-a1de2550c9f2.
