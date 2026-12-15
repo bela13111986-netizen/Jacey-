@@ -28,7 +28,7 @@ The old frame cut-outs in `assets/refs_incoming/iphone/*_white.png` are supersed
 Clip 1 = hands only (reference 0–8 s, slowed to a calm pace). Clip 2 = Jacey (reference 8–15.5 s).
 Raw 30 s → cut to the reference tempo in the edit (~16–18 s). Wardrobe: cream knit sweater in both clips.
 
-Clip 1 uploads: `hands_red_nails_ref.png`, `dior_product_sheet.png`, `dior_medallion_open_white.png`, phone photo (if Flow allows a 4th).
+Clip 1 uploads: `hands_red_nails_ref.png`, `dior_product_sheet.png`, `dior_medallion_open_white.png` (no phone: Clip 1 starts on the bag).
 Clip 2 uploads: `assets/jacey_face_redtop_2026-12-15.jpg`, `hands_red_nails_ref.png`, `dior_medallion_open_white.png`, phone photo (if Flow allows a 4th).
 
 ## CLIP 1 — Unboxing, hands only (15 s)
@@ -41,23 +41,21 @@ REFERENCES — follow them exactly:
 • MEDALLION reference = THE product: oval gold compact, twisted-rope gold rim, small gold bow, "Dior" engraved on the lid. In this clip it stays CLOSED.
 
 HOW THE BOX OPENS (critical): the black box is a thin, flat, square paper carton about 9 × 9 cm and 3 cm deep, a tuck-end carton like a cosmetics sleeve. It is NOT a lid box, NOT a hinged jewelry case, NOT a drawer, NOT a gift box with a separate lid. Only its narrow TOP END opens: one thin top tuck flap, hinged along the back top edge, white on the inside. The front face with the lettering never moves, never lifts, never splits. Everything inside comes out straight UP through that narrow top opening.
-• PHONE reference = THE phone: iPhone 17 Pro Max in silver, white-silver back, full-width silver camera plateau with three lenses, NO case.
 All lettering exactly as in the references, sharp and readable; no other text anywhere.
 
 SURFACE: one fluffy cream faux-fur rug under everything.
 
 TIMELINE:
-0.0–2.0s — HOOK. Top-down close shot: the silver iPhone lies back-up on the faux fur, the closed gold Dior medallion attached to the center of its back, bow pointing up toward the cameras. Slow 5% push-in; a soft glint slides across the gold.
-2.0–4.0s — Hard cut. Top-down: the white Dior bag lies flat on the fur, "DIOR" centered between the rope handles. The right hand reaches into the bag opening and slowly slides the black Dior Médaillon box out.
-4.0–6.5s — The camera gently follows the box up into a close-up: the left hand holds the box upright, front to camera, "DIOR" and "DIOR MÉDAILLON" sharp. The right index fingernail hooks under the front edge of the narrow top tuck flap and flips it backward, away from camera, so it stands up behind the box with its white inside showing. The top of the white velvet pouch and its cords appear in the narrow opening.
-6.5–8.5s — Pinching the white cords, the right hand pulls the pouch straight up out of the narrow top opening while the left hand keeps the box upright and still; then it lays the pouch on the fur, gold "Dior" facing up.
+0.0–3.0s — OPENING SHOT, no cut before it. Top-down: the white Dior bag lies flat on the fur, "DIOR" centered between the two rope handles, both hands resting at its edges. The right hand reaches into the bag opening and slowly slides the black Dior Médaillon box out toward the camera.
+3.0–6.0s — The camera gently follows the box up into a close-up: the left hand holds the box upright, front to camera, "DIOR" and "DIOR MÉDAILLON" sharp. The right index fingernail hooks under the front edge of the narrow top tuck flap and flips it backward, away from camera, so it stands up behind the box with its white inside showing. The top of the white velvet pouch and its cords appear in the narrow opening.
+6.0–8.5s — Pinching the white cords, the right hand pulls the pouch straight up out of the narrow top opening while the left hand keeps the box upright and still; then it lays the pouch on the fur, gold "Dior" facing up.
 8.5–10.0s — Both hands loosen the drawstring; the right hand slides the closed gold medallion out of the pouch into the left palm.
 10.0–13.0s — Macro: the closed medallion held between the right thumb and index finger, the left hand cupped beneath. Slow tilt left, pause, slow tilt right; light rolls over the engraved "Dior" and the bow. Admiring, careful.
 13.0–15.0s — The left hand holds the black box upright, front to camera, top flap still folded back. The right hand pulls the white instruction card straight up out of the narrow top opening until it stands above the box, then holds it steady facing camera until the end.
 
 SOUND: soft ASMR only: paper rustle, velvet brush, a faint metallic tick. No music, no voice.
 
-NEVER: opening the box like a lid box, a jewelry case or a drawer; the front panel of the box opening; a face or body in frame, extra hands or fingers, nail color other than deep cherry red, a phone case, a second phone, objects appearing from nowhere or vanishing, the medallion opening, misspelled or melting logos, extra text, yellow or orange cast, jump-zoom, rushed movements.
+NEVER: opening the box like a lid box, a jewelry case or a drawer; the front panel of the box opening; a face or body in frame, extra hands or fingers, nail color other than deep cherry red, any phone, objects appearing from nowhere or vanishing, the medallion opening, misspelled or melting logos, extra text, yellow or orange cast, jump-zoom, rushed movements.
 ```
 
 ## CLIP 2 — Click on, open, Jacey (15 s)
