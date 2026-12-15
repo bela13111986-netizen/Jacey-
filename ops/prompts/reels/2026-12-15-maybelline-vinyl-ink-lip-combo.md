@@ -51,7 +51,7 @@ Graphic overlay "The Perfect Red" + lips sticker = post-production; not in the p
 30-second vertical 9:16 beauty UGC, one handheld selfie-mode take with natural jump cuts, filmed on a phone front camera propped at face height, real Instagram creator tutorial, NOT an advert look.
 
 REFERENCES
-- SHE ALWAYS means @image1. Her face, nose, lips shape and size, eyes, skin and hair come ONLY from @image1. Never alter, slim, reshape or beautify them. Never merge with any other face.
+- SHE ALWAYS means @image1. Her face, nose, lips shape and size, eyes, skin and hair come ONLY from @image1. Never alter, slim, reshape or beautify them. Never merge with any other face. Any lip colour visible in @image1 is NOT part of her identity: take only the lip SHAPE and SIZE from it, never its colour.
 - @image2 = the Maybelline SuperStay Vinyl Ink box, @image3 = the Vinyl Ink bottle (deep cherry-red square glass bottle, matching cherry-red square cap, dark inner neck, doe-foot wand), @image4 = the matching deep cherry-red lip liner pencil. Reproduce these objects exactly: colour, square shape, proportions, printed text. Use ONLY the objects from @image2-@image4, ignore any hands or nails in them.
 - @image5 = colour and finish swatch of the FINAL lips only (deep cherry red, high-shine wet vinyl, crisp darker lined edge). @image6 = swatch of the STARTING lips only (bare, natural nude, no product). @image5 and @image6 are never faces.
 - DO NOT use any reference as the first frame.
