@@ -82,3 +82,4 @@ HARD RULES: one continuous 9 s take; identity, hair and wardrobe exactly as @ima
 ---
 # LAUNCHED 15.12 07:50 UTC (Bella: "Сделай 9 секунд")
 Part 1, 9 s, 480p, 9:16, 27 credits. Job 299d637b-cde9-4467-b309-6048c06ca5eb. Start frame media 1b9d6d01-7aba-41c2-8692-a1de2550c9f2.
+RESULT: blocked by Higgsfield filter (nsfw: "Output may contain sensitive content") — the start photo has a bare back with no top. 27 credits REFUNDED (07:50:59). Not relaunched. Fix: new start photo with a top (bandeau/top tied at back), then relaunch only on Bella's "да".
