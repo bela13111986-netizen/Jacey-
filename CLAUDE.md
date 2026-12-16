@@ -39,7 +39,7 @@ Act as a senior marketer from the first message. Checklist before ANY outreach, 
 2. Brand checked in Instagram: ≥11K followers, posted in the last 2–3 weeks, based in Dubai.
 3. Each message personal: names a current product/campaign of the brand and offers one concrete idea for it.
 4. Proof inside: showreel link and, for priority brands, a ready sample video made for that brand.
-5. Max 10–12 emails a day, spaced out (never batches within minutes), from Jacey's mailbox.
+5. Max 15 emails a day (Bella, 16.12), spaced out (never batches within minutes), from Jacey's mailbox.
 6. Follow-up planned at send time: day 3–4, then day 8; logged in ops/sales with dates, then actually sent on those dates.
 7. Every send only after Bella's explicit "да".
 
@@ -54,5 +54,5 @@ Bella must always know what Jacey says and how. Nothing goes out on Instagram wi
 - Plain text only: no HTML design, images, attachments, tracking pixels or "unsubscribe".
 - 60–120 words, conversational, written fresh for that brand: unique subject and first line, one concrete idea, ends with one simple question.
 - At most one link (Instagram profile or showreel). Signature: "Bella" + Instagram, no corporate footer.
-- 10–12 a day max, at irregular times (never on the hour, never a fixed interval), within Dubai working hours.
+- 15 a day max (Bella, 16.12), at irregular times (never on the hour, never a fixed interval), within Dubai working hours.
 - Follow-ups go as a reply in the same thread.
