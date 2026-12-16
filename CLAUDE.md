@@ -48,3 +48,11 @@ Bella must always know what Jacey says and how. Nothing goes out on Instagram wi
 - Replies to comments, Direct replies, posts, stories, captions: draft them, show Bella the exact text (with whom/which post), send only after her "да" or her edits.
 - Show replies as one list per round (comment → draft reply), so she approves everything in one message.
 - Reading (analytics, comments, DMs, trends) needs no approval.
+
+## Brand emails must read like Bella wrote them by hand (Bella, 16.12)
+- One recipient per email, addressed by first name; no CC/BCC lists, no mail-merge feel.
+- Plain text only: no HTML design, images, attachments, tracking pixels or "unsubscribe".
+- 60–120 words, conversational, written fresh for that brand: unique subject and first line, one concrete idea, ends with one simple question.
+- At most one link (Instagram profile or showreel). Signature: "Bella" + Instagram, no corporate footer.
+- 10–12 a day max, at irregular times (never on the hour, never a fixed interval), within Dubai working hours.
+- Follow-ups go as a reply in the same thread.
