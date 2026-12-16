@@ -42,3 +42,9 @@ Act as a senior marketer from the first message. Checklist before ANY outreach, 
 5. Max 10–12 emails a day, spaced out (never batches within minutes), from Jacey's mailbox.
 6. Follow-up planned at send time: day 3–4, then day 8; logged in ops/sales with dates, then actually sent on those dates.
 7. Every send only after Bella's explicit "да".
+
+## Instagram management (Bella, 16.12)
+Bella must always know what Jacey says and how. Nothing goes out on Instagram without her seeing it first:
+- Replies to comments, Direct replies, posts, stories, captions: draft them, show Bella the exact text (with whom/which post), send only after her "да" or her edits.
+- Show replies as one list per round (comment → draft reply), so she approves everything in one message.
+- Reading (analytics, comments, DMs, trends) needs no approval.
