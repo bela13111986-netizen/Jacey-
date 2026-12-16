@@ -36,7 +36,7 @@ No video that is only scenery or mood without a sellable product moment.
 ## Outreach to brands (Bella, 11.12) — no mistakes allowed
 Act as a senior marketer from the first message. Checklist before ANY outreach, every point mandatory:
 1. Recipient = a decision maker (marketing / brand / social media manager by name, or a marketing@/pr@/partnerships@ address). Never reservations@, customercare@, booking@ etc.
-2. Brand checked in Instagram: ≥11K followers, posted in the last 2–3 weeks, based in Dubai.
+2. Brand checked in Instagram: ≥11K followers, posted in the last 2–3 weeks. Any country (Bella, 16.12: she is no longer in Dubai).
 3. Each message personal: names a current product/campaign of the brand and offers one concrete idea for it.
 4. Proof inside: showreel link and, for priority brands, a ready sample video made for that brand.
 5. Max 15 emails a day (Bella, 16.12), spaced out (never batches within minutes), from Jacey's mailbox.
@@ -54,7 +54,8 @@ Bella must always know what Jacey says and how. Nothing goes out on Instagram wi
 - Plain text only: no HTML design, images, attachments, tracking pixels or "unsubscribe".
 - 60–120 words, conversational, written fresh for that brand: unique subject and first line, one concrete idea, ends with one simple question.
 - At most one link (Instagram profile or showreel). Signature: "Bella" + Instagram, no corporate footer.
-- 15 a day max (Bella, 16.12), at irregular times (never on the hour, never a fixed interval), within Dubai working hours.
+- 15 a day max (Bella, 16.12), at irregular times (never on the hour, never a fixed interval), within the recipient's working hours.
+- Never mention Dubai or where Bella/Jacey is (Bella, 16.12: "Про Дубай не пиши, я уже не в Дубае").
 - Follow-ups go as a reply in the same thread.
 
 ## What we sell to brands (Bella, 16.12)

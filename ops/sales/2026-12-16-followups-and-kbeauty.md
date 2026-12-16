@@ -24,12 +24,13 @@
 | SKIN1004 Arabia | @skin1004_arabia | 8,7K | — | ❌ <11K |
 Список брендов, открытых к коллабам в ОАЭ (рилс @yasmeenalqutobart 10.12): Huda Beauty, Sephora ME, KIKO, Rare Beauty, COSRX, Beauty of Joseon, SKIN1004, Biodance, Anua, Laneige, Hallyu Style, Lahab Beauty, MIQU, KAYALI, Lattafa, Swiss Arabian, Ajmal, Arabian Oud, Namshi, Ounass, 6thStreet, Riva Fashion, CHARLES & KEITH, Parfois, L'Occitane.
 
-## Новое письмо — Beauty of Joseon (черновик v2, UGC)
-Subject: UGC for Relief Sun, made in Dubai
+## Новое письмо — Beauty of Joseon (черновик v3, UGC, без Дубая)
+Отправка: в рабочие часы Кореи (KST).
+Subject: UGC for Relief Sun
 Hi Beauty of Joseon team,
-I'm Bella. I run @jacey_influencer, a 42K Instagram page filmed in Dubai, and I make UGC videos with Jacey for brands to post on their own pages and run as ads. All of it is made with AI, so there's no shoot and it's ready in 48 hours.
-For Relief Sun I'd do a simple morning routine: Jacey on a balcony as the sun comes up, dotting it on, a close-up of the dewy finish, and the tube in the last frame. It can also go up as a post on her page.
-Would that be useful for your Middle East content? Here's a 30-second sample:
+I'm Bella. I run @jacey_influencer, a 42K Instagram page, and I make UGC videos with Jacey for brands to post on their own pages and run as ads. Everything is made with AI, so there's no shoot and it's ready in 48 hours.
+For Relief Sun I'd do a simple morning routine: Jacey on a sunny balcony dotting it on, a close-up of the dewy finish, and the tube in the last frame. It can also go up as a post on her page.
+Would that be useful for your content? Here's a 30-second sample:
 https://d2ol7oe51mr4n9.cloudfront.net/user_3LyjLCw4hO6GuYcsAK9utr6XM0o/7e616d78-961d-4566-81b3-aa2e4d74ad79.mp4
 Bella
 instagram.com/jacey_influencer
