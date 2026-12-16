@@ -56,3 +56,7 @@ Bella must always know what Jacey says and how. Nothing goes out on Instagram wi
 - At most one link (Instagram profile or showreel). Signature: "Bella" + Instagram, no corporate footer.
 - 15 a day max (Bella, 16.12), at irregular times (never on the hour, never a fixed interval), within Dubai working hours.
 - Follow-ups go as a reply in the same thread.
+
+## What we sell to brands (Bella, 16.12)
+Main offer: **UGC videos** with Jacey (she uses, wears, tastes, shows the product) that the brand posts on its own pages and runs as ads. Also offered: a sponsored Reel / collab on @jacey_influencer. Every pitch names both: "videos for your page and ads" + "or a post on Jacey's page".
+Priority categories: beauty (incl. Korean skincare), fashion and accessories; then hotels, restaurants, cafes and others.
