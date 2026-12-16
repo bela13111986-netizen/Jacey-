@@ -61,3 +61,18 @@ Bella must always know what Jacey says and how. Nothing goes out on Instagram wi
 ## What we sell to brands (Bella, 16.12)
 Main offer: **UGC videos** with Jacey (she uses, wears, tastes, shows the product) that the brand posts on its own pages and runs as ads. Also offered: a sponsored Reel / collab on @jacey_influencer. Every pitch names both: "videos for your page and ads" + "or a post on Jacey's page".
 Priority categories: beauty (incl. Korean skincare), fashion and accessories; then hotels, restaurants, cafes and others.
+
+## Brand email content: straight to the point (Bella, 16.12)
+No fluff, no metaphors ("looks like a film", "stops the scroll", "feels like poetry"), no flattery. Write like Bella herself, briefly, in this order:
+1. Who: "I'm Bella. I create AI UGC videos with Jacey Moretti (@jacey_influencer, 42.9K followers)."
+2. What: short videos with their product for the brand's own page and ads, or a post on Jacey's page.
+3. Results: real numbers only, from Windsor (e.g. a recent reel's views, shares, saves). Never invent or round up.
+4. One concrete idea for their current product, in one plain sentence.
+5. Terms: ready in 48 hours, one revision included.
+6. One simple question.
+
+## Address check before every send (Bella, 16.12: "ни одной ошибки")
+- Only addresses from an official source: the brand's website, the Email button on its Instagram, or a named person verified by an email-verification service. Never guess an address pattern.
+- Log the source next to every address in ops/sales.
+- Never support/help/info/reservations/booking/customercare addresses.
+- Check the inbox for replies and bounces before every send and follow-up.
