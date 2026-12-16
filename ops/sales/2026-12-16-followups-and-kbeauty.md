@@ -30,7 +30,7 @@
 Subject: UGC videos for Relief Sun
 Hi Beauty of Joseon team,
 I'm Bella. I create AI UGC videos with Jacey Moretti (@jacey_influencer, 42.9K followers) for brands to post on their own pages and run as ads, or as a post on Jacey's page.
-My recent Maybelline lip reel has 9.5K views, 22 shares and 16 saves in its first day.
+My recent Maybelline lip reel from 15.12 has 9.5K views, 22 shares and 16 saves so far.
 For Relief Sun: a 10-second morning routine where Jacey applies it, a close-up of the finish, and the tube in the last frame.
 Ready in 48 hours, one revision included. Would you like a sample?
 https://d2ol7oe51mr4n9.cloudfront.net/user_3LyjLCw4hO6GuYcsAK9utr6XM0o/7e616d78-961d-4566-81b3-aa2e4d74ad79.mp4
