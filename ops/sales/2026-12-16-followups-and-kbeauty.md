@@ -24,15 +24,28 @@
 | SKIN1004 Arabia | @skin1004_arabia | 8,7K | — | ❌ <11K |
 Список брендов, открытых к коллабам в ОАЭ (рилс @yasmeenalqutobart 10.12): Huda Beauty, Sephora ME, KIKO, Rare Beauty, COSRX, Beauty of Joseon, SKIN1004, Biodance, Anua, Laneige, Hallyu Style, Lahab Beauty, MIQU, KAYALI, Lattafa, Swiss Arabian, Ajmal, Arabian Oud, Namshi, Ounass, 6thStreet, Riva Fashion, CHARLES & KEITH, Parfois, L'Occitane.
 
-## Новое письмо — Beauty of Joseon (v4, по делу)
+## Новое письмо — Beauty of Joseon (v5, по шаблону PITCH_TEMPLATE)
 Адрес: beautyofjoseon@goodai-global.com — источник: кнопка Email в официальном IG @beautyofjoseon_official (AnyAPI, 16.12).
 Отправка: в рабочие часы Кореи (KST).
-Subject: UGC videos for Relief Sun
+Subject: Collaboration with Beauty of Joseon: UGC videos and Reels
+
 Hi Beauty of Joseon team,
-I'm Bella. I create AI UGC videos with Jacey Moretti (@jacey_influencer, 42.9K followers) for brands to post on their own pages and run as ads, or as a post on Jacey's page.
-My recent Maybelline lip reel from 15.12 has 9.5K views, 22 shares and 16 saves so far.
-For Relief Sun: a 10-second morning routine where Jacey applies it, a close-up of the finish, and the tube in the last frame.
-Ready in 48 hours, one revision included. Would you like a sample?
-https://d2ol7oe51mr4n9.cloudfront.net/user_3LyjLCw4hO6GuYcsAK9utr6XM0o/7e616d78-961d-4566-81b3-aa2e4d74ad79.mp4
+
+My name is Bella. I'm the creator behind @jacey_influencer (42.9K followers): I make UGC videos and Reels for brands with Jacey, an AI model.
+
+I've been following Beauty of Joseon and love the Relief Sun.
+
+I'd like to offer a collaboration that helps you:
+— reach a new audience
+— grow reach and engagement
+— drive sales
+
+Format: UGC videos with your product for your page and ads, or a Reel on @jacey_influencer. Ready in 48 hours. I'm open to discussing terms, including barter.
+
+Portfolio: https://d2ol7oe51mr4n9.cloudfront.net/user_3LyjLCw4hO6GuYcsAK9utr6XM0o/7e616d78-961d-4566-81b3-aa2e4d74ad79.mp4
+Audience: 42.9K followers, 59% women, mostly 35–54, worldwide (top: Russia, USA, Brazil, Italy, Türkiye, UK, Germany, Spain).
+Recent result: my Maybelline lip reel from 15.12 has 9.5K views, 22 shares and 16 saves so far.
+
+Best regards,
 Bella
-instagram.com/jacey_influencer
+@jacey_influencer
