@@ -1,29 +1,44 @@
-# Unboxing v3 (17.12) — only the box-opening shot. NOT launched, waiting for Bella's "да".
-Bella: person, clothing, room and light ONLY from her new sofa photo; no dress reference; no legs.
+# Unboxing v3 (17.12) — only the box opening + taking the sandal out. NOT launched, waiting for Bella's "да".
+Built from a frame-by-frame read of the girl's reel (5e6d6b63…mp4, 4 fps, mirrored back), her 1.25–11.75 s,
+without her laughing with teeth. Person, clothing, room and light ONLY from Bella's sofa photo; no dress ref; no legs.
 
-Refs: @image1 jacey_face_ref_sofa_2026-12-17.jpg | @image2 shoe_real_front_crop.jpg (26967545)
-| @image3 shoe_real_sole_crop.jpg (99d3604a) | @image4 mockup_box_open_tissue.png (135f9cf0)
-Price: 8 s, 480p, 9:16 = 24 credits.
+## Girl's reel, 1.25–11.75 s (what she does)
+- 1.25–3.0 closed red box held upright, flat to the lens, both hands on the short sides; brows up, small round "ooh".
+- 3.25–3.75 tilts the box, the separate lid slides off down-left; red printed tissue inside. (laughs with teeth here: dropped)
+- 4.0–5.0 cut: box flat at chest; right hand peels the red printed tissue back over the left edge.
+- 5.0–6.25 white tissue bundles inside; she looks at camera.
+- 6.5–8.0 right hand lifts the white tissue out, it billows toward the lens; small "o" mouth.
+- 8.25–10.5 cut: sandal already out, across the chest, coil rising up like a snake; she pulls the printed paper stuffing out.
+- 10.75–11.75 cut: sandal upright in front of her face, insole to lens, coil above, she peeks past it.
+Sandal: the coil is a springy corkscrew that holds its shape and rises from the heel, never hangs; rows of teardrop
+crystals tremble after each move; sparkle = pinpoint flashes that flicker as the angle changes.
+
+Refs: @image1 jacey_face_ref_sofa_2026-12-17.jpg (upload on "да") | @image2 shoe_real_front_crop.jpg (26967545)
+| @image3 mockup_box_closed.png (cc0aedb4) | @image4 mockup_box_open_tissue.png (135f9cf0)
+Price: 10 s, 480p, 9:16 = 30 credits.
 
 ```
-Vertical 9:16 phone video, 8 seconds, one continuous static shot, no cuts. Real phone-video look, photorealistic, organic film grain, no HDR.
+Vertical 9:16 phone video, 10 seconds, real selfie-video "silent unboxing" look: phone on a stand at her face height, static, framed from the waist up, quick jump cuts in the same position. Photorealistic, organic film grain, no HDR.
 
-REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the sofa, the wall, the light and the colours are exactly as in @image1; nothing added or changed. @image2 and @image3 = ONLY the sandal: copy its exact design, the crystal coil that keeps its round spiral shape rising from the heel, flexible and bending slightly in her hand, the clear teardrop crystals hanging from every ring, the front strap placed low near the sole; @image3 shows its silver glitter sole. Ignore the person, hands, rings, hair and clothing in @image2 and @image3. @image4 = ONLY the René Caovilla box with white tissue and red tissue printed "RENÉ CAOVILLA". Do not use any reference as the first frame.
+REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the wall, the sofa, the light and the colours are exactly as in @image1; nothing added or changed. @image2 = ONLY the sandal: copy its exact design; ignore the person, hands, rings, hair and clothing in @image2. @image3 = ONLY the closed red René Caovilla box with the gold border and its separate lid. @image4 = ONLY the inside of the open box: red tissue printed "RENÉ CAOVILLA" and white tissue; the lid is separate and comes fully off. Do not use any reference as the first frame. Light nude manicure, no rings.
 
-CAMERA: phone propped in front of her at chest height, static; she sits on the sofa from @image1, framed from the waist up, the box on her lap at the bottom of frame.
+SANDAL BEHAVIOUR (every frame): champagne-gold straps covered in clear crystals, a thin gold stiletto heel, two crystal straps low across the front near the toes. The coil is a springy corkscrew of four to five turns that holds its shape by itself and rises upward from the back of the heel like a snake; when her hand moves, the whole coil bounces slightly like a spring and settles within half a second; it never droops, never hangs down, never straightens. Rows of clear teardrop crystals hang under every turn and strap; after each movement each teardrop trembles on its own for a moment, then stills.
 
-SPARKLE: every clear crystal and teardrop catches the light and throws tiny bright glints as it moves, like real cut glass in @image2; never dull or matte.
+SPARKLE: in the light of @image1 the crystals throw tiny pinpoint star-like flashes that flicker on and off across the coil as the angle changes; the flashes are brightest when she tilts or turns the sandal and fewer but steady when it is still; clear cut glass, never dull, never matte, never plastic.
 
 TIMELINE:
-0.0–2.0s. The closed box on her lap; she lifts the lid off with both hands and sets it aside; she looks down into the box, eyes lighting up.
-2.0–5.0s. She lifts out a sandal wrapped in white tissue and unwraps it; the tissue falls away; the coil keeps its spiral shape and only flexes slightly, the teardrop crystals swing gently and sparkle.
-5.0–8.0s. She raises the sandal beside her face, the coil in its spiral shape, and looks into the lens with a warm closed-mouth smile, no teeth; she holds still, final frame held.
+0.0–2.0s HOOK. She holds the closed red box from @image3 upright and flat to the lens at chest height, both hands on its short sides; her eyebrows lift, her eyes widen softly, her mouth forms a small round silent "ooh", teeth hidden.
+2.0–3.0s. She tilts the box toward the lens and lifts the lid off with her right hand; the lid slides down out of frame at bottom left; the red printed tissue from @image4 shows inside.
+3.0–4.5s JUMP CUT. The open box flat at chest height, tilted toward the lens; her right hand pinches the corner of the red printed tissue and folds it back over the left edge; white tissue bundles show.
+4.5–6.0s JUMP CUT. Her right hand lifts the top white tissue out of the box; it opens and billows toward the lens; she looks down into the box, curious.
+6.0–8.0s JUMP CUT. The box is gone; she holds one sandal across her chest, left hand under the front, right hand at the heel, the coil rising upward; a white paper stuffing sits inside the coil; her right hand pulls it out and drops it out of frame; the coil bounces once and settles, the teardrops tremble and flash.
+8.0–10.0s JUMP CUT. She holds the sandal upright in front of her face, insole toward the lens, the coil rising above it and covering one eye; she peeks past it with the other eye and a soft closed-mouth smile, and turns her wrist slowly so the crystals flash. FINAL FRAME held still.
 
-ACTING: calm, quiet delight; soft natural eyes, never wide; closed-mouth smile, no teeth; only the movements above.
+ACTING: silent, quiet delight; eyes react first; soft natural eyes, never wide or bulging; no laughing, no open-mouth smile, teeth never visible; only the movements above, nothing extra.
 
-SOUND: lid sliding off, tissue paper crinkle, soft crystal clinks. No music, no voice.
+SOUND: box lid sliding off, tissue paper rustle and crinkle, soft crystal clinks. No music, no voice.
 
-PHYSICAL REALISM: natural hands, five fingers; one sandal; the lid leaves her hands only when set aside; the coil keeps its spiral shape and flexes slightly, never falls flat, never rigid; only the teardrops swing.
+PHYSICAL REALISM: natural hands, five fingers; one box, one lid, one sandal in her hands; the lid stays off once removed; the tissue and stuffing leave frame and do not come back; nothing appears from nowhere.
 
-NEGATIVE: no change to her face, clothing, room or light from @image1, no sunlight added, no hair clips, no earrings, no flat or collapsed coil, no rigid coil, no dull crystals, no extra text, no duplicate shoes or hands, no other people, no visible teeth, no HDR.
+NEGATIVE: no change to her face, clothing, room or light from @image1, no sunlight added, no hair clips, no earrings, no hinged lid, no drooping or hanging coil, no straight coil, no dull crystals, no extra text, no duplicate shoes, boxes or hands, no other people, no laughing, no visible teeth, no HDR.
 ```
