@@ -58,3 +58,7 @@ NEGATIVE: no change to the room or light from @image1, no sunlight added, no cur
   Room/door/carpet as in IMG_1507, dress below the knee, calves and coils visible, front strap low.
   Empty frame runs ~2 s instead of 0.8 s; sparkle at 480p is modest.
 - Proposed next for B: same prompt with jacey_face_ref_crop_v2.jpg (dc73c668) instead of full IMG_1507; waiting for Bella's "да".
+
+## Bella 17.12: no more leg videos
+"С ногами мне не надо больше делать." Part C (legs) is dropped for good. Only part B is redone:
+she opens the box and takes the sandal out. Ask before every launch, one part at a time.
