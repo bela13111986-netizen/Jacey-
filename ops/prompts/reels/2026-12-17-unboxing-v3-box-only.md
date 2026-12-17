@@ -13,16 +13,16 @@ without her laughing with teeth. Person, clothing, room and light ONLY from Bell
 Sandal: the coil is a springy corkscrew that holds its shape and rises from the heel, never hangs; rows of teardrop
 crystals tremble after each move; sparkle = pinpoint flashes that flicker as the angle changes.
 
-Refs: @image1 jacey_face_ref_sofa_2026-12-17.jpg (upload on "да") | @image2 shoe_real_front_crop.jpg (26967545)
+Refs: @image1 jacey_face_ref_sofa_2026-12-17.jpg (upload on "да") | @image2 real_sandal_in_hand_IMG_1526.png (full real photo from the girl's hands, upload on "да")
 | @image3 mockup_box_closed.png (cc0aedb4) | @image4 mockup_box_open_tissue.png (135f9cf0)
 Price: 10 s, 480p, 9:16 = 30 credits.
 
 ```
 Vertical 9:16 phone video, 10 seconds, real selfie-video "silent unboxing" look: phone on a stand at her face height, static, framed from the waist up, quick jump cuts in the same position. Photorealistic, organic film grain, no HDR.
 
-REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the wall, the sofa, the light and the colours are exactly as in @image1; nothing added or changed. @image2 = ONLY the sandal: copy its exact design; ignore the person, hands, rings, hair and clothing in @image2. @image3 = ONLY the closed red René Caovilla box with the gold border and its separate lid. @image4 = ONLY the inside of the open box: red tissue printed "RENÉ CAOVILLA" and white tissue; the lid is separate and comes fully off. Do not use any reference as the first frame. Light nude manicure, no rings.
+REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the wall, the sofa, the light and the colours are exactly as in @image1; nothing added or changed. @image2 = a real photo of the sandal in a woman's hands: take the sandal exactly as it is in this photo, every strap, the coil, the crystals, the colour and the insole, nothing changed; ignore the woman, her face, hair, hands, rings and clothing in @image2. @image3 = ONLY the closed red René Caovilla box with the gold border and its separate lid. @image4 = ONLY the inside of the open box: red tissue printed "RENÉ CAOVILLA" and white tissue; the lid is separate and comes fully off. Do not use any reference as the first frame. Light nude manicure, no rings.
 
-SANDAL BEHAVIOUR (every frame): champagne-gold straps covered in clear crystals, a thin gold stiletto heel, two crystal straps low across the front near the toes. The coil is a springy corkscrew of four to five turns that holds its shape by itself and rises upward from the back of the heel like a snake; when her hand moves, the whole coil bounces slightly like a spring and settles within half a second; it never droops, never hangs down, never straightens. Rows of clear teardrop crystals hang under every turn and strap; after each movement each teardrop trembles on its own for a moment, then stills.
+SANDAL BEHAVIOUR (every frame): the sandal always looks exactly as in @image2. The coil is a springy corkscrew of four to five turns that holds its shape by itself and rises upward from the back of the heel like a snake; when her hand moves, the whole coil bounces slightly like a spring and settles within half a second; it never droops, never hangs down, never straightens. Rows of clear teardrop crystals hang under every turn and strap; after each movement each teardrop trembles on its own for a moment, then stills.
 
 SPARKLE: in the light of @image1 the crystals throw tiny pinpoint star-like flashes that flicker on and off across the coil as the angle changes; the flashes are brightest when she tilts or turns the sandal and fewer but steady when it is still; clear cut glass, never dull, never matte, never plastic.
 
