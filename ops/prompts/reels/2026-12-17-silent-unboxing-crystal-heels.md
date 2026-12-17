@@ -41,3 +41,10 @@ NEGATIVE: no change to her face, nose or lips, no second person, no extra hands,
 
 HARD RULES: @image1 face only; same apartment, light and dress in every shot; exactly one pair of crystal sandals and one red box; silent, ASMR sound only; final frame is the sandal on her foot with her smiling face above and empty wall space for a logo.
 ```
+
+## Статус 17.12 (после ответа Беллы)
+- Спрей для волос отложен. Сначала распаковка туфель.
+- Белла пришлёт: новое фото Jacey (вместо мастер-фото для этого ролика — по её прямому указанию), референс зубов для улыбки.
+- Нужно от Беллы: 3 чистых фото продукта — крышка коробки с логотипом (прямо, без рук и без текста-плашки), туфля Cleo сбоку, подошва.
+- Логотип и надписи должны читаться как в оригинале → продукт идёт референс-картинками (@image), не словами.
+- Эмоции: живые, как у девушки в оригинале (широкие улыбки с зубами разрешены, зубы по референсу Беллы). Переписать ACTING после получения фото.
