@@ -49,3 +49,16 @@ HARD RULES: @image1 face only; same apartment, light and dress in every shot; ex
 - Логотип и надписи должны читаться как в оригинале → продукт идёт референс-картинками (@image), не словами.
 - Эмоции: живые, как у девушки в оригинале (широкие улыбки с зубами разрешены, зубы по референсу Беллы). Переписать ACTING после получения фото.
 - Зубы: assets/refs_incoming/unboxing-caovilla/jacey_teeth_smile_ref.png (получено 17.12). В промпте: "use this image ONLY for the shape and colour of her teeth when she smiles: natural soft white, even, slightly rounded; never take the nose, lips or skin from it".
+
+## Референсы продукта (вырезаны из ролика Беллы, 17.12)
+Ролик снят фронтальной камерой и зеркальный: кадры коробки и бумаги отзеркалены обратно, логотип RENE CAOVILLA читается правильно. Плашка "Silent unboxing..." с крышки убрана.
+- @image2 = assets/refs_incoming/unboxing-caovilla/caovilla_box_lid.png (крышка, логотип с подвешенной туфелькой над надписью RENE CAOVILLA, золотая рамка)
+- @image3 = assets/refs_incoming/unboxing-caovilla/caovilla_tissue.png (красная бумага с золотым принтом RENE CAOVILLA)
+- @image4 = assets/refs_incoming/unboxing-caovilla/caovilla_cleo_sandal.png (туфля сбоку, хрустальная спираль)
+- @image5 = assets/refs_incoming/unboxing-caovilla/jacey_teeth_smile_ref.png (только зубы)
+- @image1 = новое фото Jacey (ждём от Беллы)
+
+## Блоки для финального промпта v4
+REFERENCE ROLES: @image1 = Jacey, the only face. @image2 = the exact box lid: deep red, gold ornamental border, centred logo of a small stiletto hanging on a thin line above the words "RENE CAOVILLA"; reproduce it exactly, letters sharp and readable, never mirrored. @image3 = the exact red tissue paper with the repeated gold "RENE CAOVILLA" print. @image4 = the exact crystal sandal. @image5 = ONLY the shape and colour of her teeth when she smiles (natural soft white, even, slightly rounded); never take the nose, lips, skin or face from @image5. Never take hair or a face from @image2-@image4.
+
+ACTING (живое UGC): she is genuinely excited, like opening a gift she dreamed of. Fast, real micro-expressions that change every second: breath catches, eyebrows lift, eyes widen and sparkle, then a real smile spreads with teeth showing (@image5). At the "wow" moment: her eyes light up first, lips part on a silent "wow", and it melts straight into a big warm open smile with teeth, shining eyes, a tiny happy head shake. Natural, spontaneous, slightly imperfect, never posed, never theatrical, no squint, no grimace, no tongue.
