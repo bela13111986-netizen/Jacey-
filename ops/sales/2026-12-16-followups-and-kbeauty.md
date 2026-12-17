@@ -49,3 +49,12 @@ Recent result: my Maybelline lip reel from 15.12 has 9.5K views, 22 shares and 1
 Best regards,
 Bella
 @jacey_influencer
+
+## 17.12, 01:17 UTC: отправка Beauty of Joseon ОСТАНОВЛЕНА (ждём решения Беллы)
+Перед отправкой проверил ящик и нашёл старую историю:
+- 23.11 им уже писали с этого ящика на partners@beautyofjoseon.com (тема "Creator collaboration: Jacey Moretti x Beauty of Joseon SPF");
+- письмо переслали на minjikim@goodai-global.com, ответ 24.11: "550 No such user" (не доставлено);
+- в том письме были завышенные цифры (503K охвата, 7M просмотров);
+- ответов от бренда нет.
+Новый адрес beautyofjoseon@goodai-global.com взят с кнопки Email в их Instagram, он другой. Письмо v5 не отправлено, ждём "да" или "нет" от Беллы.
+Follow-up'ы (8 писем) идут по расписанию отдельно.
