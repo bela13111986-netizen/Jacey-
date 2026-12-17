@@ -51,3 +51,10 @@ PHYSICAL REALISM: correct feet, five toes each; heels carry her weight; coils fo
 
 NEGATIVE: no change to the room or light from @image1, no sunlight added, no curtain, no long dress, no hidden calves, no stiff coils, no dull crystals, no other people, no extra legs, no text, no glass, no HDR.
 ```
+
+## Results (17.12, 15:31)
+- B v2 (job a904cb57): NSFW reject with full IMG_1507, 24 credits refunded (checked in transactions).
+- C v2 (job d5857cac): done, 18 credits -> output/unboxing-caovilla/partC_v2.mp4 (6.04 s, 480x854).
+  Room/door/carpet as in IMG_1507, dress below the knee, calves and coils visible, front strap low.
+  Empty frame runs ~2 s instead of 0.8 s; sparkle at 480p is modest.
+- Proposed next for B: same prompt with jacey_face_ref_crop_v2.jpg (dc73c668) instead of full IMG_1507; waiting for Bella's "да".
