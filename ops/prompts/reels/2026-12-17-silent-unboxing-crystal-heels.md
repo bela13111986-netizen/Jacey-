@@ -103,3 +103,29 @@ NEGATIVE: no change to her face, nose or lips, no second person, no extra hands,
 
 HARD RULES: @image1 face only; same dress in every shot; logo on the box exactly as @image2; one pair of crystal sandals as @image4; silent, ASMR only; final frame is her feet in the sandals with empty curtain space above for a logo.
 ```
+
+## v5: РАЗБИВКА НА 3 КУСКА (Белла 17.12: "чтобы ничего не съехало, можно разделить кусками")
+Лицо: assets/refs_incoming/unboxing-caovilla/jacey_face_ref_2026-12-17.jpg — фото, которое Белла сама прислала для ЭТОГО ролика (исключение из правила мастер-фото по её прямому указанию). Одежда из фото НЕ берётся (вырез), только лицо.
+Каждый кусок = отдельная генерация Seedance 2.5, 480p, 9:16; общий блок REFERENCE ROLES / LOCATION / WARDROBE / ACTING / NEGATIVE из v4 вставляется в каждый кусок без изменений. Склейка встык локально (ffmpeg, бесплатно), без добавок.
+| Кусок | Время в фильме | Длина | Цена | Что в кадре | Рефы |
+|---|---|---|---|---|---|
+| A | 0–5 с | 5 с | 15 | хук с туфлей у лица → коробка прямо в камеру, крупно, логотип → бумага с логотипом | @1 лицо, @2 крышка, @3 бумага, @4 туфля, @5 зубы |
+| B | 5–12 с | 7 с | 21 | достаёт туфлю "wow"→улыбка → спираль и подошва → обе туфли у лица | @1, @4, @5 |
+| C | 12–18 с | 6 с | 18 | камера на полу: пустой кадр → входит → поза, финал ноги + место под логотип | @4, @6 (лица нет) |
+Итого 18 с, 54 кредита.
+
+### TIMELINE A (5 s)
+0.0-1.5s | HOOK: she holds one crystal sandal (@image4) beside her face with both hands; eyes light up, real smile with teeth (@image5).
+1.5-3.5s | JUMP CUT: she holds the closed box (@image2) flat and perfectly straight to the camera, filling the lower half of the frame, hands only at the side edges, the logo fully visible, sharp and still for two full seconds; breath catches, silent "ooh".
+3.5-5.0s | JUMP CUT: box open at chest height, tilted toward the lens; her right hand folds back the red tissue (@image3) so the gold "RENE CAOVILLA" print is clearly readable; the crystal coil peeks out of white tissue; eyes wide.
+
+### TIMELINE B (7 s)
+0.0-2.0s | she lifts one sandal out of white tissue with her right hand, turns it in the sun; eyes light up first, silent "wow", melts into a big warm open smile with teeth and a tiny happy head shake.
+2.0-4.0s | JUMP CUT: she runs her left fingertips along the crystal coil, then turns the sandal over and shows the silver glitter sole flat to the lens, peeking over it with a playful smile.
+4.0-7.0s | JUMP CUT: she holds both sandals up on either side of her face, hanging crystals swinging and sparkling; a soft real laugh, then she bites her lower lip with excitement and looks straight into the lens.
+
+### TIMELINE C (6 s)
+CAMERA: phone standing on the pale beige stone floor, static, framing from just below the knees down, sheer beige pleated curtain behind (@image6 framing only).
+0.0-0.8s | empty frame.
+0.8-2.5s | she walks in from frame right wearing the sandals (@image4), crystal coils wrapped up to mid-calf, white knit dress hem swinging at the top of frame; stops centre, right foot slightly in front.
+2.5-6.0s | she shifts her weight, turns her right heel slightly outward and back, crystals catch the light, then settles into a confident still pose. FINAL FRAME: both feet in the sandals centred, coils up the calves, clean beige curtain above for a logo. Hard cut.
