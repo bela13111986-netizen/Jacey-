@@ -62,3 +62,8 @@ HARD RULES: @image1 face only; same apartment, light and dress in every shot; ex
 REFERENCE ROLES: @image1 = Jacey, the only face. @image2 = the exact box lid: deep red, gold ornamental border, centred logo of a small stiletto hanging on a thin line above the words "RENE CAOVILLA"; reproduce it exactly, letters sharp and readable, never mirrored. @image3 = the exact red tissue paper with the repeated gold "RENE CAOVILLA" print. @image4 = the exact crystal sandal. @image5 = ONLY the shape and colour of her teeth when she smiles (natural soft white, even, slightly rounded); never take the nose, lips, skin or face from @image5. Never take hair or a face from @image2-@image4.
 
 ACTING (живое UGC): she is genuinely excited, like opening a gift she dreamed of. Fast, real micro-expressions that change every second: breath catches, eyebrows lift, eyes widen and sparkle, then a real smile spreads with teeth showing (@image5). At the "wow" moment: her eyes light up first, lips part on a silent "wow", and it melts straight into a big warm open smile with teeth, shining eyes, a tiny happy head shake. Natural, spontaneous, slightly imperfect, never posed, never theatrical, no squint, no grimace, no tongue.
+
+## Решение Беллы 17.12
+Туфлю берём кадром из ролика с руками (@image4). В промпте: "@image4 = ONLY the sandal: copy the exact sandal, its crystal coil with hanging teardrop crystals, champagne-gold colour and silver glitter sole; ignore the hands, fingers, nails, rings, hair and clothing in @image4".
+Крышка @image2 = чистый мокап без рук. Бумага @image3 без рук.
+Осталось: фото Jacey (@image1) → собрать финальный промпт v4 → цена 54 кредита (18 с, 480p) → "да" Беллы.
