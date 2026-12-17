@@ -1,13 +1,13 @@
-# Silent unboxing René Caovilla, Part A (0–5 s), FINAL as launched 17.12
+# Silent unboxing René Caovilla, Part A (0–5 s), v2 relaunched 17.12 after NSFW flag on v1 (job 3cac72bb)
 Seedance 2.5, omni_reference, 5 s, 480p, 9:16, 15 credits.
 Refs: @image1 face+dress (jacey_face_ref_2026-12-17.jpg), @image2 closed box (mockup_box_closed.png),
 @image3 open box with tissue (mockup_box_open_tissue.png), @image4 sandal pair (mockup_sandals_pair.png),
 @image5 teeth (jacey_teeth_smile_ref.png).
 
 ```text
-Vertical 9:16 handheld-phone UGC unboxing, 5 seconds, real front-camera selfie-video look, three quick jump cuts. Photorealistic, natural skin microtexture, organic grain, no HDR, no plastic skin.
+Vertical 9:16 handheld-phone UGC unboxing, 5 seconds, real front-camera selfie-video look, three quick jump cuts. Modest, elegant, fully covered, family-friendly product unboxing. Photorealistic, natural skin microtexture, organic grain, no HDR, no plastic skin.
 
-REFERENCE ROLES: SHE ALWAYS means the woman in @image1: take her face, nose, lips, eyes, jaw, chin, skin and hair exactly from @image1, never altered, never beautified. Her dress is EXACTLY the black lace dress from @image1: black floral lace, sleeveless, scalloped lace V-neckline, sheer lace panel at the waist; same colour, same lace, same cut, never changed. Small diamond stud earrings as in @image1. @image2 = the closed René Caovilla box: copy its red colour, gold border and the "RENÉ CAOVILLA" logo exactly, letters sharp, straight and unchanged. @image3 = the same box opened: logo on the inner lid, white tissue and red tissue printed "RENÉ CAOVILLA", copy exactly. @image4 = ONLY the champagne-gold crystal coil sandals with hanging teardrop crystals and the "RENÉ CAOVILLA VENEZIA" insole; copy the shoe design exactly. @image5 = ONLY the shape and colour of her teeth when she smiles; never take nose, lips, skin or face from @image5. Do not use any reference as the first frame. Light nude manicure, short almond nails, no rings.
+REFERENCE ROLES: SHE ALWAYS means the woman in @image1: take her face, nose, lips, eyes, jaw, chin, skin and hair exactly from @image1, never altered, never beautified. Her dress is her black lace dress exactly as in @image1, unchanged. Small diamond stud earrings as in @image1. @image2 = the closed René Caovilla box: copy its red colour, gold border and the "RENÉ CAOVILLA" logo exactly, letters sharp, straight and unchanged. @image3 = the same box opened: logo on the inner lid, white tissue and red tissue printed "RENÉ CAOVILLA", copy exactly. @image4 = ONLY the champagne-gold crystal coil sandals with hanging teardrop crystals and the "RENÉ CAOVILLA VENEZIA" insole; copy the shoe design exactly. @image5 = ONLY the shape and colour of her teeth when she smiles; never take nose, lips, skin or face from @image5. Do not use any reference as the first frame. Light nude manicure, short almond nails, no rings.
 
 LOCATION AND LIGHT: bright minimal apartment, white walls, an antique gilded mirror frame softly out of focus behind her, low late-afternoon sun from frame left, soft and diffused on her face, neutral white balance, no orange or yellow cast.
 
