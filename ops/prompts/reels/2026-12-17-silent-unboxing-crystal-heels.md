@@ -156,3 +156,8 @@ Weak: eyes half-closed / drowsy in many frames, odd mouth at 2-3 s; hoop earring
 output/unboxing-caovilla/partC.mp4, 6.04 s. Good: no curtain, gilded frame + white wall + wood floor, walks in from right, stops centred, sandals visible, final frame still.
 Weak: dress came out ankle-length (not knee), hem covers the coils/calves; warm/orange tint; light pedicure barely visible.
 Total spent on the reel: A 15 + B 21 + C 18 = 54 credits (5 NSFW rejects refunded).
+
+## A+B montage 17.12 (Bella: "Сделай профи монтаж первых двух")
+output/unboxing-caovilla/unboxing_AB_montage.mp4, 9.04 s, 1080x1920, 30 fps, -14 LUFS, native ASMR only, no text/music.
+Cuts: A 0–1.75 (sandal hook) | A 2.55–3.60 (closed box, logo) | A 3.84–5.04 (opening) | B 0.50–1.70 (unwrap) | B 3.00–3.70 (sandal by face) | B 3.75–5.00 (sandal turn) | B 5.25–7.00 (pair, final hold).
+Removed: B 0–0.5 idle, B 1.7–3.0 odd mouth. Light unified grade (less orange, +4% contrast), lanczos upscale, light sharpen, 30–40 ms audio fades at cuts.
