@@ -36,7 +36,7 @@ TIMELINE:
 
 ACTING: silent, quiet delight; eyes react first; soft natural eyes, never wide or bulging; no laughing, no open-mouth smile, teeth never visible; only the movements above, nothing extra.
 
-SOUND: box lid sliding off, tissue paper rustle and crinkle, soft crystal clinks. No music, no voice.
+SOUND: only the box lid sliding off and a soft tissue paper rustle. No crystal sounds, no music, no voice (a song is added in the edit).
 
 PHYSICAL REALISM: natural hands, five fingers; one box, one lid, one sandal in her hands; the lid stays off once removed; the tissue and stuffing leave frame and do not come back; nothing appears from nowhere.
 
