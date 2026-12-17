@@ -165,3 +165,8 @@ Removed: B 0–0.5 idle, B 1.7–3.0 odd mouth. Light unified grade (less orange
 ## Film look 17.12 (Bella: "Сделай красивую пленку")
 output/unboxing-caovilla/unboxing_AB_film.mp4 from unboxing_AB_montage.mp4: lifted matte blacks, soft highlight roll-off,
 -8% saturation, light halation (10%), gentle vignette, fine moving grain. Neutral, no orange/magenta cast (v1 was too magenta, redone before sending).
+
+## Film v2 17.12 (Bella: color got washed out, original looked expensive)
+Cause: my grade lifted blacks (matte), cut contrast and saturation, added a vignette and halation.
+output/unboxing-caovilla/unboxing_AB_film_v2.mp4 is rebuilt from the raw generations with ORIGINAL colour untouched:
+same cuts, 1080x1920 lanczos, only fine grain added, audio -14 LUFS. Rule: never lift blacks or desaturate Jacey's footage.
