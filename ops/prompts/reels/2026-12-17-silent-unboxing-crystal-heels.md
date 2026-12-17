@@ -137,3 +137,8 @@ WARDROBE (заменяет все прежние блоки, во всех 3 к�
 ## Bella 17.12 (after 2 NSFW rejects of part A, both refunded)
 Dress: top exactly as IMG_1507 (black lace), below the waist a plain black knee-length dress, no lace. Do not invent anything else.
 Part C (legs): plain black knee-length hem, no lace.
+
+## Bella 17.12, after 4 NSFW rejects (all refunded)
+NEW DRESS: black long-sleeve dress with feather trim on the V-neckline and cuffs, plain black fitted below the waist
+(ref assets/refs_incoming/unboxing-caovilla/dress_feather_ref.jpg). Take ONLY the dress; no champagne glass.
+Replaces the black lace dress.
