@@ -48,3 +48,4 @@ HARD RULES: @image1 face only; same apartment, light and dress in every shot; ex
 - Нужно от Беллы: 3 чистых фото продукта — крышка коробки с логотипом (прямо, без рук и без текста-плашки), туфля Cleo сбоку, подошва.
 - Логотип и надписи должны читаться как в оригинале → продукт идёт референс-картинками (@image), не словами.
 - Эмоции: живые, как у девушки в оригинале (широкие улыбки с зубами разрешены, зубы по референсу Беллы). Переписать ACTING после получения фото.
+- Зубы: assets/refs_incoming/unboxing-caovilla/jacey_teeth_smile_ref.png (получено 17.12). В промпте: "use this image ONLY for the shape and colour of her teeth when she smiles: natural soft white, even, slightly rounded; never take the nose, lips or skin from it".
