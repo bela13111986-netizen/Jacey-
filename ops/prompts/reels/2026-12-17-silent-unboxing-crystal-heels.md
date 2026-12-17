@@ -147,3 +147,7 @@ Replaces the black lace dress.
 v6 passed (job a360851e). File output/unboxing-caovilla/partA_v6.mp4 (5.04 s, 480x854). 5 earlier tries NSFW, all refunded.
 Check: box big and logo readable; feather dress; order sandal → closed box → open box correct.
 Weak: eyes very wide (almost bulging), shocked "oh" mouth instead of a closed-mouth smile.
+
+## Part B result 17.12 14:43 UTC (job e3f6dc7e, 21 credits)
+output/unboxing-caovilla/partB.mp4, 7.04 s. Good: unwrap from box, sandal by face, both sandals at end, branded tissue visible.
+Weak: eyes half-closed / drowsy in many frames, odd mouth at 2-3 s; hoop earrings instead of studs; sole never shown (both sandals shown from the front); hair curlier than part A.
