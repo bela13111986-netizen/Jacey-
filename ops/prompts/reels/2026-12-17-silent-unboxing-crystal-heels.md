@@ -151,3 +151,8 @@ Weak: eyes very wide (almost bulging), shocked "oh" mouth instead of a closed-mo
 ## Part B result 17.12 14:43 UTC (job e3f6dc7e, 21 credits)
 output/unboxing-caovilla/partB.mp4, 7.04 s. Good: unwrap from box, sandal by face, both sandals at end, branded tissue visible.
 Weak: eyes half-closed / drowsy in many frames, odd mouth at 2-3 s; hoop earrings instead of studs; sole never shown (both sandals shown from the front); hair curlier than part A.
+
+## Part C result 17.12 15:03 UTC (job b85c2408, 18 credits)
+output/unboxing-caovilla/partC.mp4, 6.04 s. Good: no curtain, gilded frame + white wall + wood floor, walks in from right, stops centred, sandals visible, final frame still.
+Weak: dress came out ankle-length (not knee), hem covers the coils/calves; warm/orange tint; light pedicure barely visible.
+Total spent on the reel: A 15 + B 21 + C 18 = 54 credits (5 NSFW rejects refunded).
