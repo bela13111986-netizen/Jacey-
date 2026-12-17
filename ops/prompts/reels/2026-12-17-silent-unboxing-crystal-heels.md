@@ -133,3 +133,7 @@ CAMERA: phone standing on the pale beige stone floor, static, framing from just 
 ## Правка Беллы 17.12: платье как на фото Jacey, ничего не менять
 WARDROBE (заменяет все прежние блоки, во всех 3 кусках): her black lace dress EXACTLY as in @image1: black floral lace, sleeveless, scalloped lace V-neckline, sheer lace panel at the waist; same colour, same lace, same cut, never changed or replaced; midi length so the black lace hem shows just below the knee in part C. Small diamond stud earrings as in @image1, no other jewellery added.
 Из NEGATIVE убрать "no cleavage"; добавить "no change to the dress, no white dress, no fur".
+
+## Bella 17.12 (after 2 NSFW rejects of part A, both refunded)
+Dress: top exactly as IMG_1507 (black lace), below the waist a plain black knee-length dress, no lace. Do not invent anything else.
+Part C (legs): plain black knee-length hem, no lace.
