@@ -67,3 +67,39 @@ ACTING (живое UGC): she is genuinely excited, like opening a gift she dream
 Туфлю берём кадром из ролика с руками (@image4). В промпте: "@image4 = ONLY the sandal: copy the exact sandal, its crystal coil with hanging teardrop crystals, champagne-gold colour and silver glitter sole; ignore the hands, fingers, nails, rings, hair and clothing in @image4".
 Крышка @image2 = чистый мокап без рук. Бумага @image3 без рук.
 Осталось: фото Jacey (@image1) → собрать финальный промпт v4 → цена 54 кредита (18 с, 480p) → "да" Беллы.
+
+## Концовка (Белла 17.12): как в её ролике "heel collection", сегмент rene caovilla (13.5–17.5 с)
+Камера на полу, статично, кадр от колен вниз; фон — бежевая плиссированная штора, бежевый каменный пол. Пустой кадр → она входит справа на каблуках со спиралью до середины икры → встаёт, одна нога чуть впереди → переносит вес, поворачивает пятку, кристаллы блестят. Ноги без лица.
+Реф композиции: assets/refs_incoming/unboxing-caovilla/ending_legs_pose_ref.png (@image6, только кадр и поза, не туфли).
+
+## PROMPT v4 (Seedance 2.5, 18 s) — ждёт фото Jacey (@image1)
+```
+REFERENCE ROLES: @image1 = Jacey, the only face; keep her face, nose, lips, eyes, skin and hair exactly as in @image1; DO NOT use @image1 as the first frame. @image2 = the exact René Caovilla box lid: deep red, gold ornamental border, centred logo of a small stiletto hanging on a thin line above the words "RENE CAOVILLA"; reproduce it exactly, letters sharp, readable and never mirrored. @image3 = the exact red tissue paper with the repeated gold "RENE CAOVILLA" print. @image4 = ONLY the sandal: copy the exact sandal, its crystal coil with hanging teardrop crystals, champagne-gold colour and silver glitter sole; ignore the hands, fingers, nails, rings, hair and clothing in @image4. @image5 = ONLY the shape and colour of her teeth when she smiles (natural soft white, even, slightly rounded); never take nose, lips, skin or face from @image5. @image6 = ONLY the framing, floor-level camera and pose of the final shot; ignore the shoes and the legs' skin in @image6. One woman only.
+
+FORMAT: 18 seconds, vertical 9:16, authentic iPhone UGC "silent unboxing" spec ad for René Caovilla. Shots 1-6: phone on a stand at her face height, close medium shot from mid-chest up, slight natural handheld micro-movement, both hands in frame; quick jump cuts, same position and light. Shot 7: phone on the floor for the on-foot reveal. No zoom.
+
+LOCATION AND LIGHT: bright minimal apartment, white walls, sloped white ceiling, a tall dark carved antique mirror frame softly out of focus behind her left shoulder. Low late-afternoon sun from frame left on her face and the crystals, crisp natural shadows. In the same apartment, a floor-to-ceiling sheer beige pleated curtain and a pale beige stone floor for shot 7. Neutral white balance, true skin tone, real skin microtexture, light phone grain, no HDR, no orange or yellow cast, no beauty filter. Crystals throw small sparkles.
+
+WARDROBE: white fitted knit midi dress with an off-the-shoulder fluffy white faux-fur trim band across the upper arms, neckline fully covers the chest, hem just below the knee. Pearl drop earrings, thin gold bangles, delicate gold rings. Soft natural makeup, nude-pink glossy lips, short milky nails.
+
+TIMELINE:
+0.0-1.5s | HOOK. ACTION: she holds one crystal sandal beside her face with both hands, the crystals sparkling in the sun; her eyes light up and a real smile spreads with teeth showing. Her expression says: "look what I got."
+1.5-3.3s | JUMP CUT. ACTION: she holds the closed box (@image2) flat and straight to the camera with both hands at the edges, logo fully visible and sharp; her breath catches, eyebrows lift, lips form a small silent "ooh".
+3.3-5.0s | JUMP CUT. ACTION: box open at chest height; her right hand folds back the red printed tissue (@image3) and parts the white tissue; the crystal coil appears; she glances from the box to the lens, eyes wide.
+5.0-7.0s | JUMP CUT. ACTION: she lifts the first sandal out with her right hand, box leaves frame; she turns it in the sun; her eyes light up first, lips part on a silent "wow", and it melts straight into a big warm open smile with teeth, shining eyes and a tiny happy head shake.
+7.0-8.8s | JUMP CUT. ACTION: she runs her left fingertips along the crystal coil, then turns the sandal over and shows the glitter sole flat to the lens, peeking over it with a playful smile.
+8.8-12.5s | JUMP CUT. ACTION: she holds both sandals up on either side of her face, the hanging crystals swinging and sparkling; she laughs softly with a real open smile, then bites her lower lip with excitement and looks straight into the lens.
+12.5-13.3s | CUT. CAMERA: phone standing on the stone floor, static, framing from just below her knees down to the floor, beige pleated curtain behind. ACTION: the frame is empty for a beat.
+13.3-15.0s | SAME SHOT. ACTION: she walks in from frame right wearing the sandals, the crystal coils wrapped up to mid-calf, the white dress hem swinging just at the top of frame; she stops in the centre with her right foot slightly in front of the left.
+15.0-18.0s | SAME SHOT. ACTION: she shifts her weight, turns her right heel slightly outward and back so the coil and hanging crystals catch the light, then settles into a confident still pose. FINAL FRAME: both feet in the crystal sandals in the centre on the stone floor, coils wrapped up the calves, clean beige curtain above for a logo. Hard cut.
+
+DIALOGUE: none, a silent unboxing. SOUND: ASMR only: tissue paper rustle, soft pop of the box lid, faint crystal clinks, stiletto taps on the stone floor, quiet room tone. No music, no voice.
+
+ACTING: genuinely excited, like opening a gift she dreamed of. Fast, real micro-expressions that change every second: breath catches, eyebrows lift, eyes widen and sparkle, real smiles with teeth (@image5). Natural, spontaneous, slightly imperfect, never posed, never theatrical. No squint, no grimace, no tongue, no wink.
+
+PHYSICAL REALISM: exactly one pair of sandals and one box; the first sandal leaves the box at 5.0s; both sandals are in her hands at 8.8s and on her feet in shot 7; correct foot anatomy, five toes per foot, the coil wraps continuously without breaking; real weight and gravity, the hanging crystals swing.
+
+NEGATIVE: no change to her face, nose or lips, no second person, no extra hands, fingers or toes, no third shoe, no duplicate box, no garbled or mirrored lettering, no captions, no watermark, no cleavage, no short skirt, no HDR, no plastic skin, no orange tint.
+
+HARD RULES: @image1 face only; same dress in every shot; logo on the box exactly as @image2; one pair of crystal sandals as @image4; silent, ASMR only; final frame is her feet in the sandals with empty curtain space above for a logo.
+```
