@@ -170,3 +170,9 @@ output/unboxing-caovilla/unboxing_AB_film.mp4 from unboxing_AB_montage.mp4: lift
 Cause: my grade lifted blacks (matte), cut contrast and saturation, added a vignette and halation.
 output/unboxing-caovilla/unboxing_AB_film_v2.mp4 is rebuilt from the raw generations with ORIGINAL colour untouched:
 same cuts, 1080x1920 lanczos, only fine grain added, audio -14 LUFS. Rule: never lift blacks or desaturate Jacey's footage.
+
+## Bella 17.12: shoes came out wrong (IMG_1525/1526 from the girl's video)
+Problems: no sole shown; crystal drops look like dead stone, no sparkle; coil stands stiff (real one is soft, flops); front toe strap is low near the sole.
+Why: the sandal ref was a studio mockup standing upright (model copied the stiff pose); no sole picture was given (text only);
+480p draft loses fine sparkle; Seedance is weak on small transparent sparkling and soft hanging parts.
+Next time: real in-hand frames as shoe refs (real_sandal_in_hand_IMG_1526.png, real_sandal_sole_IMG_1525.png), girl's face/hair not used.
