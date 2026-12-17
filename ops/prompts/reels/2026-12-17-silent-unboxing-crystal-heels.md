@@ -129,3 +129,7 @@ CAMERA: phone standing on the pale beige stone floor, static, framing from just 
 0.0-0.8s | empty frame.
 0.8-2.5s | she walks in from frame right wearing the sandals (@image4), crystal coils wrapped up to mid-calf, white knit dress hem swinging at the top of frame; stops centre, right foot slightly in front.
 2.5-6.0s | she shifts her weight, turns her right heel slightly outward and back, crystals catch the light, then settles into a confident still pose. FINAL FRAME: both feet in the sandals centred, coils up the calves, clean beige curtain above for a logo. Hard cut.
+
+## Правка Беллы 17.12: платье как на фото Jacey, ничего не менять
+WARDROBE (заменяет все прежние блоки, во всех 3 кусках): her black lace dress EXACTLY as in @image1: black floral lace, sleeveless, scalloped lace V-neckline, sheer lace panel at the waist; same colour, same lace, same cut, never changed or replaced; midi length so the black lace hem shows just below the knee in part C. Small diamond stud earrings as in @image1, no other jewellery added.
+Из NEGATIVE убрать "no cleavage"; добавить "no change to the dress, no white dress, no fur".
