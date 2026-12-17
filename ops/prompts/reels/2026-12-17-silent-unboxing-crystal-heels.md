@@ -142,3 +142,8 @@ Part C (legs): plain black knee-length hem, no lace.
 NEW DRESS: black long-sleeve dress with feather trim on the V-neckline and cuffs, plain black fitted below the waist
 (ref assets/refs_incoming/unboxing-caovilla/dress_feather_ref.jpg). Take ONLY the dress; no champagne glass.
 Replaces the black lace dress.
+
+## Part A result 17.12 13:17 UTC
+v6 passed (job a360851e). File output/unboxing-caovilla/partA_v6.mp4 (5.04 s, 480x854). 5 earlier tries NSFW, all refunded.
+Check: box big and logo readable; feather dress; order sandal → closed box → open box correct.
+Weak: eyes very wide (almost bulging), shocked "oh" mouth instead of a closed-mouth smile.
