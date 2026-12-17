@@ -42,3 +42,9 @@ PHYSICAL REALISM: natural hands, five fingers; one box, one lid, one sandal in h
 
 NEGATIVE: no change to her face, clothing, room or light from @image1, no sunlight added, no hair clips, no earrings, no hinged lid, no drooping or hanging coil, no straight coil, no dull crystals, no extra text, no duplicate shoes, boxes or hands, no other people, no laughing, no visible teeth, no HDR.
 ```
+
+## Result 17.12 16:19
+Job ec22676c: rejected at once, "Input image may contain sensitive content". 30 credits refunded (checked).
+New inputs this time: sofa photo (ee1520b6) and the full IMG_1526 girl frame (37ffe69f). The shoe crop
+(26967545) and IMG_1507 had passed before in part C, so one of these two new images is the trigger.
+Not relaunched; waiting for Bella.
