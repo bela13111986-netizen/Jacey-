@@ -161,3 +161,7 @@ Total spent on the reel: A 15 + B 21 + C 18 = 54 credits (5 NSFW rejects refunde
 output/unboxing-caovilla/unboxing_AB_montage.mp4, 9.04 s, 1080x1920, 30 fps, -14 LUFS, native ASMR only, no text/music.
 Cuts: A 0–1.75 (sandal hook) | A 2.55–3.60 (closed box, logo) | A 3.84–5.04 (opening) | B 0.50–1.70 (unwrap) | B 3.00–3.70 (sandal by face) | B 3.75–5.00 (sandal turn) | B 5.25–7.00 (pair, final hold).
 Removed: B 0–0.5 idle, B 1.7–3.0 odd mouth. Light unified grade (less orange, +4% contrast), lanczos upscale, light sharpen, 30–40 ms audio fades at cuts.
+
+## Film look 17.12 (Bella: "Сделай красивую пленку")
+output/unboxing-caovilla/unboxing_AB_film.mp4 from unboxing_AB_montage.mp4: lifted matte blacks, soft highlight roll-off,
+-8% saturation, light halation (10%), gentle vignette, fine moving grain. Neutral, no orange/magenta cast (v1 was too magenta, redone before sending).
