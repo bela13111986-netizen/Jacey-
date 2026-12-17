@@ -52,3 +52,8 @@ Not relaunched; waiting for Bella.
 ## v3b (17.12, after reject): Bella sent a new photo, jacey_face_ref_dark_room_2026-12-17.jpg (dark grey room, sleeveless black lace dress).
 @image1 = this photo; @image2 = shoe_real_front_crop.jpg (26967545, passed before) instead of the full IMG_1526.
 Prompt edits: "the sofa" removed from REFERENCES; "no hair clips, no earrings" removed from NEGATIVE. Waiting for Bella's "да".
+
+## Result v3b (job 18d21635), 30 credits
+output/unboxing-caovilla/box_v3.mp4, 10.04 s, 480x854. Room and dress as in the dark-room photo; red box with logo;
+lid off, red then white tissue; sandal with upright spiral coil and low front straps; final frame insole to lens, coil over one eye.
+Weak: eyes too wide at 0.5–1.0 s; thin rings on her fingers; sparkle at 480p is soft.
