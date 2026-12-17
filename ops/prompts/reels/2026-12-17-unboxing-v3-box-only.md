@@ -20,7 +20,7 @@ Price: 10 s, 480p, 9:16 = 30 credits.
 ```
 Vertical 9:16 phone video, 10 seconds, real selfie-video "silent unboxing" look: phone on a stand at her face height, static, framed from the waist up, quick jump cuts in the same position. Photorealistic, organic film grain, no HDR.
 
-REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the wall, the sofa, the light and the colours are exactly as in @image1; nothing added or changed. @image2 = a real photo of the sandal in a woman's hands: take the sandal exactly as it is in this photo, every strap, the coil, the crystals, the colour and the insole, nothing changed; ignore the woman, her face, hair, hands, rings and clothing in @image2. @image3 = ONLY the closed red René Caovilla box with the gold border and its separate lid. @image4 = ONLY the inside of the open box: red tissue printed "RENÉ CAOVILLA" and white tissue; the lid is separate and comes fully off. Do not use any reference as the first frame. Light nude manicure, no rings.
+REFERENCES: SHE ALWAYS means the woman in @image1: her face, hair and clothing exactly as in @image1, never altered. The room, the walls, the light and the colours are exactly as in @image1; nothing added or changed. @image2 = a real photo of the sandal in a woman's hands: take the sandal exactly as it is in this photo, every strap, the coil, the crystals, the colour and the insole, nothing changed; ignore the woman, her face, hair, hands, rings and clothing in @image2. @image3 = ONLY the closed red René Caovilla box with the gold border and its separate lid. @image4 = ONLY the inside of the open box: red tissue printed "RENÉ CAOVILLA" and white tissue; the lid is separate and comes fully off. Do not use any reference as the first frame. Light nude manicure, no rings.
 
 SANDAL BEHAVIOUR (every frame): the sandal always looks exactly as in @image2. The coil is a springy corkscrew of four to five turns that holds its shape by itself and rises upward from the back of the heel like a snake; when her hand moves, the whole coil bounces slightly like a spring and settles within half a second; it never droops, never hangs down, never straightens. Rows of clear teardrop crystals hang under every turn and strap; after each movement each teardrop trembles on its own for a moment, then stills.
 
@@ -40,7 +40,7 @@ SOUND: only the box lid sliding off and a soft tissue paper rustle. No crystal s
 
 PHYSICAL REALISM: natural hands, five fingers; one box, one lid, one sandal in her hands; the lid stays off once removed; the tissue and stuffing leave frame and do not come back; nothing appears from nowhere.
 
-NEGATIVE: no change to her face, clothing, room or light from @image1, no sunlight added, no hair clips, no earrings, no hinged lid, no drooping or hanging coil, no straight coil, no dull crystals, no extra text, no duplicate shoes, boxes or hands, no other people, no laughing, no visible teeth, no HDR.
+NEGATIVE: no change to her face, clothing, room or light from @image1, no sunlight added, no hinged lid, no drooping or hanging coil, no straight coil, no dull crystals, no extra text, no duplicate shoes, boxes or hands, no other people, no laughing, no visible teeth, no HDR.
 ```
 
 ## Result 17.12 16:19
@@ -48,3 +48,7 @@ Job ec22676c: rejected at once, "Input image may contain sensitive content". 30 
 New inputs this time: sofa photo (ee1520b6) and the full IMG_1526 girl frame (37ffe69f). The shoe crop
 (26967545) and IMG_1507 had passed before in part C, so one of these two new images is the trigger.
 Not relaunched; waiting for Bella.
+
+## v3b (17.12, after reject): Bella sent a new photo, jacey_face_ref_dark_room_2026-12-17.jpg (dark grey room, sleeveless black lace dress).
+@image1 = this photo; @image2 = shoe_real_front_crop.jpg (26967545, passed before) instead of the full IMG_1526.
+Prompt edits: "the sofa" removed from REFERENCES; "no hair clips, no earrings" removed from NEGATIVE. Waiting for Bella's "да".
