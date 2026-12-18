@@ -15,7 +15,7 @@ Rule from Bella: locations, shots, timing, lines EXACTLY as in her reel. Only th
 ## Cast (new) and wardrobe
 | Role | Reference file | Wardrobe |
 |---|---|---|
-| SHE = Jacey | `assets/jacey_MASTER_2026-12-13.jpg` | Street: long black wool coat buttoned to the neck, ivory knit turtleneck, Little Liffner bag. Office: SENTALER caramel coat over the WNU white linen Kew blouse buttoned to the neck. |
+| SHE = Jacey | `assets/jacey_ref_kindness_2026-12-18.jpg` (Bella, 18.12: the Jacey photo for this film) | Street: long black wool coat buttoned to the neck, ivory knit turtleneck, Little Liffner bag. Office: SENTALER caramel coat over the WNU white linen Kew blouse buttoned to the neck. |
 | HE = candidate | `assets/refs_incoming/karma-ceo/pinterest/man_D_short_hair.jpg` | Street: dark wool coat, burgundy wool scarf, ivory turtleneck. Office: navy suit, white shirt, burgundy striped tie, gold watch. |
 | ASSISTANT | `assets/refs_incoming/karma-ceo/pinterest/assistant_D_white_shirt_office.jpg` | White shirt, black pencil skirt, black heels. |
 
@@ -45,11 +45,11 @@ Montage: cuts at the reference timecodes, captions as in the reel (white bold se
 
 ---
 
-## PART 1 — 10 s — upload order: @image1 Jacey, @image2 HIM, @image3 bag, @image4 plate_street, @image5 plate_car
+## PART 1 — 10 s — upload order: @image1 Jacey (jacey_ref_kindness_2026-12-18.jpg), @image2 HIM, @image3 bag, @image4 plate_street, @image5 plate_car
 
 ```
 REFERENCES
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. The brown suede bag is EXACTLY the bag in @image3 (shape, belt detail, colour, suede texture). Location, light, colours and film look EXACTLY as in @image4 (street) and @image5 (the black sedan). @image4 and @image5 are location plates only. Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, jawline and proportions unchanged.
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. The brown suede bag is EXACTLY the bag in @image3 (shape, belt detail, colour, suede texture). Location, light, colours and film look EXACTLY as in @image4 (street) and @image5 (the black sedan). @image4 and @image5 are location plates only. Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; hair, silver hoop earrings and red nails as in @image1. From @image1 take ONLY her identity: NOT its black top, NOT its sunlight, NOT its background.
 
 STORY
 Christmas morning in Manhattan. A spoiled young man in the back of a black sedan deliberately drives through slush next to a woman waiting at the curb, soaks her, and laughs at her. She does not scream. She holds her dignity. (Later he will learn she is the CEO who decides his future.)
@@ -152,11 +152,11 @@ HARD RULES
 His face only from @image1, her face only from @image2. Rooms only from @image3, @image4, @image5. Exactly 8 seconds.
 ```
 
-## PART 3 — 10 s — upload order: @image1 Jacey, @image2 HIM, @image3 SENTALER coat, @image4 WNU blouse, @image5 plate_office
+## PART 3 — 10 s — upload order: @image1 Jacey (jacey_ref_kindness_2026-12-18.jpg), @image2 HIM, @image3 SENTALER coat, @image4 WNU blouse, @image5 plate_office
 
 ```
 REFERENCES
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Her coat is EXACTLY the coat in @image3 (caramel alpaca, wide shawl collar, wrap with self-tie belt, ribbed cuffs). Her blouse is EXACTLY the white linen blouse in @image4, buttoned to the neck. The office, its light, colours and film look are EXACTLY as in @image5 (dark wood, burgundy leather, tall windows with the snowy skyline). Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, jawline and proportions unchanged.
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Her coat is EXACTLY the coat in @image3 (caramel alpaca, wide shawl collar, wrap with self-tie belt, ribbed cuffs). Her blouse is EXACTLY the white linen blouse in @image4, buttoned to the neck. The office, its light, colours and film look are EXACTLY as in @image5 (dark wood, burgundy leather, tall windows with the snowy skyline). Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; hair, silver hoop earrings and red nails as in @image1. From @image1 take ONLY her identity: NOT its black top, NOT its sunlight, NOT its background.
 
 STORY
 The candidate walks in and sees the CEO: the woman he soaked and laughed at this morning. Calm, elegant, in control, she reads his resume and gives the verdict in one word.
