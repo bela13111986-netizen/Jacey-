@@ -108,6 +108,9 @@ FINAL GOAL: the viewer feels the injustice and is fully on her side.
 FORMAT
 9:16 vertical, exactly 10.0 seconds, 3 shots, hard cuts at 2.2s and 5.0s. 35mm film look, cold overcast winter daylight, soft and even, no direct sun. Natural skin microtexture, real fabric weight, no HDR, no plastic skin, no yellow or orange cast.
 
+ACTING STYLE (most important)
+Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
+
 GEOGRAPHY (one fixed axis for the whole part)
 The sidewalk is on frame-LEFT; the street is on frame-RIGHT. She stands at the curb edge, in profile, facing frame-RIGHT (down the street). Behind her, filling the background: a cream stone building with Christmas garlands, red ribbons and warm lit lamps over the entrance. Grey slush and dirty snow piles lie along the curb at her feet. The black sedan arrives from behind camera, along the curb on frame-RIGHT, and drives away to frame-RIGHT. A yellow cab passes far in the background on the left.
 
@@ -121,16 +124,16 @@ ACTION:
 0.25s: the sedan's rear wheel hits the slush beside her; a thick wave of brown-grey slush erupts upward from the curb, from frame-right toward her.
 0.50–0.75s: the wave covers her from boots to head; slush and water spray across the coat, bag and the right side of her face; she flinches only a little, eyes squeezing shut for a moment, too shocked to move.
 1.00–1.25s: the spray falls away; she stands frozen in the same profile, coat streaked with wet grey slush, drops falling from the hem.
-1.25–2.20s: her mouth opens in a silent gasp and stays open; her shoulders stay raised; she does not wipe anything. The sedan rolls away to frame-right.
+1.25–2.20s: her lips part a little with a short involuntary intake of breath; she stays still, stunned, the way people really freeze for a second; she does not wipe anything. The sedan rolls away to frame-right.
 SOUND: wet city traffic, tyre hiss, the heavy slap of slush, dripping, a faint gasp.
 
 SHOT 2, 2.2–5.0s, MEDIUM CLOSE-UP
 CAMERA: in the street, facing the sedan's rear passenger window from outside, lens at window height, slightly below his eyes, 50mm, locked-off. The window frame fills the frame diagonally, wet black paint with water beads, chrome trim, a door handle at the bottom right. Focus on his face; the decorated street behind softly blurred.
 ACTION:
-2.20–2.60s, EVENT → REACTION: he leans his head and shoulders out of the open window, looks back at her soaked, and bursts into a big open-mouthed laugh, teeth showing. Motive: her humiliation entertains him. His expression says: "Look at her."
-2.75–4.25s: still leaning out, a lazy mocking smile; he says the line slowly, with fake sweetness, eyes on her (just off frame-left of the lens).
+2.20–2.60s, EVENT → REACTION: he leans his head and shoulders out of the open window, looks back at her soaked, and laughs for real: a loose, genuine laugh of someone who truly finds it funny, not a villain's laugh. Motive: her humiliation entertains him. His expression says: "Look at her."
+2.75–4.25s: still leaning out, an easy, careless smile; he says the line casually, lightly teasing, eyes on her (just off frame-left of the lens).
 4.25–4.60s: the sedan starts pulling away; the camera stays; the window slides toward frame-right.
-4.75–5.00s: he throws his head back and laughs again as he goes.
+4.75–5.00s: he laughs again, his head tipping back slightly, as he goes.
 DIALOGUE (HE, mocking, American accent): "Merry Christmas, sweetheart."
 SOUND: idling engine, then pulling away, his laugh fading.
 
@@ -139,8 +142,8 @@ CAMERA: directly in front of her, lens at eye level, 85mm, locked-off, no zoom. 
 MAKE-UP STATE: wet grey slush clumps on her forehead and hairline, drops of slush water running down one cheek, tiny drops on the skin, damp strands of hair. This stays identical for the whole shot.
 ACTION (her eyes look into the lens, slightly above it):
 Emotion chain: SHOCK → HURT → HOLDING BACK TEARS → SILENT BREATH → HURT BUT STANDING.
-5.00–5.60s: brows raised and pinched together, eyes wet and glossy, lips parted. Cause: she has just been humiliated in public. Her expression says: "Why would anyone do that?"
-5.75–6.60s: she closes her lips and presses them together, chin tight, a slight tremble in the chin; she will not cry here.
+5.00–5.60s: a barely visible tension between the brows, eyes wet and glossy, lips slightly parted; the face stays almost still, the hurt is held inside. Cause: she has just been humiliated in public. Her expression says: "Why would anyone do that?"
+5.75–6.60s: she closes her lips and presses them together, a tiny, barely visible tremble in the chin; she will not cry here.
 6.75–7.75s: her eyelids lower slowly until closed.
 7.75–9.00s: eyes closed; at 8.25s her lips part and she lets out one slow, shaky exhale.
 9.25–10.00s: she opens her eyes, glossy, lips slightly parted, looking into the lens, still hurt.
@@ -151,7 +154,7 @@ PHYSICAL REALISM
 Slush is heavy, wet and dirty; it falls with gravity, darkens and streaks the coat and drips from it. One car, one splash. The bag stays in the crook of her left elbow and never changes hands or floats.
 
 NEGATIVE
-No face change or morphing, no second splash, no extra people in focus, no text or logos, no slow motion, no duplicated hands, no sunshine, no smile from her in shot 3, no camera movement in any shot, no change of camera side.
+No theatrical or exaggerated acting. No face change or morphing, no second splash, no extra people in focus, no text or logos, no slow motion, no duplicated hands, no sunshine, no smile from her in shot 3, no camera movement in any shot, no change of camera side.
 
 FINAL FRAME
 Her close-up, eyes open into the lens, glossy and hurt. Hard cut at 10.0s.
@@ -174,6 +177,9 @@ FINAL GOAL: his arrogance peaks right before the fall.
 FORMAT
 9:16 vertical, exactly 8.0 seconds, 4 shots, hard cuts at 1.75s, 3.75s and 5.75s. 35mm film look matching @image3 and @image4, warm practical light from sconces plus cool daylight from the window, natural skin, no HDR.
 
+ACTING STYLE (most important)
+Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
+
 GEOGRAPHY (one fixed axis)
 The tall window with the wreath is on the far wall, behind his white armchair. The assistant stands at HIS LEFT side, which is frame-RIGHT. The open double doors to the CEO office are further frame-RIGHT. He always moves toward frame-RIGHT. The camera always stays on the same side of this line.
 
@@ -182,16 +188,16 @@ HE: navy double-breasted suit with gold buttons, white shirt with cufflinks, bur
 
 SHOT 4, 0.0–1.75s, MEDIUM CLOSE-UP
 CAMERA: directly in front of him, lens at his chest height, slightly below eye level, 50mm, locked-off. He is centred, framed from the top of the head to the knees, the wreath window and two crystal sconces symmetrical behind him. Focus on him.
-ACTION: he sits deep in the white armchair, legs apart, forearms crossed over his lap; his right fingers slowly turn the gold watch on his left wrist. 0.0–1.2s: smug half-smile, eyes drifting toward frame-left as if admiring the room. 1.5s: eyes drift to frame-right. Motive: he admires the place he believes is already his. His expression says: "This job is mine."
+ACTION: he sits deep in the white armchair, legs apart, forearms crossed over his lap; his right fingers slowly turn the gold watch on his left wrist. 0.0–1.2s: a relaxed, self-satisfied look, almost no smile, eyes drifting toward frame-left as if admiring the room. 1.5s: eyes drift to frame-right. Motive: he admires the place he believes is already his. His expression says: "This job is mine."
 
 SHOT 5, 1.75–3.75s, MEDIUM
 CAMERA: in front of them, a little wider, lens at sitting-head height, 35mm, locked-off. He sits in the lower LEFT of the frame in the white armchair; the assistant stands on the RIGHT, full height cut at the knees, beside the armchair, body turned toward him, head bowed, looking down at him, hands behind her back. The window with the wreath and the snowy tree sit between them in the background.
-ACTION: 1.75–2.90s: she says the line, polite and neutral. 2.90–3.20s: he holds still. 3.25–3.75s: he raises his eyes to her, brows lifting, a self-satisfied grin.
+ACTION: 1.75–2.90s: she says the line, polite and neutral. 2.90–3.20s: he holds still. 3.25–3.75s: he raises his eyes to her, with a small confident smile.
 DIALOGUE (ASSISTANT, polite, neutral, American accent): "You can come in."
 
 SHOT 6, 3.75–5.75s, MEDIUM, SIDE PROFILE
 CAMERA: at his RIGHT side, lens at chest height, 40mm, tracking slowly to frame-right with him at his walking speed. He is seen in right profile, facing frame-right, framed from the head to the hips.
-ACTION: 3.75–4.10s: he rises out of the armchair, leaning forward. 4.25–5.00s: walking toward frame-right, he buttons his jacket with both hands, head up, a pleased half-smile. 5.00–5.75s: he keeps walking past white columns, brass sconces and gold-framed paintings.
+ACTION: 3.75–4.10s: he rises out of the armchair, leaning forward. 4.25–5.00s: walking toward frame-right, he buttons his jacket with both hands, head up, a faint confident look. 5.00–5.75s: he keeps walking past white columns, brass sconces and gold-framed paintings.
 
 SHOT 7, 5.75–8.0s, MEDIUM WIDE, FROM BEHIND
 CAMERA: directly behind him, lens at shoulder height, 35mm, locked-off. He is in the centre-left, his back to camera, walking away into depth. In front of him: tall double dark-wood doors, ALREADY OPEN, with wreaths and candle sconces on both sides, a red carpet and a dark wood office beyond. White flowers on the far left. The assistant stands just right of the doorway, facing toward him, one hand near the open door.
@@ -201,7 +207,7 @@ DIALOGUE (ASSISTANT, into the office): "Your next candidate is here."
 SOUND (whole part): quiet office ambience, his footsteps on the floor, distant traffic through the glass.
 
 NEGATIVE
-The same suit and tie in every shot, one assistant only, the doors are open from the start (no one opens them), no camera crossing the axis, no text, no logos, no extra people, no face morphing.
+No theatrical or exaggerated acting. The same suit and tie in every shot, one assistant only, the doors are open from the start (no one opens them), no camera crossing the axis, no text, no logos, no extra people, no face morphing.
 
 FINAL FRAME
 His back in the open doorway, the assistant to the right. Hard cut at 8.0s.
@@ -224,16 +230,19 @@ FINAL GOAL: instant karma. She wins with class, not revenge.
 FORMAT
 9:16 vertical, exactly 11.0 seconds, 4 shots, hard cuts at 1.6s, 6.6s and 8.15s. Shot / reverse shot as POINT-OF-VIEW: each of them looks DIRECTLY INTO THE LENS, as if looking at the other. 35mm film look matching @image5, soft grey daylight from the window, natural skin microtexture, no HDR, no yellow cast.
 
+ACTING STYLE (most important)
+Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
+
 GEOGRAPHY
 She sits behind her desk in a high-back burgundy leather chair, the window with the grey snowy skyline behind her. He stands across the desk from her. His shots are frontal against dark wood panelling; her shots are frontal against the burgundy leather and the window.
 
 SHOT 9, 0.0–1.6s, CLOSE-UP of HIM
 CAMERA: directly in front of him, lens at eye level, 75mm, locked-off. Face centred from the top of the head to the tie knot; dark wood background, soft. Focus on his eyes. He looks straight into the lens.
 ACTION (emotion chain CONFIDENCE → RECOGNITION → SHOCK):
-0.00–0.40s: confident, a faint smile.
-0.50s: his eyes widen. Cause: he recognises her. His expression says: "No. It's her."
-0.75s: his lips part.
-1.00–1.60s: frozen, not breathing, no blinking.
+0.00–0.40s: relaxed and confident, a faint smile.
+0.50s: his eyes widen slightly and the smile drains from his face. Cause: he recognises her. His expression says: "No. It's her."
+0.75s: his lips part a little.
+1.00–1.60s: he goes still; a small swallow.
 
 SHOT 10, 1.6–6.6s, MEDIUM CLOSE-UP of HER
 CAMERA: directly in front of her across the desk, lens slightly above her eye level, 65mm, locked-off. Framed from the top of the head to the chest; the paper resume in her hands at the bottom of the frame. The burgundy leather chair back and the window behind her.
@@ -241,12 +250,12 @@ ACTION:
 1.60–2.10s: eyes down, she turns a page of his paper resume with her right hand.
 2.40–5.90s: still reading, eyes down on the paper, she says the line calmly, unhurried, almost casual.
 6.00s: she lifts her eyes and looks straight into the lens.
-6.10–6.60s: a cool, steady look, the hint of a knowing smile at one corner of her mouth. Her expression says: "I remember you."
+6.10–6.60s: a calm, steady look; the faintest hint of a smile, almost not there. Her expression says: "I remember you."
 DIALOGUE (SHE, calm, soft, American accent): "You have an impressive resume but something is missing."
 
 SHOT 11, 6.6–8.15s, EXTREME CLOSE-UP of HIM
 CAMERA: directly in front of him, lens at eye level, 85mm, locked-off, tighter than shot 9: from the forehead to the shirt collar. He looks straight into the lens.
-ACTION: wide eyes, frozen. At 6.9s he says the word, lips barely moving, stunned. Motive: he still hopes he misheard.
+ACTION: still, eyes a little wider than normal. At 6.9s he says the word quietly, confused, lips barely moving. Motive: he still hopes he misheard.
 DIALOGUE (HE, quiet, thrown): "What?"
 
 SHOT 12, 8.15–11.0s, CLOSE-UP of HER. END FRAME.
@@ -254,7 +263,7 @@ CAMERA: directly in front of her, lens at eye level, 85mm, locked-off. Face cent
 ACTION (emotion chain STILLNESS → VERDICT → QUIET KINDNESS):
 8.15–9.00s: she holds his eyes in silence, a soft closed-mouth smile.
 9.20s: she says the word gently, with a small warm smile, teeth just visible.
-9.70–11.00s: a calm smile, a slight head tilt, she holds still. The coat collar and the blouse are visible.
+9.70–11.00s: a calm smile, a tiny head tilt, she holds still. The coat collar and the blouse are visible.
 DIALOGUE (SHE, gentle, final): "Kindness."
 No smirk, no wink, no laugh, no raised eyebrow.
 
@@ -262,7 +271,7 @@ PHYSICAL REALISM
 The resume is a few sheets of white paper; the page turns with real paper weight and stays in her hands in shot 10. The coat sits naturally on her shoulders, soft alpaca texture.
 
 NEGATIVE
-No face change or morphing, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion, no camera movement, no looking away from the lens except while reading in shot 10.
+No theatrical or exaggerated acting. No face change or morphing, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion, no camera movement, no looking away from the lens except while reading in shot 10.
 
 FINAL FRAME
 Her close-up, a calm kind smile, looking into the lens. Hard cut at 11.0s.
