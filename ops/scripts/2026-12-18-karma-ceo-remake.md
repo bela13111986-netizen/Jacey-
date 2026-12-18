@@ -41,7 +41,7 @@ Built to Dreamfall's 12 layers plus FRAMEWORK's 11 systems (`ops/prompting/frame
 ## C. Asset Map
 | Label | File | Controls | Must NOT take from it |
 |---|---|---|---|
-| JACEY | `assets/jacey_ref_kindness_2026-12-18.jpg` | face, hair, silver hoop earrings, red nails | black top, sunlight, background |
+| JACEY | `assets/jacey_ref_kindness_film35_2026-12-18.jpg` | face, hair, silver hoop earrings, red nails | black top, sunlight, background |
 | HIM | `assets/refs_incoming/karma-ceo/pinterest/man_D_short_hair.jpg` | face, haircut | his clothes in the photo, background |
 | ASSISTANT | `assets/refs_incoming/karma-ceo/pinterest/assistant_D_white_shirt_office.jpg` | face, hair | the background |
 | BAG | `assets/refs_incoming/karma-ceo/products/bag_littleliffner_belted_tote_mini_a.jpg` | the exact bag | — |
@@ -118,7 +118,7 @@ A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock
 - No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 HER FACE ON FILM (critical)
-@image1 is a phone selfie: take ONLY who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, hair, earrings, nails). Do NOT copy its medium: NOT the phone wide-angle look, NOT the hard direct sunlight, NOT the oily shine, NOT the digital over-sharpness. The same woman is filmed by a movie camera on 35mm film:
+@image1 is already a 35mm film still of her: take who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, hair, earrings, nails) and keep the same film texture on her face. Do NOT take its close selfie framing, its black top or its background. She is filmed by a movie camera on 35mm film:
 - photographed at a normal portrait distance with a 50–85mm lens, so the features look natural and calm, while every proportion stays exactly as in @image1;
 - soft, diffused, flattering movie light from the scene itself, gentle shadow under the cheekbones and jaw, light that wraps around the face;
 - real skin with pores, fine texture and soft peach fuzz, a natural satin finish, no shine, no beauty filter, no smoothing;
@@ -268,7 +268,7 @@ A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock
 - No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 HER FACE ON FILM (critical)
-@image1 is a phone selfie: take ONLY who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, hair, earrings, nails). Do NOT copy its medium: NOT the phone wide-angle look, NOT the hard direct sunlight, NOT the oily shine, NOT the digital over-sharpness. The same woman is filmed by a movie camera on 35mm film:
+@image1 is already a 35mm film still of her: take who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, hair, earrings, nails) and keep the same film texture on her face. Do NOT take its close selfie framing, its black top or its background. She is filmed by a movie camera on 35mm film:
 - photographed at a normal portrait distance with a 50–85mm lens, so the features look natural and calm, while every proportion stays exactly as in @image1;
 - soft, diffused, flattering movie light from the scene itself, gentle shadow under the cheekbones and jaw, light that wraps around the face;
 - real skin with pores, fine texture and soft peach fuzz, a natural satin finish, no shine, no beauty filter, no smoothing;
