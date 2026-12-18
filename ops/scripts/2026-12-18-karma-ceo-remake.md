@@ -1,134 +1,202 @@
-# "Kindness" — 1:1 remake of Bella's reference reel with Jacey (18.12)
+# "Kindness" — 1:1 remake of Bella's reference reel (v2, 18.12)
 
-Status: SCRIPT + TEXT STORYBOARD + PROMPTS. Nothing generated. Waiting for Bella's approval and her "да" per part.
-Reference reel: `assets/refs_incoming/karma-ceo/reference_reel.mp4` (28.5 s, 9:16, 24 fps, 12 cuts, music under the whole film, dialogue voiced + burned-in captions).
+Status: SCRIPT + TEXT STORYBOARD + 3 PROMPTS (Dreamfall standard). Nothing generated. Each part only on Bella's "да" with the exact price.
+Rule from Bella: locations, shots, timing, lines EXACTLY as in her reel. Only the characters and their clothes change.
 
-## Brand layer (CLAUDE.md, 12.12)
-1. Category: fashion and accessories (outerwear, handbag, gold jewellery).
-2. Product moment: the structured brown leather top-handle bag she holds on the street (shot 1) and the CEO look in shot 11–12 (camel faux-fur coat, ivory silk bow blouse, gold earrings). Any bag / coat / jewellery brand can be swapped in.
-3. Hook in the first 2 s: Jacey, then the slush splash. End frame: Jacey close-up, smiling, lower third clean for logo / packshot.
+## Brand layer
+1. Category: fashion and accessories.
+2. Product moments:
+   - SENTALER Suri Alpaca Long Shawl Collar Wrap Coat, Caramel (Jacey as CEO, shots 10 and 12);
+   - With Nothing Underneath Kew Blouse, white linen (under the coat, shots 10 and 12);
+   - Little Liffner Belted Tote Mini, dark brown suede (in her right hand on the street, shot 1).
+3. Hook in the first 2 s: Jacey + the slush splash. End frame: Jacey CU, smiling, lower third clean for logo / packshot.
 4. Caption ends: "Brands: this could be your product. DM for collabs."
 
-## Story
-Christmas, New York. A rich young man in a black town car splashes slush over a woman on the sidewalk and laughs: "Merry Christmas, sweetheart." Hours later he waits for a job interview in a luxury executive suite. The assistant calls him in. Behind the desk sits the woman he splashed: she is the CEO. "You have an impressive resume, but something is missing." "What?" "Kindness."
-FINAL GOAL: the viewer feels instant karma; she wins with calm and class, not revenge.
+## Cast (new) and wardrobe
+| Role | Reference file | Wardrobe |
+|---|---|---|
+| SHE = Jacey | `assets/jacey_MASTER_2026-12-13.jpg` | Street: long black wool coat buttoned to the neck, ivory knit turtleneck, Little Liffner bag. Office: SENTALER caramel coat over the WNU white linen Kew blouse buttoned to the neck. |
+| HE = candidate | `assets/refs_incoming/karma-ceo/pinterest/man_D_short_hair.jpg` | Street: dark wool coat, burgundy wool scarf, ivory turtleneck. Office: navy suit, white shirt, burgundy striped tie, gold watch. |
+| ASSISTANT | `assets/refs_incoming/karma-ceo/pinterest/assistant_D_white_shirt_office.jpg` | White shirt, black pencil skirt, black heels. |
 
-## Cast and references (upload in this order)
-- @image1 = Jacey: `assets/jacey_MASTER_2026-12-13.jpg` (ONLY master ref). Face never described in words.
-- @image2 = HIM: `assets/refs_incoming/karma-ceo/man_suit.jpg` (frame from Bella's reel).
-- @image3 = ASSISTANT (part 2 only): `assets/refs_incoming/karma-ceo/assistant_lobby.jpg`.
-- Location frames for the operator (optional extra refs): `street_wide.jpg`, `doors.jpg`, `office_insert.jpg`, `ceo_booth.jpg`.
+## Location plates (cut from Bella's reel, no people)
+`assets/refs_incoming/karma-ceo/plates/`: `plate_street.jpg`, `plate_car.jpg`, `plate_lobby.jpg`, `plate_lobby_windows.jpg`, `plate_office.jpg`.
+Light, colour and look come ONLY from these plates (Bella's rule 17.12: no invented light or rooms).
 
-## Shot list = reference timing (seconds of the final film)
-| # | Time | Shot | Who / what | Line |
-|---|---|---|---|---|
-| 1 | 0.00–2.20 | Wide, eye level, 35 mm. Jacey on the left on a snowy Upper East Side sidewalk, black wool coat, bag in right hand, Christmas-garland facade behind. A black town car passes close to the curb, slush wave hits her full-body at 0.5 s. | Jacey | — |
-| 2 | 2.20–5.08 | MCU through the open rear window of the black town car, 50 mm. He leans out laughing, burgundy scarf, ivory turtleneck; car starts to roll away, camera stays, he drifts frame-right. | Him | "Merry Christmas, sweetheart." |
-| 3 | 5.08–10.08 | Tight CU of Jacey, 85 mm, warm bokeh Christmas lights behind. Slush on forehead and cheek, ivory turtleneck. Hurt, holds it in, closes eyes (7.0), opens, exhales, lips part. | Jacey | — |
-| 4 | 10.08–11.88 | MCU, him in a white leather armchair in a bright executive lobby, windows with snowfall and wreath behind. Adjusts his gold watch, smug. | Him | — |
-| 5 | 11.88–13.85 | Medium wide: assistant (platinum low bun, ivory bow blouse, black pencil skirt) steps in frame-right, looks down at him. He looks up, smiles. | Assistant | "You can come in." |
-| 6 | 13.85–15.92 | He stands, buttons his navy jacket, walks right past a column; side tracking. | Him | — |
-| 7 | 15.92–17.54 | From behind him: assistant opens tall double wooden doors framed by Christmas trees. | Assistant | "Your next candidate is here." |
-| 8 | 17.54–18.08 | Insert: huge dark-wood corner office, empty desk, leather chair facing the snowy skyline. | — | — |
-| 9 | 18.08–19.63 | Frontal CU of him, 75 mm: smile drops, eyes widen, mouth opens. Recognition. | Him | — |
-| 10 | 19.63–24.67 | Medium CU of Jacey in a burgundy leather chair, camel faux-fur coat, ivory silk bow blouse, reading his resume, eyes down, then lifts eyes to him. | Jacey | "You have an impressive resume, but something is missing." |
-| 11 | 24.67–26.17 | Extreme CU of him, frozen. | Him | "What?" |
-| 12 | 26.17–28.53 | CU of Jacey, she looks straight at him (lens), small calm smile. Hold after the line. End frame. | Jacey | "Kindness." |
+## Shot list (= reference timing)
+| # | Time | Shot | Line |
+|---|---|---|---|
+| 1 | 0.00–2.20 | Wide, street, she waits at the curb, the black sedan splashes her | — |
+| 2 | 2.20–5.08 | MCU, he leans out of the car's rear window laughing, car rolls away | HE: "Merry Christmas, sweetheart." |
+| 3 | 5.08–10.08 | CU, her face with slush, holds back, closes eyes | — |
+| 4 | 10.08–11.88 | MCU, he waits in a white armchair, adjusts his watch | — |
+| 5 | 11.88–13.85 | Medium wide, assistant steps in, he looks up | ASSISTANT: "You can come in." |
+| 6 | 13.85–15.92 | He stands, buttons his jacket, walks past the column | — |
+| 7 | 15.92–17.54 | From behind: assistant opens the double doors | ASSISTANT: "Your next candidate is here." |
+| 8 | 17.54–18.08 | Insert: empty CEO office | — |
+| 9 | 18.08–19.63 | CU, he recognises her, shock | — |
+| 10 | 19.63–24.67 | MCU, she reads his resume, lifts her eyes | SHE: "You have an impressive resume, but something is missing." |
+| 11 | 24.67–26.17 | ECU, him | HE: "What?" |
+| 12 | 26.17–28.53 | CU, her, END FRAME | SHE: "Kindness." |
 
-## Production plan (CLAUDE.md: 15–20 s ideal, 30 s max per generation)
-Three generations, Seedance 2.5, 480p, 9:16, then a straight cut montage with music and the reference captions (white serif bold, lower-middle).
-- Part 1 = shots 1–3 (10 s)
-- Part 2 = shots 4–8 (8 s)
-- Part 3 = shots 9–12 (10 s)
-Total 28 s. Price is quoted from Higgsfield right before each launch (approx. 3 credits per second at 480p, about 84 credits for all three). Nothing launches without Bella's "да".
+## Production
+Seedance 2.5, 480p, 9:16. Part 1 = shots 1–3 (10 s), Part 2 = shots 4–8 (8 s), Part 3 = shots 9–12 (10 s). Price quoted from Higgsfield before each launch.
+Montage: cuts at the reference timecodes, captions as in the reel (white bold serif, centred, lower-middle), music under the whole film, 0.5 s of quiet before "Kindness.", export 1080×1920.
 
 ---
 
-## PROMPT — PART 1 (10 s) — refs: @image1 Jacey, @image2 him
+## PART 1 — 10 s — upload order: @image1 Jacey, @image2 HIM, @image3 bag, @image4 plate_street, @image5 plate_car
 
 ```
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge faces. Do NOT use any reference as the first frame. Keep her face exactly as in @image1.
+REFERENCES
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. The brown suede bag is EXACTLY the bag in @image3 (shape, belt detail, colour, suede texture). Location, light, colours and film look EXACTLY as in @image4 (street) and @image5 (the black sedan). @image4 and @image5 are location plates only. Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, jawline and proportions unchanged.
 
-FORMAT: 9:16 vertical, 10 seconds, three shots with hard cuts. Shot on Kodak Vision3 500T 35mm, 1990s New York Christmas romantic drama look, soft overcast winter daylight, natural skin microtexture, organic film grain, no HDR, no plastic skin, no warm orange cast.
+STORY
+Christmas morning in Manhattan. A spoiled young man in the back of a black sedan deliberately drives through slush next to a woman waiting at the curb, soaks her, and laughs at her. She does not scream. She holds her dignity. (Later he will learn she is the CEO who decides his future.)
+FINAL GOAL OF THIS PART: the viewer feels the injustice and sides with her completely.
 
-LOCATION: Upper East Side sidewalk in December, limestone pre-war building with dark-green Christmas garlands, red bows and warm bulb lights over the entrance behind her. Dirty grey slush and snow piles along the curb, wet asphalt, a yellow cab far in the background. She stands on the curb, LEFT side of frame, facing right toward the street. Traffic flows left to right.
+FORMAT
+9:16 vertical, exactly 10 seconds, 3 shots, hard cuts at 2.2s and 5.0s. Shot on 35mm film, the same colour, softness and grain as @image4. Natural skin microtexture, real fabric weight, no HDR, no plastic skin, no beauty filter, no yellow or orange cast.
 
-SHOT 1 (0.0–2.2s) — WIDE, 35mm, eye level, static.
-CAMERA: locked-off wide, full body, she fills the left third.
-ACTION: SHE waits at the curb in a long black wool coat buttoned up, ivory turtleneck, gold hoop earrings, a structured brown leather top-handle bag held in her right hand at waist height. At 0.5s a black town car drives past close to the curb at speed; a heavy wave of brown slush sprays up and hits her from the side, covering her coat. She flinches, shoulders up, freezes. The bag stays in her right hand the whole time.
-SOUND: city traffic, a tire hiss through slush, the wet splash hit.
+GEOGRAPHY
+She stands on the curb on the LEFT third of the frame, body turned three-quarters to the RIGHT toward the street. The building with Christmas garlands is behind her. Slush and snow piles line the curb. Traffic moves LEFT to RIGHT. The sedan passes between her and the camera's right side, its rear door ends up in front of her.
 
-SHOT 2 (2.2–5.0s) — MCU through the rear window, 50mm.
-CAMERA: static, framed on the rear door window of the black town car, wet glossy paint with snow flecks.
-ACTION: HE leans out of the open rear window, short cropped hair, burgundy wool scarf over an ivory turtleneck, laughing broadly, delighted with himself. He says the line, then the car starts rolling away to the right; the camera does not follow, he slides toward frame-right.
+WARDROBE (fixed for all 3 shots)
+SHE: long black wool coat to the ankles, buttoned to the neck, ivory knit turtleneck, the bag from @image3 held by its top handles in her RIGHT hand at hip height. HE: dark wool coat, burgundy wool scarf, ivory turtleneck.
+
+TIMELINE
+
+SHOT 1 — 0.0–2.2s — WIDE, 35mm lens, eye level, locked-off.
+CAMERA: static wide, full figure, she fills the left third, street and building as in @image4.
+ACTION: 0.0–0.4s she waits, calm, looking down the street for a taxi. 0.4s the black sedan from @image5 enters frame right, fast, close to the curb. 0.5s its wheels hit the slush: a heavy brown-grey wave of slush rises and hits her from hip to shoulder, splashes the coat and the side of her face. 0.6–2.2s she flinches, shoulders up, chin tucked, freezes in shock. The bag stays in her right hand the whole time.
+SOUND: city traffic, tyre hiss in slush, the wet slap of the splash, slush dripping.
+
+SHOT 2 — 2.2–5.0s — MEDIUM CLOSE-UP through the open rear window, 50mm, static.
+CAMERA: framed on the rear door window of the sedan, wet black paint with snow drops, chrome window trim, exactly as @image5.
+ACTION: 2.2s HE leans out of the open rear window, grinning. EVENT: he sees her soaked. REACTION: he bursts out laughing, head tilted back, delighted with himself. 3.0s he looks at her and says the line with fake sweetness. 4.0s the sedan starts rolling forward to the right; the camera stays, he slides toward frame-right, still laughing over his shoulder.
+His expression says: "People like you are here for my entertainment."
 DIALOGUE (HE, mocking, cheerful, American accent): "Merry Christmas, sweetheart."
-SOUND: engine idles then pulls away.
+SOUND: engine idle, then the car pulling away, his laugh fading.
 
-SHOT 3 (5.0–10.0s) — TIGHT CLOSE-UP, 85mm, shallow depth of field.
-CAMERA: frontal close-up, very slow push-in, warm round bokeh of Christmas lights behind.
-ACTION: HER face with splatters of grey slush on the forehead and cheek, small drops on the skin, ivory turtleneck collar wet. EVENT: she realises what happened. REACTION: eyes glossy, she holds the emotion in, jaw tight. 7.0s she closes her eyes slowly. 8.0s opens them, a quiet exhale, lips part slightly. No crying out, no tears falling, dignified. Her expression says: "I will not let him see this."
-SOUND: muffled street, her single breath.
+SHOT 3 — 5.0–10.0s — CLOSE-UP, 85mm, shallow depth of field.
+CAMERA: frontal close-up of her face, the eyeline slightly right toward the departing car, very slow push-in (about 5 percent), warm round bokeh of the Christmas lights behind her.
+ACTION (emotion chain, no jumps): SHOCK → HUMILIATION → CONTROL → DIGNITY.
+5.0–6.5s: grey slush on her forehead and cheek, small drops on the skin, a wet strand on her cheek. Her eyes follow the car, glossy, jaw tight. She does not wipe her face.
+6.5–7.0s: a slow swallow.
+7.0–8.0s: she closes her eyes slowly, holds them closed: she chooses not to react.
+8.0–10.0s: she opens her eyes, a quiet controlled exhale through slightly parted lips, chin lifts a few millimetres.
+Her expression says: "I will not let him see this."
+No crying out, no tears running down, no anger, no smirk.
+SOUND: muffled street, one breath.
 
-HARD RULES: her face only from @image1, never changed; nose, lips, eyes, jawline exactly as in @image1. One car, one splash. Bag never disappears. No text, no logos on screen, no extra people in focus, no slow motion, no face morphing, no duplicate hands. Hard cut at 10.0s.
+PHYSICAL REALISM
+The slush is heavy, wet and dirty, it falls and drips with gravity, darkens the coat where it hits. The bag is in her right hand in shot 1 and is never shown floating or changing hands. One car, one splash.
+
+NEGATIVE
+No face change, no face morphing, no extra people in focus, no second car splash, no text or logos on screen, no slow motion, no duplicated hands, no bag disappearing, no sunshine, no smile from her.
+
+FINAL FRAME
+Her close-up, eyes open after the exhale, composed. Hard cut at 10.0s.
+
+HARD RULES
+Her face only from @image1, never changed. His face only from @image2. Bag only from @image3. Location only from @image4 and @image5. Exactly 10 seconds, hard cuts at 2.2s and 5.0s.
 ```
 
-## PROMPT — PART 2 (8 s) — refs: @image2 him, @image3 assistant
+## PART 2 — 8 s — upload order: @image1 HIM, @image2 ASSISTANT, @image3 plate_lobby, @image4 plate_lobby_windows, @image5 plate_office
 
 ```
-HE ALWAYS means @image2. THE ASSISTANT ALWAYS means @image3. Never merge faces. Do NOT use any reference as the first frame.
+REFERENCES
+HE ALWAYS means @image1. THE ASSISTANT ALWAYS means @image2. Never merge or blend their faces. The reception room, its light, colours and film look are EXACTLY as in @image3 and @image4 (white armchairs, columns, gold-framed paintings, brass lamps, tall windows with snowfall, a red-bowed wreath, a snowy decorated tree). The CEO office is EXACTLY as in @image5. These are location plates only. Do NOT use any reference as the first frame.
 
-FORMAT: 9:16 vertical, 8 seconds, five shots with hard cuts. Kodak Vision3 35mm, 1990s Manhattan corporate Christmas drama look, bright soft window daylight, crystal sconces, natural skin texture, organic grain, no HDR.
+STORY
+Hours later the same young man waits for a top job interview in an executive suite, relaxed and sure of himself. The assistant calls him in. He walks toward the office like he already owns it. The office behind the doors is empty for a beat: who is the boss?
+FINAL GOAL OF THIS PART: his arrogance is at its peak right before the fall.
 
-LOCATION: executive reception of a top-floor Manhattan office. Tall windows with falling snow and a red-bowed wreath, white leather armchairs, cream walls, columns, gold-framed paintings, a flocked Christmas tree. Double dark-wood doors on the RIGHT lead to the CEO office. He sits LEFT, the assistant enters from the RIGHT.
+FORMAT
+9:16 vertical, exactly 8 seconds, 5 shots, hard cuts at 1.8s, 3.8s, 5.9s and 7.5s. 35mm film look matching the plates, natural skin texture, no HDR.
 
-SHOT 4 (0.0–1.8s) — MCU, 50mm, frontal, static.
-ACTION: HE sits in a white leather armchair in a navy double-breasted suit, white shirt, burgundy striped tie, gold watch. He adjusts his watch on the left wrist with his right hand, smug, relaxed, glances aside.
+GEOGRAPHY
+He sits in a white armchair on the LEFT of the reception. The assistant enters from the RIGHT. Tall double dark-wood doors to the CEO office are on the RIGHT, flanked by small decorated Christmas trees and wall sconces. He always moves LEFT to RIGHT.
 
-SHOT 5 (1.8–3.8s) — MEDIUM WIDE, 35mm, static.
-ACTION: THE ASSISTANT, ivory silk bow blouse, black pencil skirt, steps into frame on the right and looks down at him. He looks up at her and smiles confidently.
-DIALOGUE (ASSISTANT, polite, neutral): "You can come in."
+WARDROBE (fixed)
+HE: navy suit, white shirt, burgundy striped tie, gold watch on the left wrist. ASSISTANT: white shirt, black pencil skirt, black heels.
 
-SHOT 6 (3.8–5.9s) — SIDE MEDIUM, 40mm, slow tracking right.
-ACTION: He stands up, buttons his jacket with both hands, walks to the right past a column, chin up, pleased.
+TIMELINE
 
-SHOT 7 (5.9–7.5s) — FROM BEHIND HIM, 35mm, static.
-ACTION: He walks away from camera toward tall double wooden doors flanked by small decorated Christmas trees and crystal sconces. The assistant stands at the right door and opens it inward, turns her head to speak into the office.
-DIALOGUE (ASSISTANT, into the room): "Your next candidate is here."
+SHOT 4 — 0.0–1.8s — MEDIUM CLOSE-UP, 50mm, frontal, static.
+ACTION: he sits back in the white armchair, legs apart, relaxed. He turns his gold watch on his left wrist with his right hand and glances aside, a small satisfied smile.
+His expression says: "This job is mine."
 
-SHOT 8 (7.5–8.0s) — INSERT, WIDE, 28mm, static.
-ACTION: a vast dark-wood corner office, burgundy carpet, brass desk lamp on a large empty desk, an oxblood leather chair turned toward a window with the snowy skyline. Nobody visible.
+SHOT 5 — 1.8–3.8s — MEDIUM WIDE, 35mm, static.
+ACTION: 1.8s the ASSISTANT steps into frame on the right and stops next to his chair, holding a slim folder, looking down at him, neutral and professional. 2.3s she says the line. 2.8s he looks up at her and gives a confident smile, already sure.
+DIALOGUE (ASSISTANT, polite, neutral, American accent): "You can come in."
 
-HARD RULES: same suit and tie in every shot, one assistant only, doors open once, no text, no logos, no extra people, no face morphing, hard cut at 8.0s.
+SHOT 6 — 3.8–5.9s — SIDE MEDIUM, 40mm, slow tracking right with him.
+ACTION: he stands up in one motion, buttons the top button of his jacket with both hands, straightens his tie, walks to the right past the white column, chin up, pleased.
+
+SHOT 7 — 5.9–7.5s — FROM BEHIND HIM, 35mm, static.
+ACTION: he walks away from the camera toward the tall double doors. The assistant, already at the right door, opens it inward with her right hand, turns her head into the room and speaks.
+DIALOGUE (ASSISTANT, into the office): "Your next candidate is here."
+
+SHOT 8 — 7.5–8.0s — INSERT, WIDE, static.
+ACTION: the CEO office exactly as @image5: big dark-wood desk with a brass lamp, a burgundy leather chair turned toward the window, snowy Manhattan skyline, Christmas garland on the sill, red carpet. Nobody visible.
+SOUND (all part): quiet office ambience, his footsteps on the floor, the door latch.
+
+NEGATIVE
+Same suit and tie in every shot, one assistant only, the door opens once, no text, no logos, no extra people, no face morphing.
+
+FINAL FRAME
+The empty office, the chair turned away. Hard cut at 8.0s.
+
+HARD RULES
+His face only from @image1, her face only from @image2. Rooms only from @image3, @image4, @image5. Exactly 8 seconds.
 ```
 
-## PROMPT — PART 3 (10 s) — refs: @image1 Jacey, @image2 him
+## PART 3 — 10 s — upload order: @image1 Jacey, @image2 HIM, @image3 SENTALER coat, @image4 WNU blouse, @image5 plate_office
 
 ```
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge faces. Do NOT use any reference as the first frame. Keep her face exactly as in @image1.
+REFERENCES
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Her coat is EXACTLY the coat in @image3 (caramel alpaca, wide shawl collar, wrap with self-tie belt, ribbed cuffs). Her blouse is EXACTLY the white linen blouse in @image4, buttoned to the neck. The office, its light, colours and film look are EXACTLY as in @image5 (dark wood, burgundy leather, tall windows with the snowy skyline). Do NOT use any reference as the first frame. Keep her face exactly as in @image1: nose, lips, eyes, jawline and proportions unchanged.
 
-FORMAT: 9:16 vertical, 10 seconds, four shots, shot / reverse shot across her desk, hard cuts. Kodak Vision3 35mm, 1990s Manhattan corporate drama, soft grey window light from behind her, warm practical lamp fill on faces, natural skin microtexture, organic grain, no HDR.
+STORY
+The candidate walks in and sees the CEO: the woman he soaked and laughed at this morning. Calm, elegant, in control, she reads his resume and gives the verdict in one word.
+FINAL GOAL: instant karma. She wins with class, not revenge. The viewer wants to share it.
 
-GEOGRAPHY: she sits behind the desk with her back to tall windows (snowy skyline, oxblood leather wall behind her). He stands across the desk facing her. Eyelines: she looks slightly camera-left/up to him; he looks slightly camera-right/down to her.
+FORMAT
+9:16 vertical, exactly 10 seconds, 4 shots, shot / reverse shot across her desk, hard cuts at 1.5s, 6.5s and 8.0s. 35mm film look matching @image5, natural skin microtexture, no HDR, no yellow cast.
 
-SHOT 9 (0.0–1.5s) — FRONTAL CLOSE-UP of HIM, 75mm, dark wood behind.
-ACTION: navy suit, burgundy striped tie. EVENT: he recognises her. His confident half-smile drops, eyes widen, lips part, a held breath. Pure shock, no words.
+GEOGRAPHY
+She sits behind the desk in a high-back burgundy leather chair, the window with the skyline behind her. He stands across the desk facing her. Eyelines: she looks slightly up and camera-left to him; he looks slightly down and camera-right to her. Keep the 180° line.
 
-SHOT 10 (1.5–6.5s) — MEDIUM CLOSE-UP of HER, 65mm.
-ACTION: SHE sits in a high-back oxblood leather chair wearing a camel faux-fur coat over an ivory silk bow blouse buttoned to the neck, small gold earrings. She holds his paper resume in both hands, eyes down reading, turns one page calmly. On the line she lifts her eyes to him.
+TIMELINE
+
+SHOT 9 — 0.0–1.5s — FRONTAL CLOSE-UP of HIM, 75mm, dark wood behind.
+ACTION (emotion chain): CONFIDENCE → RECOGNITION → SHOCK. 0.0s he still has the half-smile. 0.4s his eyes find her and stop. 0.7s the smile drops, eyes widen, lips part, he stops breathing.
+His expression says: "No. It's her."
+
+SHOT 10 — 1.5–6.5s — MEDIUM CLOSE-UP of HER, 65mm.
+ACTION: she sits in the chair wearing the coat from @image3 over the blouse from @image4. She holds his paper resume in both hands at chest height, eyes down, reading calmly. 2.5s she turns one page. 3.5s she starts the line without looking up. 5.0s on "missing" she lifts her eyes to him, steady, unhurried.
+Her expression says: "I remember you. I'm not angry. I'm deciding."
 DIALOGUE (SHE, calm, soft, unhurried, American accent): "You have an impressive resume, but something is missing."
-Her expression says: "I remember you."
 
-SHOT 11 (6.5–8.0s) — EXTREME CLOSE-UP of HIM, 85mm.
-ACTION: frozen, eyes fixed on her, swallows.
-DIALOGUE (HE, quiet, thrown): "What?"
+SHOT 11 — 6.5–8.0s — EXTREME CLOSE-UP of HIM, 85mm.
+ACTION: frozen, eyes fixed on her, he swallows, then says the word quietly, thrown.
+DIALOGUE (HE, quiet): "What?"
 
-SHOT 12 (8.0–10.0s) — CLOSE-UP of HER, 85mm, slow push-in, END FRAME.
-ACTION: she looks straight into the lens (his eyeline), a beat of silence, then says the word, then a small calm, kind smile, holds still until the cut. Lower third of the frame stays clean for a logo.
+SHOT 12 — 8.0–10.0s — CLOSE-UP of HER, 85mm, very slow push-in. END FRAME.
+ACTION (emotion chain): STILLNESS → VERDICT → QUIET KINDNESS. 8.0–8.5s silence, she holds his eyes. 8.5s she says the word softly. 9.0–10.0s a small calm, kind smile, she holds still until the cut. The coat collar and the blouse are clearly visible. The lower third of the frame stays clean for a logo.
 DIALOGUE (SHE, gentle, final): "Kindness."
-No smirk, no wink, no laugh.
+No smirk, no wink, no laugh, no raised eyebrow.
 
-HARD RULES: her face only from @image1, nose, lips, eyes, jawline exactly as in @image1. Resume stays in her hands in shot 10, no extra papers. Same suit as part 2. No text on screen, no logos, no extra people, no face morphing. Hard cut at 10.0s.
+PHYSICAL REALISM
+The resume is a few sheets of white paper, it stays in her two hands in shot 10, the page turns with real paper weight. No extra papers appear. The coat sits naturally on her shoulders, soft alpaca texture.
+
+NEGATIVE
+No face change, no face morphing, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion.
+
+FINAL FRAME
+Her close-up with the kind smile, looking at him. Hard cut at 10.0s.
+
+HARD RULES
+Her face only from @image1, his only from @image2. Coat only from @image3, blouse only from @image4, office only from @image5. Exactly 10 seconds, hard cuts at 1.5s, 6.5s and 8.0s.
 ```
-
-## Montage (after all three parts are approved and generated)
-Cut points exactly as the shot list. Captions as in the reference: white bold serif, centred, lower-middle, one line per speaker. Music: soft romantic Christmas strings under the whole film, a short silence before "Kindness." Export 1080×1920.
