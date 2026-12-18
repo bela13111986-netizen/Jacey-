@@ -20,3 +20,19 @@ Follow-up plan: day 3–4 (21–22.12), day 8 (26.12), same DM thread, shown to 
 Hi [Brand] team! I'm Bella, I create AI UGC videos with Jacey Moretti (@jacey_influencer, 43K followers). Two options: UGC videos with your product for your page and ads, or a sponsored Reel on Jacey's page. Her best reel has 7M views. Ready in 48 hours, one revision included. Can I send you a quick idea for your [product]?
 Bella
 (7M = reel DdJaj7ouuMF, 7,028,371 views, Windsor)
+
+## Sent 18.12 (Instagram DM from @jacey_influencer, Safari on Bella's Mac, final text without the "idea" question)
+Final text: "Hi [Brand] team! I'm Bella, I create AI UGC videos with Jacey Moretti (@jacey_influencer, 43K followers). Two options: UGC videos with your product for your page and ads, or a sponsored Reel on Jacey's page. Her best reel has 7M views. Ready in 48 hours, one revision included.\nBella"
+Each send: checked the open chat was the brand's, box empty before, text matched exactly once before sending.
+| Brand | Sent | Follow-up 1 | Follow-up 2 |
+|---|---|---|---|
+| Soft Services | sent by Bella herself | — | — |
+| Rougj | 16:39 | 21.12 | 26.12 |
+| BYBI Beauty | 17:35 | 21.12 | 26.12 |
+| beplain | 17:38 | 21.12 | 26.12 |
+| NEEDLY | 17:51 | 21.12 | 26.12 |
+| Rovectin | 18:05 | 22.12 | 26.12 |
+| ishga | 18:28 | 22.12 | 26.12 |
+| Wildsmith Skin | 18:29 (only 1 min after ishga, spacing rule missed) | 22.12 | 26.12 |
+| NACIFIC | 18:40 | 22.12 | 26.12 |
+Follow-ups: same DM thread, shown to Bella before sending.
