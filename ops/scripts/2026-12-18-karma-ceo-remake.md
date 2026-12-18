@@ -106,7 +106,16 @@ Christmas morning, Manhattan. She waits at the curb. A spoiled young man in the 
 FINAL GOAL: the viewer feels the injustice and is fully on her side.
 
 FORMAT
-9:16 vertical, exactly 10.0 seconds, 3 shots, hard cuts at 2.2s and 5.0s. 35mm film look, cold overcast winter daylight, soft and even, no direct sun. Natural skin microtexture, real fabric weight, no HDR, no plastic skin, no yellow or orange cast.
+9:16 vertical, exactly 10.0 seconds, 3 shots, hard cuts at 2.2s and 5.0s. 35mm film look, cold overcast winter daylight, soft and even, no direct sun. Natural skin microtexture, real fabric weight.
+
+FILM LOOK (identical in every shot, matching the street, car, lobby and office reference images)
+A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock, spherical vintage lenses: a real movie frame, not digital video.
+- Organic, visible but fine film grain over the whole frame, including the shadows and the skin.
+- Soft, gentle contrast; blacks slightly lifted and milky, never crushed; highlights roll off softly, never clipped.
+- Halation: a soft warm glow around practical lights, sconces, garland bulbs and bright windows; round creamy bokeh.
+- Colour: cool, muted grey-blue exteriors and snow; warm cream, gold, burgundy and deep red accents; desaturated greens; natural skin tones, warm but never yellow or orange.
+- Slightly soft vintage-lens sharpness, gentle edge falloff, a light bloom on highlights.
+- No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 ACTING STYLE (most important)
 Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
@@ -175,7 +184,16 @@ Hours later the same young man waits for the top job interview of his life, comp
 FINAL GOAL: his arrogance peaks right before the fall.
 
 FORMAT
-9:16 vertical, exactly 8.0 seconds, 4 shots, hard cuts at 1.75s, 3.75s and 5.75s. 35mm film look matching @image3 and @image4, warm practical light from sconces plus cool daylight from the window, natural skin, no HDR.
+9:16 vertical, exactly 8.0 seconds, 4 shots, hard cuts at 1.75s, 3.75s and 5.75s. 35mm film look matching @image3 and @image4, warm practical light from sconces plus cool daylight from the window, natural skin.
+
+FILM LOOK (identical in every shot, matching the street, car, lobby and office reference images)
+A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock, spherical vintage lenses: a real movie frame, not digital video.
+- Organic, visible but fine film grain over the whole frame, including the shadows and the skin.
+- Soft, gentle contrast; blacks slightly lifted and milky, never crushed; highlights roll off softly, never clipped.
+- Halation: a soft warm glow around practical lights, sconces, garland bulbs and bright windows; round creamy bokeh.
+- Colour: cool, muted grey-blue exteriors and snow; warm cream, gold, burgundy and deep red accents; desaturated greens; natural skin tones, warm but never yellow or orange.
+- Slightly soft vintage-lens sharpness, gentle edge falloff, a light bloom on highlights.
+- No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 ACTING STYLE (most important)
 Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
@@ -228,7 +246,16 @@ He enters the CEO's office and sees the CEO: the woman he soaked and laughed at 
 FINAL GOAL: instant karma. She wins with class, not revenge.
 
 FORMAT
-9:16 vertical, exactly 11.0 seconds, 4 shots, hard cuts at 1.6s, 6.6s and 8.15s. Shot / reverse shot as POINT-OF-VIEW: each of them looks DIRECTLY INTO THE LENS, as if looking at the other. 35mm film look matching @image5, soft grey daylight from the window, natural skin microtexture, no HDR, no yellow cast.
+9:16 vertical, exactly 11.0 seconds, 4 shots, hard cuts at 1.6s, 6.6s and 8.15s. Shot / reverse shot as POINT-OF-VIEW: each of them looks DIRECTLY INTO THE LENS, as if looking at the other. 35mm film look matching @image5, soft grey daylight from the window, natural skin microtexture.
+
+FILM LOOK (identical in every shot, matching the street, car, lobby and office reference images)
+A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock, spherical vintage lenses: a real movie frame, not digital video.
+- Organic, visible but fine film grain over the whole frame, including the shadows and the skin.
+- Soft, gentle contrast; blacks slightly lifted and milky, never crushed; highlights roll off softly, never clipped.
+- Halation: a soft warm glow around practical lights, sconces, garland bulbs and bright windows; round creamy bokeh.
+- Colour: cool, muted grey-blue exteriors and snow; warm cream, gold, burgundy and deep red accents; desaturated greens; natural skin tones, warm but never yellow or orange.
+- Slightly soft vintage-lens sharpness, gentle edge falloff, a light bloom on highlights.
+- No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 ACTING STYLE (most important)
 Naturalistic, underplayed screen acting, as in a real American drama shot like real life. Emotions live inside: they show in the eyes, the breath and tiny muscle changes, never in big faces. Reactions start a beat late and stay small, exactly as real people react. Nobody performs for the camera. No theatrical expressions, no mugging, no exaggerated brows or mouth, no posing, no cartoon villain, no soap-opera crying.
