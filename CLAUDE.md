@@ -29,7 +29,7 @@ No video that is only scenery or mood without a sellable product moment.
 - The nose is Jacey's signature: NEVER change it.
 - Lips: do NOT make them smaller (Bella, 08.12, overrides the earlier allowance). The whole face stays exactly as in the reference.
 - **THE ONLY MASTER REFERENCE (Bella, 13.12): `assets/jacey_MASTER_2026-12-13.jpg`** — white ribbed tank top, loose long waves, field at sunset. "Всегда это фото использую… для реклам, для каких-то красивых роликов. Только это фото." Use it for EVERY ad, brand video, beautiful reel and storyboard. Never swap in another Jacey photo; if unsure, ask Bella first.
-- **Exception (Bella, 18.12): for the "Kindness" remake film the Jacey reference is `assets/jacey_ref_kindness_2026-12-18.jpg`** (her close-up selfie, black top, silver hoops, red nails). Only for that film; everything else still uses the master.
+- **Exception (Bella, 18.12): for the "Kindness" remake film the Jacey reference is `assets/jacey_ref_kindness_film35_2026-12-18.jpg`** (her close-up selfie turned into a 35mm film still: Seedream 5.5 edit + local film grade; original selfie `assets/jacey_ref_kindness_2026-12-18.jpg`). Only for that film; everything else still uses the master.
 - Do NOT use `jacey_etalon_2026-12-11.png`, `jacey_ref_ponytail_2026-12-09.jpg` or any other Jacey photo for ANYTHING (Bella, 13.12: "Только используй это лицо… то фото больше не используй никогда, пока я не скажу").
 - Former master reference (retired 13.12, not for ads): `assets/jacey_etalon_2026-12-11.png` (Higgsfield media ee3c7131-3b94-417e-99c1-6364e9d533fb). Whatever the reference, never distort the face (keep the chin and jawline).
 - Older reference: `assets/jacey_ref_2026-12-08.png` (Higgsfield media 7a617dd0-70e8-4725-a0c9-cd0d16021e77).
