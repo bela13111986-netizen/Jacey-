@@ -54,7 +54,7 @@ Built to Dreamfall's 12 layers plus FRAMEWORK's 11 systems (`ops/prompting/frame
 ## D. Generation Queue (Seedance 2.5, 480p, 9:16)
 | # | Purpose | References (minimum set) | Method | Duration |
 |---|---|---|---|---|
-| G1 | Shots 1–3 (street) | JACEY, HIM, BAG, STREET, CAR (5) | text + references to video | 10 s |
+| G1 | Shots 1–3 (street) | JACEY, HIM, BAG, STREET, CAR, COAT, BLOUSE (7) | text + references to video | 10 s |
 | G2 | Shots 4–7 (reception) | HIM, ASSISTANT, LOBBY ×2 (4) | text + references to video | 8 s (the 7.45 s used) |
 | — | Shot 8 (office insert, 0.45 s) | OFFICE plate | **post-production**: the still from the reel with a slow push-in, free. Too short to generate reliably. | 0.45 s |
 | G3 | Shots 9–12 (office) | JACEY, HIM, COAT, BLOUSE, OFFICE (5) | text + references to video | 10 s (reference 10.5 s; shot 10 is shortened by 0.5 s, see E) |
@@ -76,8 +76,9 @@ The price is quoted from Higgsfield before each launch. Each part launches only 
 
 ## F. Consistency Notes
 - **SHE:**
-  - street: long black wool coat, ivory chunky knit turtleneck, brown suede bag held against her waist with her left arm;
-  - office: caramel SENTALER coat over the white WNU blouse buttoned to the neck;
+  - one outfit for the whole film (Bella, 18.12): caramel SENTALER coat over the white WNU linen blouse buttoned to the neck, black knee-high pointed-toe leather boots (as in the SENTALER photo);
+  - street: plus the brown suede bag held against her waist with her left arm; the slush soaks the coat;
+  - office: the same coat, clean and dry;
   - both: silver hoops and red nails.
 - **HE:**
   - street: dark wool coat, burgundy wool scarf, ivory turtleneck;
@@ -93,11 +94,11 @@ The price is quoted from Higgsfield before each launch. Each part launches only 
 ---
 
 ## PART 1 / G1: 10 s
-Upload order: @image1 JACEY, @image2 HIM, @image3 BAG, @image4 STREET, @image5 CAR
+Upload order: @image1 JACEY, @image2 HIM, @image3 BAG, @image4 STREET, @image5 CAR, @image6 COAT (coat_sentaler_shawl_wrap_caramel_front.jpg, also controls the boots), @image7 BLOUSE
 
 ```
 REFERENCES
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; hair, silver hoop earrings and red nails as in @image1. From @image1 take ONLY her identity: NOT its black top, NOT its sunlight, NOT its background. From @image2 take ONLY his face and haircut. The bag is EXACTLY the bag in @image3. Street, building, garlands, slush, light, colour and film look EXACTLY as in @image4. The black sedan EXACTLY as in @image5. Do NOT use any reference as the first frame. The model does not know the rest of the film: everything needed is written here.
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; hair, silver hoop earrings and red nails as in @image1. From @image1 take ONLY her identity: NOT its black top, NOT its sunlight, NOT its background. From @image2 take ONLY his face and haircut. The bag is EXACTLY the bag in @image3. Street, building, garlands, slush, light, colour and film look EXACTLY as in @image4. The black sedan EXACTLY as in @image5. Her coat and her black knee-high pointed-toe leather boots are EXACTLY as in @image6 (take only the coat and boots, not the model). Her blouse is EXACTLY the white linen blouse in @image7, buttoned to the neck. Do NOT use any reference as the first frame. The model does not know the rest of the film: everything needed is written here.
 
 STORY
 Christmas morning, Manhattan. She waits at the curb. A spoiled young man in the back of a black sedan has his driver hit the slush next to her on purpose, soaks her, and laughs. She is hurt, close to tears, but swallows it in silence.
@@ -110,7 +111,7 @@ GEOGRAPHY
 She stands on the sidewalk edge in the LEFT third of the frame, body in strict PROFILE facing frame-RIGHT. The building with Christmas garlands and lit entrance is behind her. A ridge of grey slush and snow lines the curb at her feet. The black sedan stands at the curb in the RIGHT half of the frame, then drives off to the RIGHT. Yellow cabs pass in the background.
 
 WARDROBE (fixed)
-SHE: long black wool coat to the shins, buttoned, ivory chunky knit turtleneck, the bag from @image3 held against her waist with her left forearm, left hand on its handles. HE: dark wool coat, burgundy wool scarf, ivory turtleneck.
+SHE: the caramel shawl-collar wrap coat from @image6, belted, over the white linen blouse from @image7 buttoned to the neck, the black knee-high boots from @image6, the bag from @image3 held against her waist with her left forearm, left hand on its handles. HE: dark wool coat, burgundy wool scarf, ivory turtleneck.
 
 TIMELINE
 
