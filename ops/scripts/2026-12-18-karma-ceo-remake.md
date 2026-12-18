@@ -59,15 +59,14 @@ Built to Dreamfall's 12 layers plus FRAMEWORK's 11 systems (`ops/prompting/frame
 | G1 | Shots 1–3 (street) | JACEY, HIM, BAG, STREET, CAR, COAT, BLOUSE, BOOTS (8) | text + references to video | 10 s |
 | G2 | Shots 4–7 (reception) | HIM, ASSISTANT, LOBBY ×2 (4) | text + references to video | 8 s (the 7.45 s used) |
 | — | Shot 8 (office insert, 0.45 s) | OFFICE plate | **post-production**: the still from the reel with a slow push-in, free. Too short to generate reliably. | 0.45 s |
-| G3 | Shots 9–12 (office) | JACEY, HIM, COAT, BLOUSE, OFFICE (5) | text + references to video | 10 s (reference 10.5 s; shot 10 is shortened by 0.5 s, see E) |
+| G3 | Shots 9–12 (office) | JACEY, HIM, COAT, BLOUSE, OFFICE (5) | text + references to video | 11 s (the reference's 10.5 s used, no shortening) |
 
 The price is quoted from Higgsfield before each launch. Each part launches only after Bella's "да".
 
 ## E. Assembly Guide
 - **Cuts at the reference timecodes:** 2.20 / 5.00 / 10.00 / 11.75 / 13.75 / 15.75 / 17.50 / 18.00 / 19.65 / 24.65 / 26.20. End at 28.50.
 - **G2:** use 0.00–7.50, cut at the reference points.
-- **G3 inside the part:** shot 9 0.0–1.6, shot 10 1.6–6.2, shot 11 6.2–7.7, shot 12 7.7–10.0.
-  - In montage, shot 10 runs 4.6 s instead of 5.0 s. This is the only deviation from the reference timing and keeps the part within the 10 s generation.
+- **G3 inside the part:** shot 9 0.0–1.6, shot 10 1.6–6.6, shot 11 6.6–8.15, shot 12 8.15–10.5; use 0.0–10.5. All timings equal the reference (Bella, 18.12: one to one, no deviations).
 - **Captions as in the reel:** white bold serif, centred, lower-middle third, sentence case, on screen exactly while the line is spoken.
 - **Sound:**
   - Each generation keeps its own native dialogue.
@@ -206,7 +205,7 @@ HARD RULES
 His face only from @image1, hers only from @image2. Room only from @image3 and @image4. He moves frame-right. Exactly 8.0s, hard cuts at 1.75s, 3.75s and 5.75s.
 ```
 
-## PART 3 / G3: 10 s
+## PART 3 / G3: 11 s
 Upload order: @image1 JACEY, @image2 HIM, @image3 COAT, @image4 BLOUSE, @image5 OFFICE
 
 ```
@@ -218,7 +217,7 @@ He enters the CEO's office and sees the CEO: the woman he soaked and laughed at 
 FINAL GOAL: instant karma. She wins with class, not revenge.
 
 FORMAT
-9:16 vertical, exactly 10.0 seconds, 4 shots, shot / reverse shot, hard cuts at 1.6s, 6.2s and 7.7s. 35mm film look matching @image5, natural skin microtexture, no HDR, no yellow cast.
+9:16 vertical, exactly 11.0 seconds, 4 shots, shot / reverse shot, hard cuts at 1.6s, 6.6s and 8.15s. 35mm film look matching @image5, natural skin microtexture, no HDR, no yellow cast.
 
 GEOGRAPHY
 She sits facing camera in a high-back burgundy leather chair, a window with the grey skyline behind her. He stands across the desk facing her. Her eyeline: slightly up, just camera-left of the lens. His eyeline: slightly down, just camera-right of the lens. Keep the 180° line.
@@ -232,22 +231,22 @@ Emotion chain: CONFIDENCE → RECOGNITION → SHOCK.
 0.75s: his lips part.
 1.0–1.6s: frozen, not breathing.
 
-SHOT 10, 1.6–6.2s: MEDIUM CLOSE-UP of HER, 65mm, frontal; she wears the coat from @image3 over the blouse from @image4.
+SHOT 10, 1.6–6.6s: MEDIUM CLOSE-UP of HER, 65mm, frontal; she wears the coat from @image3 over the blouse from @image4.
 1.6–2.1s: eyes down, she turns a page of his paper resume with her right hand.
-2.2–5.4s: still reading, eyes down, she says the line calmly, unhurried, almost casual.
-5.5s: she lifts her eyes to him.
-5.7–6.2s: a cool, steady look, the hint of a knowing smile at one corner of her mouth. Her expression says: "I remember you."
+2.4–5.9s: still reading, eyes down, she says the line calmly, unhurried, almost casual.
+6.0s: she lifts her eyes to him.
+6.1–6.6s: a cool, steady look, the hint of a knowing smile at one corner of her mouth. Her expression says: "I remember you."
 DIALOGUE (SHE, calm, soft, American accent): "You have an impressive resume but something is missing."
 
-SHOT 11, 6.2–7.7s: EXTREME CLOSE-UP of HIM, 85mm, frontal.
-Wide eyes, frozen. At 6.5s he says the word, lips barely moving, stunned. Motive: he still hopes he misheard.
+SHOT 11, 6.6–8.15s: EXTREME CLOSE-UP of HIM, 85mm, frontal.
+Wide eyes, frozen. At 6.9s he says the word, lips barely moving, stunned. Motive: he still hopes he misheard.
 DIALOGUE (HE, quiet, thrown): "What?"
 
-SHOT 12, 7.7–10.0s: CLOSE-UP of HER, 85mm, frontal, static. END FRAME.
+SHOT 12, 8.15–11.0s: CLOSE-UP of HER, 85mm, frontal, static. END FRAME.
 Emotion chain: STILLNESS → VERDICT → QUIET KINDNESS.
-7.7–8.5s: she holds his eyes, soft closed-mouth smile, silence.
-8.75s: she says the word gently, with a small warm smile, teeth just visible.
-9.2–10.0s: a calm smile, slight head tilt, she holds still. The coat collar and the blouse are visible. Keep the lower third of the frame clean.
+8.15–9.0s: she holds his eyes, soft closed-mouth smile, silence.
+9.2s: she says the word gently, with a small warm smile, teeth just visible.
+9.7–11.0s: a calm smile, slight head tilt, she holds still. The coat collar and the blouse are visible. Keep the lower third of the frame clean.
 DIALOGUE (SHE, gentle, final): "Kindness."
 No smirk, no wink, no laugh, no raised eyebrow.
 
@@ -258,8 +257,8 @@ NEGATIVE
 No face change or morphing, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion.
 
 FINAL FRAME
-Her close-up, calm kind smile, looking at him. Hard cut at 10.0s.
+Her close-up, calm kind smile, looking at him. Hard cut at 11.0s.
 
 HARD RULES
-Her face only from @image1, his only from @image2. Coat only from @image3, blouse only from @image4, office only from @image5. Exactly 10.0s, hard cuts at 1.6s, 6.2s and 7.7s.
+Her face only from @image1, his only from @image2. Coat only from @image3, blouse only from @image4, office only from @image5. Exactly 11.0s, hard cuts at 1.6s, 6.6s and 8.15s.
 ```
