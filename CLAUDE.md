@@ -79,3 +79,6 @@ No fluff, no metaphors ("looks like a film", "stops the scroll", "feels like poe
 - Log the source next to every address in ops/sales.
 - Never support/help/info/reservations/booking/customercare addresses.
 - Check the inbox for replies and bounces before every send and follow-up.
+
+## Prompt structure (Bella, 18.12)
+Every film = Dreamfall's 12 layers inside each prompt + FRAMEWORK's production layer around them (`ops/prompting/framework_11_systems.md`): blocks A–F (Blueprint, Timeline Map, Asset Map with what each reference controls, Generation Queue, Assembly Guide, Consistency Notes) and an honest production check. For a 1:1 remake, first break the reference down at 4 fps (timecodes, framing, positions, hands, facial expression with its cause) and write the prompts from that breakdown.
