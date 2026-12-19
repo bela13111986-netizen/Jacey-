@@ -245,7 +245,7 @@ His face only from @image1, hers only from @image2. Room only from @image3 and @
 ```
 
 ## PART 3 / G3: 11 s
-Upload order (19.12, Bella): @image1 JACEY = `assets/jacey_robe_loose_film35_2026-12-19.jpg`, @image2 HIM, @image3 COAT + BLOUSE (one image `coat_blouse_combo_noface.jpg`), @image4 OFFICE
+Upload order (19.12, Bella): @image1 JACEY = `assets/jacey_robe_loose_retouch_film35_2026-12-19.jpg`, @image2 HIM, @image3 COAT + BLOUSE (one image `coat_blouse_combo_noface.jpg`), @image4 OFFICE
 
 ```
 REFERENCES
