@@ -9,6 +9,7 @@
   Use a higher resolution only when Bella names it explicitly in that specific message.
 - Before every launch, give her the exact price, then wait for her "да".
 - Save credits: as few generations as possible, no "trial" variations without her request.
+- **When redoing a shot, change ONLY what Bella named (Bella, 19.12).** Keep the approved angle, framing, camera, action, mud/props and everything else exactly as in the approved script/first generation. Never "improve" anything on my own without asking her first.
 - **Once something is launched, leave it as it is.** Don't relaunch, don't edit, don't cut a montage on top, don't add anything.
   When it's ready, just send the result to Bella as is.
 - Never do anything twice (generation, montage) without her direct request.
