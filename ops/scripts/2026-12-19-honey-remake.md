@@ -38,8 +38,7 @@ Storyboard: `ops/scripts/2026-12-19-honey-storyboard.jpg`.
 ## C. Asset map (`assets/refs_incoming/reel_1912/bella/` unless noted)
 | Ref | File | Controls | Not |
 |---|---|---|---|
-| JACEY | `assets/jacey_ref_honey_2026-12-19.jpg` | her face (nose large with a hump), hair | not its white slip or room |
-| (option) JACEY NOSE | `assets/jacey_ref_honey_alt_2026-12-19.jpg` (three-quarter selfie, hump clearly visible) | only if Bella approves | — |
+| JACEY | `assets/jacey_ref_honey_final_2026-12-19.jpg` (Bella, 19.12: "эту фотку") | her face (nose large with a hump), dark wavy hair; hair LONG, below the chest (Bella) | not its white tank top, field or sky |
 | HIM | `husband_face.jpg` | his face, curly dark hair, beard | not his black shirt/jacket or background |
 | HIS OUTFIT | `him_outfit_clean.jpg` | navy ribbed zip cardigan with red zip tape, white tee, black trousers, belt, black shoes, black leather bag | not the model's body |
 | ROBE | `her_robe_clean.jpg` | blue satin robe, yellow lace trim, belt | NOT the deep neckline: wrapped high |
@@ -64,7 +63,7 @@ Upload order: @image1 HIM, @image2 HIS OUTFIT, @image3 JACEY, @image4 ROBE, @ima
 ```
 A Hollywood romantic drama, 35mm film look, organic grain, natural skin texture, no HDR. One-to-one recreation; follow the timeline to the frame. Eleven shots joined by hard cuts.
 
-IDENTITY. HE ALWAYS means @image1; SHE ALWAYS means @image3. Never merge or blend their faces. His face, curly dark hair and beard exactly as @image1; take nothing else from @image1. His clothes exactly as @image2: navy chunky ribbed zip cardigan with the red zip tape, open over a white T-shirt, black pleated trousers with a black belt, black leather shoes; he carries the black leather bag from @image2 in his LEFT hand in every shot of this part. Take only the clothes and the bag from @image2, never the person in it. Her face and hair exactly as @image3; her nose exactly as in @image3: large, prominent, with a distinct dorsal hump, never smaller, never straightened or refined; her lips not smaller. Take only her face and hair from @image3, not its white slip or room. She wears the blue satin robe with yellow lace trim from @image4, wrapped high and closed: the neckline at her collarbone, the belt tied, no cleavage, no bare chest; take only the robe from @image4, never the person in it.
+IDENTITY. HE ALWAYS means @image1; SHE ALWAYS means @image3. Never merge or blend their faces. His face, curly dark hair and beard exactly as @image1; take nothing else from @image1. His clothes exactly as @image2: navy chunky ribbed zip cardigan with the red zip tape, open over a white T-shirt, black pleated trousers with a black belt, black leather shoes; he carries the black leather bag from @image2 in his LEFT hand in every shot of this part. Take only the clothes and the bag from @image2, never the person in it. Her face and hair exactly as @image3; her nose exactly as in @image3: large, prominent, with a distinct dorsal hump, never smaller, never straightened or refined; her lips not smaller. Her hair: the same dark loose waves as @image3 but LONG, falling below her chest. Take only her face and hair from @image3, not its white tank top, field or sky. She wears the blue satin robe with yellow lace trim from @image4, wrapped high and closed: the neckline at her collarbone, the belt tied, no cleavage, no bare chest; take only the robe from @image4, never the person in it.
 
 LOCATIONS. The living room, the armchair with the navy cardigan thrown over it, the bag and loafers on the floor, the coffee table with the mug, dirty plate and crumpled napkin, the sofa, lamps and window EXACTLY as @image5. The kitchen, the sink piled with dirty dishes, the burnt pan, the black gas range, the two dog bowls, the island and the parquet EXACTLY as @image6. The bedroom, bed, nightstand, lamps and window EXACTLY as @image7. The front door and the bedroom door are tall cream panelled doors with brass knobs, in the same Haussmann style. Light, colours and look exactly as @image5, @image6 and @image7: evening, blue hour outside the windows, warm practical lamps inside. Do NOT use any reference as the first frame. No subtitles, no watermark, no text except the real printed packaging.
 
@@ -86,7 +85,7 @@ TIMELINE
 
 EXACT DIALOGUE, NO ADDITIONS: HE, once, at 7.00 s: "Honey?" Nothing else is said.
 SOUND: the front door, his footsteps on the parquet, puppy paws, the bedroom door, room tone. No music.
-HARD RULES: one man and one puppy; SHE appears only asleep in shot 10. Faces only from @image1 and @image3, never from @image2 or @image4. Her nose stays large with the hump. The robe stays closed high. His cardigan, white tee, black trousers and the bag never change or disappear. Exactly one box of each product, one pad, one blister; nothing duplicates or vanishes; packaging never distorted, logos and lettering exactly as @image8 and @image9. Natural, restrained acting; no smirk, no mugging, no look to camera. Exactly 12.0 s, hard cuts at 1.67, 2.20, 2.83, 4.10, 4.95, 5.97, 6.80, 7.97, 8.80 and 10.37 s; shots 2 and 3 stay short inserts, never skipped or merged.
+HARD RULES: one man and one puppy; SHE appears only asleep in shot 10. Faces only from @image1 and @image3, never from @image2 or @image4. Her nose stays large with the hump; her hair long, below the chest. The robe stays closed high. His cardigan, white tee, black trousers and the bag never change or disappear. Exactly one box of each product, one pad, one blister; nothing duplicates or vanishes; packaging never distorted, logos and lettering exactly as @image8 and @image9. Natural, restrained acting; no smirk, no mugging, no look to camera. Exactly 12.0 s, hard cuts at 1.67, 2.20, 2.83, 4.10, 4.95, 5.97, 6.80, 7.97, 8.80 and 10.37 s; shots 2 and 3 stay short inserts, never skipped or merged.
 ```
 
 ## PART B prompt (13.0 s; edit uses 0.00–12.32)
@@ -95,7 +94,7 @@ Upload order: @image1 HIM, @image2 JACEY, @image3 ROBE, @image4 KITCHEN, @image5
 ```
 A Hollywood romantic drama, 35mm film look, organic grain, natural skin texture, no HDR. One-to-one recreation; follow the timeline to the frame. Ten shots joined by hard cuts.
 
-IDENTITY. HE ALWAYS means @image1; SHE ALWAYS means @image2. Never merge or blend their faces. His face, curly dark hair and beard exactly as @image1; take nothing else from @image1. He now wears an oatmeal waffle-knit long-sleeve top, light trousers and a cream cotton apron tied at the waist, the same in every shot. Her face and hair exactly as @image2; her nose exactly as in @image2: large, prominent, with a distinct dorsal hump, never smaller, never straightened or refined; her lips not smaller. Take only her face and hair from @image2. She wears the blue satin robe with yellow lace trim from @image3, wrapped high and closed: the neckline at her collarbone, the belt tied, no cleavage; take only the robe from @image3, never the person in it.
+IDENTITY. HE ALWAYS means @image1; SHE ALWAYS means @image2. Never merge or blend their faces. His face, curly dark hair and beard exactly as @image1; take nothing else from @image1. He now wears an oatmeal waffle-knit long-sleeve top, light trousers and a cream cotton apron tied at the waist, the same in every shot. Her face and hair exactly as @image2; her nose exactly as in @image2: large, prominent, with a distinct dorsal hump, never smaller, never straightened or refined; her lips not smaller. Her hair: the same dark loose waves as @image2 but LONG, falling below her chest. Take only her face and hair from @image2, not its white tank top, field or sky. She wears the blue satin robe with yellow lace trim from @image3, wrapped high and closed: the neckline at her collarbone, the belt tied, no cleavage; take only the robe from @image3, never the person in it.
 
 LOCATIONS. The kitchen, sink, black gas range, dog bowls and parquet EXACTLY as @image4. The living room, armchair with the navy cardigan, sofa, lamps and tall window EXACTLY as @image5. By the living-room window stands the dining table set for two: a white linen cloth, two wide white bowls of the same spaghetti in tomato sauce with parmesan and basil, lit thick white pillar candles, two wine glasses, linen napkins, and two brown paper grocery bags full of sweets (chocolate bars, snack-cake boxes). Light, colours and look exactly as @image4 and @image5: evening, blue hour outside, warm lamps, plus the candlelight on the table. Do NOT use any reference as the first frame. No text, no subtitles, no watermark.
 
@@ -115,7 +114,7 @@ TIMELINE
 
 EXACT DIALOGUE, NO ADDITIONS: SHE, once: "You did all this?" HE, once: "I may have over-prepared." Nothing else is said.
 SOUND: running water, the cardigan shake, dry food into the bowl, the sauce sizzling, the spoon on the pan, the match strike, her steps, room tone. No music.
-HARD RULES: one man and one puppy in shots 12–15d; exactly two people in shots 16–17. Faces only from @image1 and @image2, never from @image3. Her nose stays large with the hump. The robe stays closed high. Waffle top and apron identical in every shot. The table, bowls, candles and bags stay the same. Tender, natural acting; no wink, no mugging, no look to camera. Final frame: both smiling by the window, the top third of the frame (window, blue-hour sky) clean for a logo. Exactly 13.0 s, hard cuts at 0.76, 1.93, 2.90, 4.00, 5.50, 6.50, 7.60 and 9.73 s.
+HARD RULES: one man and one puppy in shots 12–15d; exactly two people in shots 16–17. Faces only from @image1 and @image2, never from @image3. Her nose stays large with the hump; her hair long, below the chest. The robe stays closed high. Waffle top and apron identical in every shot. The table, bowls, candles and bags stay the same. Tender, natural acting; no wink, no mugging, no look to camera. Final frame: both smiling by the window, the top third of the frame (window, blue-hour sky) clean for a logo. Exactly 13.0 s, hard cuts at 0.76, 1.93, 2.90, 4.00, 5.50, 6.50, 7.60 and 9.73 s.
 ```
 
 ## E. Assembly guide
@@ -123,7 +122,7 @@ Part A 0.00–11.37 → Part B 0.00–12.32 = 23.69 s. Scale to 1080×1920. Musi
 
 ## F. Consistency notes and honest risks
 - His Zara cardigan outfit and the bag in Part A; waffle top + apron in Part B.
-- Her blue robe, closed high, in both parts; nose lock in both.
+- Her blue robe, closed high, in both parts; nose lock and long hair (below the chest) in both.
 - Same golden-retriever puppy in both parts; the same spaghetti in tomato sauce throughout Part B.
 - Risks: 11 cuts in 12 s; the 0.53 s and 0.63 s inserts (shots 2, 3) may come out longer or merged; small packaging text may blur at 480p; the kiss may look stiff. A failed part costs 36–39 credits to redo.
 - Generation only on Bella's "да".
