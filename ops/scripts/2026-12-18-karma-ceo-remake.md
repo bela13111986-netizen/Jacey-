@@ -399,3 +399,16 @@ The chair three-quarters turned, her coat shoulder visible on the right, face hi
 
 HARD RULES
 Room only from @image1, coat only from @image2. Locked-off wide shot. Chair starts with its back to camera and swivels toward frame-right. Her face is never seen. Exactly 4.0s.
+
+## FIX 19.12 — Shot 8b, chair turn continued to the end (Bella: "до конца должна повернуться")
+Start frame = last frame of shot8_chair_turn.mp4 (`renders/kindness/shot8_last_frame.jpg`). 4 s. Refs: start_image = last frame, @image1 JACEY (retouch film35), @image2 COAT + BLOUSE.
+
+PROMPT:
+Continue this exact shot from the start frame: the same CEO office, the same wide locked-off camera, the same window with the snowy skyline, garland, desk, brass lamp and burgundy leather chair, the same light and 35mm film look (Kodak Vision 500T, fine grain, soft milky blacks, no HDR). SHE ALWAYS means @image1: her face exactly as in @image1 (nose, lips, eyes, brows, jawline unchanged), long loose dark wavy hair below the chest as in @image1; NOT its robe, NOT its necklace, NOT its background. She wears the caramel alpaca coat with a wide shawl collar and the white blouse buttoned to the neck EXACTLY as @image2.
+CAMERA: wide, locked-off, no movement, no zoom, no cut; exactly the framing of the start frame.
+0.00–1.50s: the high-back chair keeps swivelling smoothly toward the camera, continuing the same turn, until it faces the camera straight on.
+1.50–4.00s: the chair stops facing the camera. She sits in it behind the desk, upright and calm, hands resting on the desk, and looks straight at the camera (at the man in the doorway); a cool, composed face, the faintest hint of a smile. She stays still. Small in the frame, full figure from the waist up above the desk.
+SOUND: the soft creak of the leather chair, quiet office.
+ACTING: naturalistic, underplayed; no big expression, no smirk, no wink.
+NEGATIVE: no face change or morphing, no robe, no necklace, no fur, no updo, no camera movement, no zoom, no cut, no extra people, no text.
+FINAL FRAME: wide shot, the chair facing the camera, she looks into the lens, calm. Hard cut.
