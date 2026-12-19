@@ -108,3 +108,10 @@ RU: Jacey Moretti · AI-муза с настоящей драмой / Новая
 ## Формат контента (Белла, 19.12.2026)
 - Не сериал с одинаковыми сериями. Каждый рилс = отдельный самый цепляющий момент из известного фильма, пересобранный с Jacey в главной роли, до 30 c (как Dreamfall Art).
 - Первые итоги Kindness (через ~2 ч): 7 985 просмотров, ср. досмотр 18,8 c из 29 — лучший на аккаунте (обычно 6–13 c).
+
+## Tetiana Noir (@tetiana.noir) + Dreamfall Art — оформление и подписи (разбор 19.12.2026)
+- Tetiana, 12 последних рилсов: Auntie Whatever. 4.60M (20 c); The Red Baloon 2.67M (95 c); One Stain.. 2.45M (33 c); Best Sound in the World 851K; The Recipe 712K; He said he'd handle it. Technically, he did🎄 567K (15 c).
+- Подпись Tetiana = название-крючок (2–6 слов, часто с «..» или эмодзи) + неизменный блок: «Created, Directed & Produced by @…», «Made with @higgsfield.ai», «📩 DM for collaborations», «DISCLAIMER: AI GENERATED / SYNTHETIC MEDIA», хэштеги #HiggsfieldCreator #higgsfield #aiartcommunity #higgsfieldai #higgsfieldcreators.
+- Подпись Dreamfall = «Название — EP. N» + призыв «Comment DREAM/DRAMA».
+- Био Tetiana: «Creating cinematic AI visuals for brands✨ / 💌Collab: почта / 💚Higgsfield Creative Partner / Worldwide🌏 / HOW CREATE WITH AI👇🏼». Био Dreamfall: «I'm happiest when I'm creating. / 📩 Collab: почта / JOIN MY AI COMMUNITY👇🏻».
+- Обе отмечают @higgsfield.ai и ставят #HiggsfieldCreator → шанс на репост и партнёрку Higgsfield.
