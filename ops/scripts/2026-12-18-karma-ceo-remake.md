@@ -326,3 +326,40 @@ Her close-up, a calm kind smile, looking into the lens. Hard cut at 11.0s.
 HARD RULES
 Her face only from @image1, his only from @image2. Coat @image3, blouse @image4, office @image5. Every shot frontal, every look straight into the lens. Exactly 11.0s, hard cuts at 1.6s, 6.6s and 8.15s.
 ```
+
+---
+
+## FIX 19.12 — Part 1, shot 3 redo (Jacey close-up only, 5.0–10.0 s)
+
+Bella 19.12: redo only the shots with Jacey's face; keep everything else (wide shot 0–2.5 s, the man in the car 2.5–5.0 s).
+Part 1 has one Jacey close-up, 5.0–10.0 s (5 s). Parts 2 and 3 are not generated yet; they will use the new face from the start.
+Montage (asked for by Bella): part1_G1.mp4 0–5.0 s + the new 5 s clip = 10 s.
+
+Storyboard (text):
+- 0.0–1.5 s: ECU, three-quarter (her right side to camera), slush droplets just landed on coat collar and hair; she stands frozen, eyes open, unblinking.
+- 1.5–3.5 s: a slow breath in through the nose; the jaw tightens slightly; the eyes lower for a moment, then come back up.
+- 3.5–5.0 s: she slowly closes her eyes and exhales, composed and dignified. No tears. Hard cut.
+
+References (2 only): @image1 = Jacey face (robe/updo film still, face and gathered hair only), @image2 = coat + white blouse.
+
+PROMPT (Seedance 2.5, omni_reference, 5 s, 480p, 9:16):
+
+Extreme close-up, 35mm film still from a late-1990s Hollywood drama. SHE ALWAYS means @image1: keep her face exactly as in @image1 — same nose, lips, eyes, eyeliner, brows, skin, gathered hair. Use @image1 ONLY for her face and hair: ignore the robe, the necklace, the earring and the restaurant. She wears the camel wool coat and the white blouse from @image2. DO NOT use any reference as the first frame.
+
+Setting: a snowy city street in winter, soft overcast daylight, cool grey-blue background out of focus, warm blurred Christmas lights far behind her.
+
+CAMERA: 85mm lens, locked off on a tripod, eye level, three-quarter angle on the right side of her face, framed from the top of the hair bun to the coat collar — the whole head is in frame with a little headroom, nothing cropped. Shallow depth of field, focus on her near eye. No zoom, no camera shake.
+
+0.0–1.5 s — ACTION: a car has just splashed grey slush onto her. A few small wet drops sit on her coat collar and on loose strands of hair; her face stays clean. She stands completely still, eyes open, looking slightly off-camera to the left where the car drove away. Her expression says: "Did that really just happen?"
+1.5–3.5 s — ACTION: one slow breath in through the nose; her jaw tightens very slightly, a faint tension between the brows; her eyes drop down for a moment, then come back up. No tears.
+3.5–5.0 s — ACTION: she slowly closes her eyes and lets the breath out through softly parted lips, keeping her dignity. Final frame: eyes fully closed, calm, composed face. Hard cut.
+
+DIALOGUE: none. SOUND: muffled street traffic, a car driving away, her soft exhale.
+
+ACTING STYLE: naturalistic, underplayed, real human emotion, like a real actress in a 1990s drama — the emotion is held inside, visible only in the breath, the jaw and the eyes.
+
+FILM LOOK: Kodak Vision 500T, late 1990s, visible organic grain, soft milky blacks, gentle halation on highlights, cool exterior tones with warm accents, natural skin texture with pores, no HDR, no plastic skin, no beauty filter.
+
+NEGATIVE: no tears, no crying grimace, no mud or slush on the face, no half-open eyes at the end, no smile, no theatrical or exaggerated acting, no cropping of the head, no changes to the face, nose or lips, no robe, no necklace, no extra people, no text.
+
+HARD RULES: face exactly as @image1; whole head in frame; 3/4 angle; clean face; eyes fully closed at the end; 5 s.
