@@ -363,3 +363,39 @@ FILM LOOK: Kodak Vision 500T, late 1990s, visible organic grain, soft milky blac
 NEGATIVE: no tears, no crying grimace, no mud or slush on the face, no half-open eyes at the end, no smile, no theatrical or exaggerated acting, no cropping of the head, no changes to the face, nose or lips, no robe, no necklace, no extra people, no text.
 
 HARD RULES: face exactly as @image1; whole head in frame; 3/4 angle; clean face; eyes fully closed at the end; 5 s.
+
+---
+
+## FIX 19.12 — Shot 8 (office insert, chair turn), 1:1 from the reference
+Breakdown at 24 fps (reference 17.50–18.00): wide static shot of the CEO office. A tall window with the grey snowy skyline fills the top half; a garland with warm lights on the sill; a dark wood desk across the frame with a brass desk lamp (green-gold shade) on the left and papers on the desk. Behind the desk, centred, a high-back burgundy leather executive chair with its BACK to the camera (she sits in it facing the window, hidden). 17.50–17.70: still. 17.70–18.00: the chair swivels toward camera-right; her shoulder and arm in the coat appear on the right side of the chair back; her face stays hidden. Hard cut mid-turn to his close-up.
+Generation: 4 s, refs @image1 OFFICE plate, @image2 COAT. Montage: take the 0.5 s window from the start of the swivel, as in the reference.
+
+PROMPT (Seedance 2.5, omni_reference, 4 s, 480p, 9:16):
+REFERENCES
+The office, desk, brass lamp, burgundy leather chair, window, snowy skyline, garland, light, colour and film look EXACTLY as @image1. The coat on her shoulder EXACTLY as @image2 (caramel alpaca, wide shawl collar; only the coat, no person from it). Do NOT use any reference as the first frame.
+
+STORY
+The young man walks into the CEO's office. The boss sits in a high-back leather chair with her back to the door, looking out of the window. The chair begins to turn: the reveal is coming.
+
+FORMAT
+9:16 vertical, exactly 4.0 seconds, one continuous shot, no cuts. Late-1990s Hollywood drama on 35mm film, Kodak Vision 500T: fine organic grain, soft contrast, milky lifted blacks, soft halation around the garland lights, cool grey daylight from the window, warm burgundy, gold and dark wood. No HDR, no digital sharpness.
+
+CAMERA
+WIDE shot from the doorway, lens at seated-head height, 35mm, locked-off on a tripod, no movement at all. Composition: the tall window with the grey snowy skyline fills the top half of the frame; a long garland with small warm lights runs along the window sill; below it the dark wood desk crosses the frame; a brass desk lamp with a dark green-gold shade on the left of the desk, a few papers and a leather folder on the desk; a red carpet in the foreground. Centred behind the desk: a high-back burgundy leather executive chair, its BACK turned to the camera. Deep focus.
+
+ACTION
+0.00–1.00s: complete stillness. The chair stands with its high back to the camera; whoever sits in it faces the window and is fully hidden by the chair back. Snow falls softly outside.
+1.00–1.60s: the chair slowly and smoothly swivels on its base toward frame-right, about a quarter turn. As it turns, on the right side of the chair back appear her shoulder and arm in the caramel coat and a few strands of long dark wavy hair. Her face stays hidden behind the chair back the whole time.
+1.60–4.00s: the chair stops three-quarters turned; she stays still, face still hidden. Nothing else moves.
+
+SOUND
+Quiet office, the soft creak of a leather chair turning, distant muffled city.
+
+NEGATIVE
+No face visible, no person standing, no extra people, no camera movement, no zoom, no cut, no text, no logos, no chair facing the camera at the start, no second chair, no change of the room.
+
+FINAL FRAME
+The chair three-quarters turned, her coat shoulder visible on the right, face hidden. Hard cut.
+
+HARD RULES
+Room only from @image1, coat only from @image2. Locked-off wide shot. Chair starts with its back to camera and swivels toward frame-right. Her face is never seen. Exactly 4.0s.
