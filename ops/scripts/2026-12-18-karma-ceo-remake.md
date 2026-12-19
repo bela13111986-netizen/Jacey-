@@ -245,18 +245,18 @@ His face only from @image1, hers only from @image2. Room only from @image3 and @
 ```
 
 ## PART 3 / G3: 11 s
-Upload order: @image1 JACEY, @image2 HIM, @image3 COAT, @image4 BLOUSE, @image5 OFFICE
+Upload order (19.12, Bella): @image1 JACEY = `assets/jacey_robe_loose_film35_2026-12-19.jpg`, @image2 HIM, @image3 COAT + BLOUSE (one image `coat_blouse_combo_noface.jpg`), @image4 OFFICE
 
 ```
 REFERENCES
-SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; hair, silver hoop earrings and red nails as in @image1. From @image1 take ONLY her identity: NOT its black top, NOT its sunlight, NOT its background. From @image2 take ONLY his face and haircut. Coat EXACTLY as @image3 (caramel alpaca, wide shawl collar, wrap front, ribbed cuffs; only the coat, not the model). Blouse EXACTLY as @image4, buttoned to the neck. The office, burgundy leather, tall windows with the grey snowy skyline, light, colour and film look EXACTLY as @image5. Do NOT use any reference as the first frame. The model does not know the rest of the film: everything needed is written here.
+SHE ALWAYS means @image1. HE ALWAYS means @image2. Never merge or blend their faces. Keep her face exactly as in @image1: nose, lips, eyes, brows, jawline, skin texture and proportions unchanged; her hair EXACTLY as in @image1: long, loose, dark wavy hair falling below the chest, worn down over the shoulders and the coat in every shot of her. From @image1 take ONLY her identity and hair: NOT its white robe, NOT its necklace, NOT its sunlight, NOT its background. From @image2 take ONLY his face and haircut. Coat and blouse EXACTLY as @image3: the caramel alpaca coat (wide shawl collar, wrap front, ribbed cuffs) and the white linen blouse buttoned to the neck. The office, burgundy leather, tall windows with the grey snowy skyline, light, colour and film look EXACTLY as @image4. Do NOT use any reference as the first frame. The model does not know the rest of the film: everything needed is written here.
 
 STORY
 He enters the CEO's office and sees the CEO: the woman he soaked and laughed at this morning. Calm, unhurried, she reads his resume and gives the verdict in one word.
 FINAL GOAL: instant karma. She wins with class, not revenge.
 
 FORMAT
-9:16 vertical, exactly 11.0 seconds, 4 shots, hard cuts at 1.6s, 6.6s and 8.15s. Shot / reverse shot as POINT-OF-VIEW: each of them looks DIRECTLY INTO THE LENS, as if looking at the other. 35mm film look matching @image5, soft grey daylight from the window, natural skin microtexture.
+9:16 vertical, exactly 11.0 seconds, 4 shots, hard cuts at 1.6s, 6.6s and 8.15s. Shot / reverse shot as POINT-OF-VIEW: each of them looks DIRECTLY INTO THE LENS, as if looking at the other. 35mm film look matching @image4, soft grey daylight from the window, natural skin microtexture.
 
 FILM LOOK (identical in every shot, matching the street, car, lobby and office reference images)
 A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock, spherical vintage lenses: a real movie frame, not digital video.
@@ -268,7 +268,7 @@ A late-1990s Hollywood romantic drama shot on 35mm film, Kodak Vision 500T stock
 - No HDR, no digital sharpening, no smooth plastic skin, no modern teal-and-orange grade, no oversaturation.
 
 HER FACE ON FILM (critical)
-@image1 is already a 35mm film still of her: take who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, hair, earrings, nails) and keep the same film texture on her face. Do NOT take its close selfie framing, its black top or its background. She is filmed by a movie camera on 35mm film:
+@image1 is already a 35mm film still of her: take who she is from it (the exact face, every proportion, nose, lips, eyes, brows, jawline, her make-up, her long loose wavy hair below the chest) and keep the same film texture on her face. Do NOT take its close selfie framing, its robe, its necklace or its background. She is filmed by a movie camera on 35mm film:
 - photographed at a normal portrait distance with a 50–85mm lens, so the features look natural and calm, while every proportion stays exactly as in @image1;
 - soft, diffused, flattering movie light from the scene itself, gentle shadow under the cheekbones and jaw, light that wraps around the face;
 - real skin with pores, fine texture and soft peach fuzz, a natural satin finish, no shine, no beauty filter, no smoothing;
@@ -318,13 +318,13 @@ PHYSICAL REALISM
 The resume is a few sheets of white paper; the page turns with real paper weight and stays in her hands in shot 10. The coat sits naturally on her shoulders, soft alpaca texture.
 
 NEGATIVE
-No theatrical or exaggerated acting. No face change or morphing, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion, no camera movement, no looking away from the lens except while reading in shot 10.
+No theatrical or exaggerated acting. No face change or morphing, no updo or short hair, no robe, no necklace, no fur, no different coat, no open neckline, no text or logos on screen, no extra people, no slow motion, no camera movement, no looking away from the lens except while reading in shot 10.
 
 FINAL FRAME
 Her close-up, a calm kind smile, looking into the lens. Hard cut at 11.0s.
 
 HARD RULES
-Her face only from @image1, his only from @image2. Coat @image3, blouse @image4, office @image5. Every shot frontal, every look straight into the lens. Exactly 11.0s, hard cuts at 1.6s, 6.6s and 8.15s.
+Her face only from @image1, his only from @image2. Hair long and loose below the chest as in @image1. Coat and blouse @image3, office @image4. Every shot frontal, every look straight into the lens. Exactly 11.0s, hard cuts at 1.6s, 6.6s and 8.15s.
 ```
 
 ---
