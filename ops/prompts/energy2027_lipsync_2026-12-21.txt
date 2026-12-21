@@ -4,7 +4,7 @@ STORY: A confident woman films a front-camera lip-sync trend, "the energy I'm br
 
 LIP-SYNC: her mouth is precisely synced to the vocals of @audio1, word by word, syllable by syllable, with correct mouth shapes for every sound, as if she is singing along. Key words: 2.3-5.7s "I don't get the time for the hate and the bad energy"; 5.7-7.8s "Cause my mind don't mind money"; 7.8-9.9s "We could dance like broccoli"; 9.9-11.7s "Stay the green like broccoli"; 12.3-15.0s "Stay the only one crying, don't know you ever want any". Before 2.3s she mouths the intro softly in a pout.
 
-CAMERA: one continuous take, 15.0s, vertical 9:16. A phone front camera fixed on a stand at eye level, slightly below her eyes, never moving; both her hands are free. Framing changes only because she leans toward and away from the lens: from a full-face close-up to head-and-chest. Natural smartphone look, mild wide-lens perspective, real skin texture, fine grain, no HDR, no plastic skin. Glasses keep realistic reflections; eyes always readable through the lenses. The hat brim never covers her eyes.
+CAMERA: one continuous take, 15.0s, vertical 9:16. A phone front camera fixed on a stand at eye level, slightly below her eyes, never moving; both her hands are free. Framing changes only because she leans toward and away from the lens: from a full-face close-up to head-and-chest. The image looks exactly like @image1: the same exposure, brightness, contrast, colours and white balance as the photo, a live natural phone picture. No colour grading, no filter, no darkening, no brightening, no vignette, no film grain, no cinematic look, no HDR, no plastic skin. Mild wide-lens perspective, real skin texture. Glasses keep realistic reflections; eyes always readable through the lenses. The hat brim never covers her eyes.
 
 PERFORMANCE: eyes lead every reaction. Expressions shift step by step: sultry, playful, amused, laughing, flirty, cool. No mugging, no exaggerated faces.
 
@@ -39,6 +39,6 @@ TIMELINE:
 
 SOUND: the audio is exactly @audio1, unchanged, from 0.0s, no other music, no added voice, no sound effects.
 
-NEGATIVE: no face change, no nose or lip change, no extra fingers or hands, the glasses never disappear or change shape, the hat never moves, slips or changes, the coat stays the same, no second person, no on-screen text, no logos, no camera movement, no cuts, no HDR, no orange skin, no plastic skin, no out-of-sync mouth.
+NEGATIVE: no face change, no nose or lip change, no extra fingers or hands, the glasses never disappear or change shape, the hat never moves, slips or changes, the coat stays the same, no second person, no on-screen text, no logos, no camera movement, no cuts, no colour grading, no darker or brighter image than @image1, no vignette, no HDR, no orange skin, no plastic skin, no out-of-sync mouth.
 
 HARD RULES: one continuous 15s take; Jacey exactly as in @image1; lips synced to @audio1; hat, glasses and coat unchanged throughout; the hand never touches the hat; the final hair flick is over the right shoulder, from the lower hair only.
