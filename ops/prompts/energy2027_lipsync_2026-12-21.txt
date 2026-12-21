@@ -1,0 +1,44 @@
+REFERENCES: @image1 = Jacey. SHE ALWAYS means @image1. @audio1 = the song she lip-syncs to. Her face, nose, lips, eyes, skin and hair exactly as in @image1; her nose exactly as in @image1, never smaller, never straightened or refined; lips never smaller. Wardrobe exactly as in @image1: the cream knit bucket hat, the black rectangular glasses, the cream wool coat. Light, room, colours and look exactly as in @image1. DO NOT use @image1 as the first frame.
+
+STORY: A confident woman films a front-camera lip-sync trend, "the energy I'm bringing with me to 2027". She lip-syncs to the song in @audio1, vibing, playful and self-assured, and ends with a casual hair flick. FINAL GOAL: the viewer feels her untouchable good mood and notices the hat and glasses.
+
+LIP-SYNC: her mouth is precisely synced to the vocals of @audio1, word by word, syllable by syllable, with correct mouth shapes for every sound, as if she is singing along. Key words: 2.3-5.7s "I don't get the time for the hate and the bad energy"; 5.7-7.8s "Cause my mind don't mind money"; 7.8-9.9s "We could dance like broccoli"; 9.9-11.7s "Stay the green like broccoli"; 12.3-15.0s "Stay the only one crying, don't know you ever want any". Before 2.3s she mouths the intro softly in a pout.
+
+CAMERA: one continuous take, 15.0s, vertical 9:16. A phone front camera fixed on a stand at eye level, slightly below her eyes, never moving; both her hands are free. Framing changes only because she leans toward and away from the lens: from a full-face close-up to head-and-chest. Natural smartphone look, mild wide-lens perspective, real skin texture, fine grain, no HDR, no plastic skin. Glasses keep realistic reflections; eyes always readable through the lenses. The hat brim never covers her eyes.
+
+PERFORMANCE: eyes lead every reaction. Expressions shift step by step: sultry, playful, amused, laughing, flirty, cool. No mugging, no exaggerated faces.
+
+TIMELINE:
+0.0-0.5s: full-face close-up; head tilted toward her right shoulder, chin down; heavy-lidded look straight into the lens; lips pushed forward in a slightly parted pout; small sway toward camera.
+0.5-1.0s: head rolls to the other shoulder; lips form an "oo"; brows lift slightly.
+1.0-1.5s: head dips down-right; at 1.3s her eyes close slowly, catching the beat; lips slightly parted.
+1.5-2.0s: eyes open; she leans back, the framing widens to head and chest; her right hand rises into frame, then the left.
+2.0-2.5s: both hands loose at her chest, fingers spread; mouth opens wide on "I".
+2.5-3.0s: her right hand thrusts toward the lens, briefly motion-blurred in front of the camera ("don't get").
+3.0-3.5s: counting gesture at her chest, one index finger raised and the other hand's fingers touching it ("time for the"); at 3.2s a wide smile with teeth.
+3.5-4.0s: wrists crossed at her chest, smiling, head tilted.
+4.0-4.5s: index fingers point outward, arms open, torso sways; wide mouth on "hate" with a playful sneer.
+4.5-5.0s: hands lower; slight lean right; brows up, teeth visible ("and the bad").
+5.0-5.5s: head tilts right, eyes narrow, teeth showing on "energy"; her right palm at shoulder height brushes the air away (not interested).
+5.5-6.0s: brief eye close at 5.6s, head tips back slightly; at 6.0s she leans sharply into the lens, her face fills the frame.
+6.0-6.5s: very close; lips rounded on "mind", brows raised; both hands start rising.
+6.5-7.8s: both hands at shoulder height, palms toward the lens, thumbs rubbing against fingertips in the "money" gesture, framing her face, glasses and hat; head tilts left; lips on "money"; half-closed confident eyes.
+7.8-8.3s: palms open up and forward toward the lens, shoulders shrug ("we could").
+8.3-8.8s: hands thrown down-forward, then finger-guns at 8.75s; head nods to the beat ("dance").
+8.8-9.4s: fists at chest height, rhythmic seated dance pumps; lips in "oo" at 9.2s ("like broccoli").
+9.4-10.0s: shoulder shimmy, elbows out, hands near shoulders, smiling.
+10.0-10.5s: a big genuine smile with teeth, head turned toward her left shoulder ("stay").
+10.5-11.0s: eyes closed, head tipped back to the right, a near-laugh; she is enjoying herself.
+11.0-11.6s: eyes open; her right hand lifts to shoulder height, fingers curled ("the green like").
+11.6-12.3s: lips pout; the hand drops down-left; at 12.0s a sly half-smile with a side glance.
+12.3-13.0s: soft smile, head turned three-quarters toward her right shoulder, eyes to the lens; right hand extended low in a pointing gesture, flirty.
+13.0-13.5s: both hands up, wrists flicking outward as if shaking off water; mouth in "o" ("only one").
+13.5-13.9s: her right hand rises at her right side only to shoulder height; fingertips slip under the lower lengths of her hair at collarbone level; lips on "don't know you". The hand never touches the hat or the top of her head.
+13.9-14.3s: one quick, casual flick: the back of her fingers and wrist sweep the lower hair back over her right shoulder in a single motion; her head turns slightly the opposite way, chin lifts a touch, eyes close for a split second. The hair swings behind her shoulder and the ends bounce with real weight.
+14.3-15.0s: the hand drops out of frame; the hair settles behind her shoulder; her head returns to center; she looks straight into the lens from under her lashes through the glasses, lips finishing "ever want any". The hat stays perfectly still. Hard cut.
+
+SOUND: the audio is exactly @audio1, unchanged, from 0.0s, no other music, no added voice, no sound effects.
+
+NEGATIVE: no face change, no nose or lip change, no extra fingers or hands, the glasses never disappear or change shape, the hat never moves, slips or changes, the coat stays the same, no second person, no on-screen text, no logos, no camera movement, no cuts, no HDR, no orange skin, no plastic skin, no out-of-sync mouth.
+
+HARD RULES: one continuous 15s take; Jacey exactly as in @image1; lips synced to @audio1; hat, glasses and coat unchanged throughout; the hand never touches the hat; the final hair flick is over the right shoulder, from the lower hair only.
