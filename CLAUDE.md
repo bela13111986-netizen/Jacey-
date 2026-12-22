@@ -86,3 +86,13 @@ No fluff, no metaphors ("looks like a film", "stops the scroll", "feels like poe
 
 ## Prompt structure (Bella, 18.12)
 Every film = Dreamfall's 12 layers inside each prompt + FRAMEWORK's production layer around them (`ops/prompting/framework_11_systems.md`): blocks A–F (Blueprint, Timeline Map, Asset Map with what each reference controls, Generation Queue, Assembly Guide, Consistency Notes) and an honest production check. For a 1:1 remake, first break the reference down at 4 fps (timecodes, framing, positions, hands, facial expression with its cause) and write the prompts from that breakdown.
+
+## "1 в 1" means exact to the split second (Bella, 22.12)
+When Bella says "1 в 1" / "кадр в кадр", the result must match the original down to fractions of a second: every shot, every camera move, every body movement, in the same order and timing. The model must not take some shots and drop or invent others. The avocado-kitchen v1 failed this: shots were stretched, dropped and replaced.
+- Break the original down at 8–12 fps (not 4), shot by shot, with exact cut times.
+- For EVERY shot, describe in the prompt in sub-second beats (e.g. 0.00–0.15, 0.15–0.30):
+  - the camera: framing, lens, height, angle, and the exact move with its direction, speed, start and end framing;
+  - each person's body: head, gaze, shoulders, arms, hands (which hand holds what), torso, hips, legs, steps and turns, with direction;
+  - the facial expression and what causes it.
+- Lock the shot count and each shot's duration in the prompt: no shot may be dropped, merged, stretched or added; nothing invented.
+- Before sending, check the prompt against the breakdown line by line: every beat of the original must be in it.
