@@ -96,3 +96,9 @@ When Bella says "1 в 1" / "кадр в кадр", the result must match the ori
   - the facial expression and what causes it.
 - Lock the shot count and each shot's duration in the prompt: no shot may be dropped, merged, stretched or added; nothing invented.
 - Before sending, check the prompt against the breakdown line by line: every beat of the original must be in it.
+- Default method for every 1:1 remake (Bella, 22.12: faces "совсем без искажения, без права на ошибку", not one micro-frame of the original may drop out):
+  1. Blur or mask the faces in the original video locally (free), send Bella the masked clip, and pass it as the video reference ONLY for motion, camera, cuts and timing.
+  2. Faces only from Bella's photos, with hard face, nose and lip locks; in the prompt the video reference must never supply faces, hair, clothes, location or light.
+  3. Use the sub-second text breakdown above together with the video reference, so text and video say the same thing.
+  4. Before launch, tell Bella honestly what can still go wrong (very short shots, face leak, NSFW block).
+- Bella does not want to regenerate the avocado-kitchen video again (22.12); the rules apply from her next video.
