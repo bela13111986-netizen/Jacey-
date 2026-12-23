@@ -5,7 +5,7 @@ Upload order:
 @image4 DAVID outfit: assets/refs_incoming/lipstick/david_outfit.jpg
 @image5 LOCATION: assets/refs_incoming/lipstick/loc_apartment.jpg
 Settings: Seedance 2.5, omni_reference, 18 s, 480p, 9:16, generate_audio OFF.
-Source: assets/refs_incoming/lipstick/ref_lipstick_kisses.mp4 (18.34 s, 30 fps, ONE continuous handheld phone take, no cuts). Broken down at 8 fps; every timecode below is the original's.
+Source: assets/refs_incoming/lipstick/ref_lipstick_kisses.mp4 (18.34 s, 30 fps, ONE continuous handheld phone take, no cuts). Broken down at 12 fps; every timecode below is the original's. The generation is 18.00 s, so the original's last 0.34 s (her laugh continuing) is not included.
 
 STORY. Jacey finishes her red lipstick while David waits beside her, bored and impatient. He looks away, drags his hand through his hair twice, laughs at how long it takes, dodges her teasing kiss and throws up his hand: "come on". She answers with a slow mischievous stare, takes his face and covers it in red lipstick kisses until he gives up and laughs. They end cheek to cheek, laughing into the phone, his face covered in kiss prints. FINAL GOAL: the viewer laughs, thinks "that's us" and sends it to their partner; the red lipstick is the hero product.
 
@@ -18,60 +18,75 @@ THE LIPSTICK: a slim black-and-gold lipstick tube with a bright classic-red bull
 
 LOCATION. The apartment exactly as @image5: floor-to-ceiling corner windows with thin bronze frames, the Manhattan skyline with the Empire State Building and Central Park far below, the cream walls, the large abstract painting. The room, windows, view and furniture exactly as in @image5; the light is described in LOOK. They stand side by side in front of the windows, the skyline between and behind their heads. GEOGRAPHY: HE at frame-LEFT, SHE at frame-RIGHT, shoulder to shoulder, both facing the phone.
 
-CAMERA. One single continuous handheld take with no cuts, held by a friend at their chest-to-head height about 1.2 m away; framed from mid-chest up, both heads in the upper third; natural slight handheld sway only. The camera moves only where written.
+CAMERA. One single continuous handheld take with no cuts, held by a friend at their chest-to-head height about 1.2 m away; framed from the waist up at the start, both heads in the upper third; natural slight handheld sway only. The camera moves only where written.
 
 LOOK. FACES FIRST: the light on both faces, the skin, the glow and the colour are exactly as in @image1, in every frame from the first to the last. Her face looks exactly as beautiful as in @image1: the same soft, bright, even light on the whole face, the same natural dewy glow and gentle sheen on her cheekbones, nose, forehead and lips, the same warm natural skin tone, the same clear bright eyes. His face is lit the same way and is just as bright, with the same natural glow. The light reaches the faces from the front; no part of either face ever falls into shadow. The faces never get darker, greyer, flatter, more contrasty or more orange than in @image1, even when they turn, kiss, laugh or move close to the windows. Real living skin: pores, fine natural texture, a light healthy sheen where the light hits, the luminous, alive look of real people filmed in soft golden-hour sun (Bella's reference reel DekSh0RNrg3); never matte, never waxy, never smoothed, never plastic, never blotchy. Low contrast on the faces, soft clean highlights, open bright shadows. Behind them the city through the windows is in warm golden late-afternoon light, softly out of focus; the windows are never brighter than the faces and never turn the couple into silhouettes. Clean, true, natural colour, like a real high-quality phone video of real people. No colour grading, no darkening, no crushed blacks, no added film grain, no vignette, no HDR look, no oversharpening, no beauty filter, no slow motion, no speed ramps.
 
-TIMELINE (18.0 s, one continuous take; L/R = frame-left/frame-right):
-0.00–0.25 CAMERA: holds, medium two-shot. HE: glances R toward her with a flat, bored face, arms down. SHE: glides the red lipstick along her lower lip with her RIGHT hand, eyes lowered as if into a mirror, lips slightly parted.
-0.25–0.50 HE: turns his head from her, past the camera, toward L. SHE: keeps working the lower lip.
-0.50–1.00 HE: holds his head turned away to L in near profile, looking off out of frame, jaw set. SHE: moves the lipstick to her upper lip, eyes still lowered.
-1.00–1.25 HE: turns his head back toward the camera, a slow breath out through the nose.
-1.25–1.65 HE: lifts his RIGHT hand and drags it back through his hair from forehead to crown, head tipping down, eyes rolling up. SHE: unbothered, finishes the upper lip.
-1.65–1.95 HE: drops the hand, glances at the camera, then sideways at her.
-1.95–2.20 HE: puts his RIGHT hand on top of his head again and pushes his hair back, eyes down: "how long?" SHE: presses her lips together to set the colour, eyes half-closed.
-2.20–2.50 HE: drops the hand and turns his head to her. SHE: lowers the lipstick to chin height, tube upright, eyes closed for a beat with a satisfied little smile.
-2.50–2.75 SHE: opens her eyes and turns her head to him.
-2.75–3.20 they look at each other. HE: a disbelieving grin spreads. SHE: a small proud smile, lipstick held up at her chin.
-3.20–3.50 HE: bursts out laughing, puts his RIGHT hand on top of his head and tips his face down to L.
-3.50–3.90 SHE: slides her LEFT arm up behind his neck and rests it across his shoulders, watching him with a playful look, lipstick at her chest. HE: keeps laughing, hand on his head, eyes on the floor.
-3.90–4.20 HE: still laughing, hand on head. SHE: looks up at his face, amused.
-4.20–4.45 HE: takes his hand down and faces the camera, the laugh fading. SHE: turns her face to him in profile and puckers her lips, teasing a kiss.
-4.45–4.80 SHE: leans her puckered lips toward his near cheek. HE: keeps his face to the camera, eyes dropping, ignoring her.
-4.80–5.05 HE: leans his head away to L, eyes down, dodging. SHE: pulls back, looking at him.
-5.05–5.40 HE: looks forward, eyebrows raised, and brings his RIGHT hand up from his side to waist height, palm up.
-5.40–5.80 HE: raises the open RIGHT hand, palm up, fingers spread, up to chest height in a "come on, seriously?" gesture, eyes down.
-5.80–6.10 HE: lowers the hand to his side.
-6.10–7.20 HE: turns his head to her and stares, deadpan, faint frown. SHE: holds his stare with a slow mischievous challenge, LEFT arm still across his shoulders, lipstick raised in her RIGHT hand at her chin, lips pressed. A silent beat: she is planning her revenge.
-7.20–7.40 SHE: reaches her RIGHT hand (still holding the lipstick) across his chest and cups his far cheek, turning his face toward her.
-7.40–7.70 SHE: plants the first kiss on his near cheek. HE: closes his eyes, lips pressed on a suppressed smile.
-7.70–8.25 SHE: two more kisses on his near cheek; a clear red lip print appears where each kiss lands. HE: breaks into a toothy grin, eyes closed.
-8.25–8.50 SHE: moves her face in front of his, her hair and the back of her head partly toward the camera.
-8.50–9.20 SHE: kisses across his eyes and forehead. HE: surrenders, head tilted toward her, smiling.
-9.20–9.50 SHE: kisses his temple and forehead; red prints now on his forehead.
-9.50–10.00 SHE: kisses his cheekbone and nose; more prints appear. HE: grins, eyes closed.
-10.00–10.50 SHE: kisses his far cheek; about 8 prints on his face. HE: smiling, eyes closed, face toward the camera.
-10.50–11.00 SHE: a run of quick kisses down his cheek to his jaw; about 10 prints. HE: laughs silently, eyes closed, teeth showing.
-11.00–11.40 SHE: kisses near the corner of his mouth. HE: tilts his head toward her.
-11.40–12.60 SHE: keeps kissing his far cheek beside his mouth, her RIGHT hand with the lipstick resting at his temple, fingers in his hair. HE: leans into it, eyes closed.
-12.60–12.85 SHE: pulls back to look at her work. HE: turns his face to the camera, covered in red kiss prints, wide grin.
-12.85–13.40 SHE: holds his face with her RIGHT hand on his far cheek, smiling proudly at him, lips parted. HE: grins at the camera.
-13.40–13.75 HE: laughs. SHE: drops her head toward his shoulder, starting to laugh.
-13.75–14.00 SHE: wraps both arms around his neck and presses her cheek against his; both face the camera. She now has one red print transferred onto her own cheek.
-14.00–15.00 CAMERA: a slow, smooth push-in from the medium two-shot to a tight two-shot of their heads and shoulders. BOTH: cheek to cheek, big smiles straight into the lens; her RIGHT hand holds the lipstick up beside his far ear.
-15.00–15.50 CAMERA: holds tight. BOTH: burst into real laughter, mouths open, her eyes squeezed shut, heads tilting together toward L.
-15.50–16.25 BOTH: laugh harder, faces filling the frame, shoulders shaking.
-16.25–17.00 HE: grins straight into the lens, eyes crinkled under the prints. SHE: laughs with her eyes closed against his cheek.
-17.00–17.50 CAMERA: eases back slightly to a medium-tight two-shot. SHE: lifts her head and smiles at the camera.
-17.50–18.00 BOTH: hold big smiles into the lens, cheek to cheek; she gives the lipstick a tiny lift beside his face. FINAL FRAME: both smiling, his face covered in red kiss prints, the red lipstick visible beside his face, the Manhattan skyline glowing in golden light behind. Hard end.
+TIMELINE (18.00 s, one continuous take, no cuts; every timecode is the original's, checked frame by frame at 12 fps; L/R = frame-left/frame-right; HE stands at L, SHE at R; "near cheek" = his cheek on her side (R), "far cheek" = his cheek on frame-left):
+0.00–0.17 CAMERA: holds a medium two-shot, both framed from the waist up, heads in the upper third. HE: eyes down-left, flat bored face, arms hanging. SHE: faces the lens as if it were a mirror, eyes on her own lips, gliding the red bullet along her lower lip with her RIGHT hand, lips parted.
+0.17–0.25 HE: lifts his eyes to the lens, blank.
+0.25–0.42 HE: slides his eyes and head R and glances at her, bored. SHE: keeps working the lower lip, does not look at him.
+0.42–0.58 HE: turns his head away from her toward L.
+0.58–1.00 HE: holds his head turned to L, close to profile, the back of his head toward her, staring off out of frame, jaw set. SHE: moves the lipstick to her upper lip, eyes still on her lips.
+1.00–1.17 HE: turns his head back toward the lens and exhales through his nose.
+1.17–1.25 HE: lifts his RIGHT hand toward his forehead.
+1.25–1.58 HE: drags the RIGHT hand back through his hair from forehead to crown, head tipping down, eyes rolling up. SHE: finishes the upper lip, unbothered.
+1.58–1.67 HE: drops the hand.
+1.67–1.92 HE: looks R at her, waiting. SHE: still on her upper lip.
+1.92–2.00 HE: lifts the RIGHT hand again.
+2.00–2.25 HE: pushes his hair back with the RIGHT hand once more, eyes down: "how long?"
+2.25–2.42 HE: drops the hand and turns his head R toward her.
+2.42–2.58 SHE: presses her lips together to set the colour, eyes closed, a satisfied little smile. HE: watches her.
+2.58–2.67 SHE: lowers the lipstick to chin height, tube upright in her RIGHT hand.
+2.67–2.75 SHE: opens her eyes and turns her head L to him.
+2.75–3.00 they look at each other. HE: a disbelieving grin spreads. SHE: a small proud smile, lipstick held up at her chin.
+3.00–3.33 HE: bursts out laughing, head tipping back slightly, eyes squeezing.
+3.33–3.50 HE: claps his RIGHT hand on top of his head, still laughing, face toward the lens.
+3.50–3.75 SHE: slides her LEFT arm up behind his neck and lays it across his shoulders, watching his face with a playful look; lipstick in her RIGHT hand at her chest.
+3.75–4.25 HE: keeps laughing toward the lens, RIGHT hand still on top of his head. SHE: looks up at his face, amused, arm across his shoulders.
+4.25–4.33 HE: takes the hand down, laugh fading.
+4.33–4.50 SHE: turns her face to him in profile and puckers her red lips, teasing a kiss toward his near cheek.
+4.50–4.92 HE: leans his head and shoulders away to L, almost to the frame edge, eyes down, refusing the kiss. SHE: holds the pucker in profile, chin lifted, lipstick at her chest.
+4.92–5.00 SHE: drops the pucker. HE: straightens up, back in place.
+5.00–5.42 HE: looks R at her, eyebrows slightly raised; his RIGHT hand appears low at frame-left, palm up, fingers open. SHE: looks back at him, lipstick at her chest.
+5.42–5.58 HE: lifts the open RIGHT hand quickly upward, eyes dropping.
+5.58–5.92 HE: holds the open hand up beside his chin, palm turned toward her, fingers spread: "come on, seriously?", eyes down, mouth closed.
+5.92–6.08 HE: lowers the hand out of frame.
+6.08–7.08 HE: turns his head to her and stares, deadpan, faint frown, perfectly still. SHE: holds his stare with a slow mischievous challenge, lips pressed, LEFT arm still across his shoulders, lipstick upright in her RIGHT hand at her chin. A silent beat: she is planning her revenge.
+7.08–7.25 SHE: brings her RIGHT hand (still holding the lipstick) up to his face.
+7.25–7.42 SHE: lays the RIGHT hand on his far cheek, the lipstick pointing up beside his temple, and steps in close; her LEFT arm around the back of his neck.
+7.42–7.50 SHE: leans her face to his near cheek. HE: eyes closing.
+7.50–7.83 SHE: plants the first kiss on his near cheek, eyes closed; a clear red lip print appears where her lips touched. HE: eyes closed, lips pressed on a suppressed smile.
+7.83–8.42 SHE: two more kisses on his near cheek, more prints. HE: breaks into a wide toothy grin, eyes closed, head tilting toward her.
+8.42–8.50 SHE: moves her face across in front of his.
+8.50–9.17 SHE: kisses across his face; the back of her head and her hair hide most of his face from the camera; her RIGHT hand stays on his far cheek with the lipstick up beside his temple.
+9.17–9.50 SHE: kisses his forehead and the bridge of his nose; prints now visible on his far cheek and forehead. HE: eyes closed, head bowed toward her.
+9.50–10.00 SHE: kisses his nose and far cheekbone. HE: smiling, eyes closed; about 6 prints.
+10.00–10.42 SHE: moves to his near cheek and temple, kissing. HE: smiling, eyes closed, face turned toward the lens; about 8 prints across forehead, nose and both cheeks.
+10.42–11.00 SHE: a run of quick kisses down his near cheek to his jaw. HE: laughs silently, eyes closed, teeth showing; about 10 prints.
+11.00–11.33 SHE: kisses his near cheek low, beside his mouth. HE: grinning, eyes closed.
+11.33–12.50 SHE: keeps kissing his cheek beside his mouth, her face pressed in front of his lower face; her RIGHT hand slides up to his temple, fingers in his hair, lipstick still in that hand. HE: leans into it, eyes closed.
+12.50–12.67 SHE: pulls back and down to R, mouth open in a delighted laugh. HE: lifts his face, eyes opening, his face covered in red kiss prints.
+12.67–13.00 HE: tips his head up and back to R, grinning at her. SHE: below him at R, looking up at him proudly; her RIGHT hand stays on his far cheek with the lipstick.
+13.00–13.42 HE: grins down at her. SHE: smiles up at him, lips parted, admiring her work.
+13.42–13.67 BOTH: turn toward the lens; she slides in closer to him.
+13.67–13.83 BOTH: big smiles at the lens; red prints have transferred onto her own cheek and chin from his face.
+13.83–14.08 CAMERA: a quick, smooth push-in from the waist-up two-shot to a chest-up two-shot. SHE: presses her cheek against his near cheek, her RIGHT hand still on his far cheek, lipstick up beside his far ear.
+14.08–15.00 CAMERA: holds the chest-up two-shot. BOTH: cheek to cheek, big smiles straight into the lens; she squeezes closer, eyes crinkling.
+15.00–15.50 CAMERA: starts a slow, steady push-in. BOTH: burst into real laughter, mouths open, her eyes squeezed shut, heads tilting together.
+15.50–16.00 CAMERA: completes the push-in to a tight two-shot, their faces filling the frame. BOTH: laughing harder, shoulders shaking.
+16.00–17.17 CAMERA: holds tight. HE: grins and laughs straight into the lens, eyes crinkled under the prints. SHE: laughs with her eyes closed, cheek pressed to his, more red smudges on her cheek and nose from his face; lipstick still up beside his far ear.
+17.17–17.50 CAMERA: eases back smoothly to a chest-up two-shot.
+17.50–17.75 SHE: leans her head back and away to R, laughing.
+17.75–18.00 SHE: turns her head up to him, laughing hard, eyes on him; RIGHT hand still on his far cheek with the lipstick. HE: laughs toward the lens, head tipping back. FINAL FRAME: both laughing, his face covered in red kiss prints, the red lipstick visible beside his face, the Manhattan skyline behind. Hard end.
 
 ACTING. Every reaction has a cause: his boredom comes from waiting, the hair-drags and the "come on" hand are impatience, his first laugh is at how long she takes, the dodge is him refusing her teasing kiss, his deadpan stare is mock annoyance, her mischievous look is her decision to punish him with kisses, his grin is surrender, the final laughter is shared and real. Eyes react before mouths. Natural, unforced comedy, never mugging, no wink, no smirk, no look of fear.
 
 SOUND. Silent video: no audio, no music, no speech.
 
-PHYSICAL REALISM. The lipstick stays in her RIGHT hand from the first to the last frame. Each kiss leaves exactly one red print where her lips touched; prints only accumulate, never move, fade or vanish, and none exist before 7.40. Her lipstick stays on her lips. Real weight and contact in the hands, the arm across his shoulders and the hug. Fur and hair move naturally.
+PHYSICAL REALISM. The lipstick stays in her RIGHT hand from the first to the last frame. Each kiss leaves exactly one red print where her lips touched; prints only accumulate, never move, fade or vanish, and none exist before 7.50. Her lipstick stays on her lips. Real weight and contact in the hands, the arm across his shoulders and the hug. Fur and hair move naturally.
 
 NEGATIVE. No cuts, no extra people, no third hand, no extra fingers, no second lipstick, no text, no subtitles, no watermark, no phone visible. No face change, no face blending during kisses, no change of hair, clothes or colours. No dark, muddy or shadowed faces, no plastic skin. No open-mouth kissing.
 
-HARD RULES: one continuous 18.0 s take, no cuts; exactly two people; faces only from @image1 (her) and @image3 (him); her nose and lips exactly as in @image1; her hair thick, wavy and below the chest; clothes only from @image2 (her) and @image4 (him); location only from @image5; light, glow and colour on both faces exactly as in @image1, bright, natural and luminous, never dark or shadowed; he at frame-left, she at frame-right; lipstick always in her right hand; first kiss at 7.40; push-in only at 14.00–15.00; final frame cheek to cheek, both smiling into the lens.
+HARD RULES: one continuous 18.0 s take, no cuts; exactly two people; faces only from @image1 (her) and @image3 (him); her nose and lips exactly as in @image1; her hair thick, wavy and below the chest; clothes only from @image2 (her) and @image4 (him); location only from @image5; light, glow and colour on both faces exactly as in @image1, bright, natural and luminous, never dark or shadowed; he at frame-left, she at frame-right; lipstick always in her right hand; first kiss at 7.50; camera moves only at 13.83–14.08 (quick push-in), 15.00–16.00 (slow push-in) and 17.17–17.50 (ease back); final frame: both laughing, she looking up at him, he toward the lens, her right hand with the lipstick on his far cheek.
 Higgsfield media: jacey=cc9aec98-c53f-4975-a8ed-8287441e240e outfit=23b37604-38ff-4e14-bf47-c3ae8195f533 david=7338a7e3-a860-4de1-bdec-f4014e80ede8 david_outfit=1d713c67-317a-4daf-880f-a7f2668bb4ff loc=fc7f7c75-fbbb-4f2d-8180-4b3580806c58; quote 54 credits (quote:N8bHPvlFdymZPUblUGb7hA)
