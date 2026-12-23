@@ -41,6 +41,12 @@ No video that is only scenery or mood without a sellable product moment.
 - Shoot her flatteringly: soft diffused light, three-quarter angles, elegant styling.
 - **When Bella gives a photo as the reference (Bella, 17.12): do NOT write my own light, location, colour or room in the prompt.** Write only "light, room, colours and look exactly as in @imageN". My own "bright apartment, late-afternoon sun" overrode her photo and burned out the face.
 
+## Faces never dark (Bella, 23.12)
+"Ты всегда лица затемняешь, уродуешь… блеск на лице, естественность, все теряется." In every video prompt:
+- Light, skin glow and colour on the faces come from Bella's face photo: "exactly as in @imageN", bright from the front, the same dewy sheen, never darker, greyer, more contrasty or more orange than the photo.
+- Never write "contrast", "directional light", "shadows", "film grain", "cinema grade" or a backlit window for the faces. Windows are never brighter than the faces.
+- Real living skin: pores plus a light healthy sheen; never matte, waxy or plastic.
+
 ## Outreach to brands (Bella, 11.12) — no mistakes allowed
 Act as a senior marketer from the first message. Checklist before ANY outreach, every point mandatory:
 1. Recipient = a decision maker (marketing / brand / social media manager by name, or a marketing@/pr@/partnerships@ address). Never reservations@, customercare@, booking@ etc.
