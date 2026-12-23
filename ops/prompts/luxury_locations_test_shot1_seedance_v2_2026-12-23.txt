@@ -9,7 +9,7 @@ LOCATION: the luxury car interior exactly as in @image2: its seats, steering whe
 
 CAMERA: completely locked-off phone camera on a tripod at the front passenger seat, at her seated eye level, medium shot from the waist up, 26-28 mm phone lens look. No handheld sway, no zoom, no pan, no tilt, no push-in. She is in the driver's seat on the LEFT half of the frame, body facing the windshield, face turned three-quarters toward camera. The windshield fills the right and top of the frame. The car stands still in traffic.
 
-WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; tortoiseshell sunglasses pushed up on top of her head; a thin gold bracelet on her wrist.
+WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; a thin gold bracelet on her wrist; no earrings, no sunglasses, no other accessories.
 HAIR: swept back off the face into a loose, slightly messy low bun at the nape of the neck, a few soft strands falling around the face.
 
 EMOTION (sassy and expressive, but natural, like a real actress in real life, never a caricature): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
@@ -24,4 +24,4 @@ EMOTION (sassy and expressive, but natural, like a real actress in real life, ne
 
 Expressive but still a real human face: face shape, nose and lips stay exactly as in @image1 in every expression; no distortion, no caricature, no swollen lips, no stretched face, no cartoon face.
 PHYSICAL REALISM: five fingers on each hand, hands stay on the wheel, suede creases with the shoulders, hair moves with the head.
-NEGATIVE: no doll look, no plastic or porcelain skin, no airbrushed or filtered skin, no CGI face, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people in the car, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
+NEGATIVE: no doll look, no plastic or porcelain skin, no airbrushed or filtered skin, no CGI face, no glossy figurine face, no accessories that are not written in WARDROBE (the earrings in @image1 are not copied), no oversized head, no blue contact-lens eyes, no other people in the car, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
