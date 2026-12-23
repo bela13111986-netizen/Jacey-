@@ -16,18 +16,18 @@ UPLOAD ORDER:
 @image5 = vanity (loc4_vanity.jpg)
 @image6 = Art Deco diner booth (loc5_diner.jpg)
 @image7 = hotel bed (loc6_bed.jpg)
-@video1 (optional, motion only) = original with faces blurred: ref_locations_faces_blurred.mp4
+@video1 (motion only, attach it) = original with faces blurred: ref_locations_faces_blurred.mp4
 
 =================== PROMPT (paste from here) ===================
 
 A 15-second vertical 9:16 lifestyle film, "a day of a luxury girl", six shots in six luxury locations, hard cuts, no transitions. One woman only, in every shot. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
 
-IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic.
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Her hair colour and texture (long, thick, dark, curly) come from @image1; only the styling changes per shot as written. DIRECTIONS: "frame left" and "frame right" always mean the viewer's left and right.
 
 LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4, shot 4 = @image5, shot 5 = @image6, shot 6 = @image7. Do not add, remove or move furniture or props. No reference image is used as a first frame.
-@video1 (if attached) gives ONLY the camera, framing, body poses, gestures and timing of each shot. Never take faces, hair, clothes, skin, colours, rooms or light from @video1.
+@video1 gives ONLY the camera, framing, body poses, gestures and timing of each shot. Never take faces, hair, clothes, skin, colours, rooms or light from @video1.
 
-CAMERA (all shots): completely locked-off phone camera on a tripod (measured in the original: under 3 px of movement in every shot), no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length.
+CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length.
 
 SHOT COUNT LOCK: exactly 6 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
 
@@ -38,7 +38,7 @@ CAMERA: from the front passenger seat at her seated eye level, medium shot from 
 WARDROBE: black leather biker jacket with silver zips and wide lapels, worn open over a plain heather-grey crew-neck T-shirt; black sunglasses pushed up on top of her head; hair pulled back into a loose low bun with a few loose strands; a thin gold bracelet on her wrist.
 ACTION:
 EMOTION OF THE SHOT (sassy): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
-0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees to her left, chin slightly up, eyes up and to the right toward the rear-view mirror, flat unimpressed face: stuck again.
+0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees toward frame right, chin slightly up, eyes up and toward frame right, to the rear-view mirror, flat unimpressed face: stuck again.
 0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
 0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
 0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Head still.
@@ -55,7 +55,7 @@ EMOTION OF THE SHOT (sassy): smug, total enjoyment of the moment.
 0.00-0.20 Sits back relaxed, eyes to camera, easy calm face, the glass at chest height.
 0.20-0.40 The corners of her mouth start to lift.
 0.40-0.70 A relaxed satisfied smile opens and shows her top teeth, eyes narrow slightly.
-0.70-1.00 The head tilts easily toward her left shoulder.
+0.70-1.00 The head tilts easily toward frame right.
 1.00-1.80 Holds the smug, pleased smile, eyes slightly squinted; tiny easy head movement of a few degrees; the glass steady, ice moves gently.
 1.80-2.10 The smile closes a little, chin lifts a touch.
 2.10-2.50 Self-satisfied look to camera, complete pleasure and a little self-admiration.
@@ -75,12 +75,12 @@ EMOTION OF THE SHOT (sassy): bored and a little haughty, then a sly smirk, as if
 2.20-2.45 Holds the smirk, eyes still on the phone: juicy gossip. She never looks at camera.
 
 SHOT 4 — 7.40-9.80 — glamorous vanity (@image5)
-CAMERA: seated eye level, medium close-up from mid-chest up. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror and its warm round bulbs behind her left shoulder, perfumes, pearls and peonies on the marble table beside her.
+CAMERA: seated eye level, medium close-up from mid-chest up. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror with its warm round bulbs behind her at frame left, the marble vanity with perfumes, pearls, brushes and peonies beside her, all placed exactly as in @image5.
 WARDROBE: champagne-gold satin robe with a wide shawl collar, softly shining; large pink velcro hair rollers rolled into her long hair, the lower lengths falling in loose waves over her shoulders; no jewellery.
 PROPS: the gold curling iron from @image5 is in her RIGHT hand (frame left), held upright beside her face, barrel pointing up, not touching her hair.
 ACTION:
 EMOTION OF THE SHOT (sassy, self-ironic): "I am so tired of being this beautiful."
-0.00-0.30 Eyes up and to frame right toward the bulbs, brows slightly raised, bored diva face; the iron upright in her right hand.
+0.00-0.30 Eyes up and toward frame right, brows slightly raised, bored diva face; the iron upright in her right hand.
 0.30-0.60 A theatrical eye-roll: irises travel further up.
 0.60-1.00 Brows lift higher, the head tips back a few degrees.
 1.00-1.30 The mouth falls open in demonstrative exaggerated indignation.
@@ -89,7 +89,7 @@ EMOTION OF THE SHOT (sassy, self-ironic): "I am so tired of being this beautiful
 2.00-2.40 Eyes reach camera: slightly haughty, self-ironic look. The iron stays upright and still the whole shot.
 
 SHOT 5 — 9.80-12.20 — Art Deco diner booth (@image6)
-CAMERA: seated eye level across the marble table, medium shot from the waist up. She sits in the burgundy velvet booth, the strawberry milkshake with cherry, fries cone and ketchup carafe on the table in the lower foreground, the jukebox and gold Deco mirror wall behind her.
+CAMERA: seated eye level across the marble table, medium shot from the waist up. She sits in the burgundy velvet booth, the strawberry milkshake with the cherry, the fries cone, the ketchup carafe and the napkin on the marble table in front of her exactly as in @image6, the jukebox and gold Deco mirror wall behind her.
 WARDROBE: black fitted fine-knit crew-neck top with long sleeves, black straight trousers; a stack of thin gold bangles on her right wrist; gold hoop earrings; hair long, loose and voluminous.
 ACTION:
 EMOTION OF THE SHOT (sassy): cunning, flirtatious, a little superior.
@@ -111,16 +111,16 @@ EMOTION OF THE SHOT (sassy): total emotional exhaustion on an endless call, tire
 0.30-0.80 An expressive eye-roll up, the face goes tired and indifferent.
 0.80-0.95 Her head starts to fall forward.
 0.95-1.10 Forehead drops into the duvet, hair spilling over her face and shoulders, the phone stays at her ear: complete emotional powerlessness.
-1.10-2.00 Stays face-down, limp; her raised feet sway left and right once.
+1.10-2.00 Stays face-down, limp; her raised feet sway once left and right.
 2.00-2.20 Starts lifting her head, hair still over the face.
 2.20-2.50 Head back up, hair falling messily around her face, phone still at the ear.
 2.50-2.80 Looks into camera with a tired, indifferent, flat face. Final frame, hold. Hard end.
 
 ACTING: sassy facial expressions in every shot: sarcastic, theatrical, dramatic, slightly haughty, full of female self-irony and a little exaggerated. She does not just pose, she plays a character, exactly as written per shot. Every emotion is clear without sound. Eyes react first, then the mouth and the head. Expressive but still a real human face: face shape, nose and lips stay exactly as in @image1 even in the biggest expressions; no distortion, no cartoon faces.
 
-PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: leather creases, knit stretches, satin catches light, silk drapes. Hair moves with the head and with gravity. Five fingers on each hand.
+PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: leather creases, knit stretches, satin catches light, silk drapes. Hair moves with the head and with gravity. Five fingers on each hand. Hands never pass through objects; nothing appears or disappears.
 
-NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no change of face between shots, no extra people near her, no text, no logos, no subtitles, no watermark, no dark or grey face, no harsh shadows on the face, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
+NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no change of face between shots, no extra people near her, no text, no logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
 
 HARD RULES:
 1. Face only from @image1 in all 6 shots; nose and lips locked.
