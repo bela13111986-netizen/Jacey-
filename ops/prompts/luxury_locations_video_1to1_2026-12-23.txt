@@ -20,7 +20,7 @@ UPLOAD ORDER:
 
 =================== PROMPT (paste from here) ===================
 
-A 15-second vertical 9:16 lifestyle film, "a day of a luxury girl", six shots in six luxury locations, hard cuts, no transitions. One woman only, in every shot. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+A 15-second vertical 9:16 lifestyle film, "a day of a luxury girl", six shots in six luxury locations, hard cuts, no transitions. She is the only person in the foreground of every shot; any other people exist only as the small, blurred far-background guests already in the location images. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
 
 IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Her hair colour and texture (long, thick, dark, curly) come from @image1; only the styling changes per shot as written. DIRECTIONS: "frame left" and "frame right" always mean the viewer's left and right.
 
@@ -120,7 +120,7 @@ ACTING: sassy facial expressions in every shot: sarcastic, theatrical, dramatic,
 
 PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: leather creases, knit stretches, satin catches light, silk drapes. Hair moves with the head and with gravity. Five fingers on each hand. Hands never pass through objects; nothing appears or disappears.
 
-NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no change of face between shots, no extra people near her, no text, no logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
+NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no change of face between shots, no extra people near her, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
 
 HARD RULES:
 1. Face only from @image1 in all 6 shots; nose and lips locked.
