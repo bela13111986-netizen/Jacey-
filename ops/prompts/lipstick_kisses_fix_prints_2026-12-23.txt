@@ -1,0 +1,8 @@
+Lipstick kisses v1: fix of the kiss prints (Bella, 23.12). Keep 0.00–11.25 of v1 untouched; edit only 11.25–18.04.
+Model: Seedance 2.5, mode video_edit, 480p, no audio. Price 24 credits (quote:1qsSOzCwhoED7xbkPy6miA). NOT launched until Bella's "да".
+Media: @video1 = renders/lipstick_kisses/v1_part2_from_11.25.mp4 (00d34698-9f40-469e-b413-1154f72de7d6)
+@image1 = assets/refs_incoming/lipstick/kiss_print.jpg (one lip print cut from the original reel at 16.0 s; 6634a8e5-04cd-4a63-9338-f8ececb65cd9)
+@image2 = Jacey face (cc9aec98-...), @image3 = David face (7338a7e3-...)
+After: join v1 0.00–11.25 + edited part locally, no re-encode of the first part beyond one pass.
+
+PROMPT: see quote; text: bright vivid saturated glossy red lip-shaped prints exactly like @image1 on him; all red marks removed from her face; nothing else changes.
