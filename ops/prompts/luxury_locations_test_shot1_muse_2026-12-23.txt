@@ -1,0 +1,28 @@
+TEST: shot 1 (car) only, Muse Video 2.0, 4 s, 9:16. 0.00-2.45 = shot 1 of the film exactly; 2.45-4.00 = hold, cut off locally afterwards (free). Audio stripped locally.
+Refs: image 1 = assets/jacey_ref_luxury_day_2026-12-23.jpg (media 7ac7531f), image 2 = loc1_car.jpg (media 47a95db9), video 1 = ref_blurred_car_4s.mp4 (media c8db5f00, motion only).
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in reference image 1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in image 1 in every frame. Her nose exactly as in image 1, never smaller, never straightened or refined. Lips exactly as in image 1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from image 1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than image 1. Real pores and a light natural sheen, never matte, waxy or plastic. Hair colour and texture (long, thick, dark, curly) from image 1. "Frame left" and "frame right" mean the viewer's left and right.
+
+LOCATION: the luxury car interior exactly as in reference image 2: its seats, steering wheel, dashboard, starlight headliner, colours and light, with the Paris avenue and a traffic jam of red tail lights through the windshield. Do not add or remove anything. Image 2 is not used as a first frame.
+Reference video 1 gives ONLY the camera, framing, body pose, gestures and timing. Never take the face, hair, clothes, skin, colours, car interior or light from video 1.
+
+CAMERA: completely locked-off phone camera on a tripod at the front passenger seat, at her seated eye level, medium shot from the waist up, 26-28 mm phone lens look. No handheld sway, no zoom, no pan, no tilt, no push-in. She is in the driver's seat on the LEFT half of the frame, body facing the windshield, face turned three-quarters toward camera. The windshield fills the right and top of the frame. The car stands still in traffic.
+
+WARDROBE: black leather biker jacket with silver zips and wide lapels, worn open over a plain heather-grey crew-neck T-shirt; black sunglasses pushed up on top of her head; hair pulled back into a loose low bun with a few loose strands; a thin gold bracelet on her wrist.
+
+EMOTION (sassy, slightly exaggerated, she plays a character): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
+0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees toward frame right, chin slightly up, eyes up and toward frame right, to the rear-view mirror, flat unimpressed face: stuck again.
+0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
+0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
+0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Head still.
+1.40-1.60 Releases the lip; the mouth falls slightly open.
+1.60-1.90 A heavy irritated exhale through the open mouth, shoulders drop a few millimetres.
+1.90-2.45 Mouth stays slightly open, eyes still up toward frame right, head tipped, tired sarcastic face, one slow heavy blink near 2.20.
+2.45-4.00 Holds exactly this tired sarcastic face and pose, almost still, natural breathing only. Hands never leave the wheel.
+
+Expressive but still a real human face: face shape, nose and lips stay exactly as in image 1 even in the biggest expression; no distortion, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, hands stay on the wheel, leather creases with the shoulders, hair moves with the head.
+NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no other people in the car, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
