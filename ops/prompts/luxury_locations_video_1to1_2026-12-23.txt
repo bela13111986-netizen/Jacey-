@@ -1,0 +1,116 @@
+LUXURY LOCATIONS — 1:1 VIDEO PROMPT (23.12)
+Original: assets/refs_incoming/locations_remake/ref_locations.mp4 (14.9 s, 6 shots, hard cuts, music only, no speech)
+Breakdown made at 10 fps (sheets per shot). Durations scaled 14.9 -> 15.0 s.
+
+BRAND (CLAUDE.md): category lifestyle / F&B / hotel / luxury car. Product moments: iced latte (shot 2),
+milkshake (shot 5), luxury car interior (shot 1), vanity beauty table (shot 4). Hook in the first 2 s = her face
+in the car. End frame (shot 6) leaves the upper third (headboard) clean for a logo.
+
+SETTINGS: Seedance 2.5, mode omni_reference, 15 s, 480p, 9:16, generate_audio false (music added in Instagram).
+
+UPLOAD ORDER:
+@image1 = Jacey face: assets/jacey_ref_luxury_day_2026-12-23.jpg (Bella, 23.12, close selfie, gold hoops)
+@image2 = car interior (loc1_car.jpg)
+@image3 = Parisian cafe (loc2_cafe.jpg)
+@image4 = penthouse sofa (loc3_sofa.jpg)
+@image5 = vanity (loc4_vanity.jpg)
+@image6 = Art Deco diner booth (loc5_diner.jpg)
+@image7 = hotel bed (loc6_bed.jpg)
+@video1 (optional, motion only) = original with faces blurred: ref_locations_faces_blurred.mp4
+
+=================== PROMPT (paste from here) ===================
+
+A 15-second vertical 9:16 lifestyle film, "a day of a luxury girl", six shots in six luxury locations, hard cuts, no transitions. One woman only, in every shot. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic.
+
+LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4, shot 4 = @image5, shot 5 = @image6, shot 6 = @image7. Do not add, remove or move furniture or props. No reference image is used as a first frame.
+@video1 (if attached) gives ONLY the camera, framing, body poses, gestures and timing of each shot. Never take faces, hair, clothes, skin, colours, rooms or light from @video1.
+
+CAMERA (all shots): locked-off phone camera on a tripod, tiny natural handheld breathing only, no zoom, no pan, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length.
+
+SHOT COUNT LOCK: exactly 6 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
+
+TIMELINE
+
+SHOT 1 — 0.00-2.45 — luxury car in Paris traffic (@image2)
+CAMERA: from the front passenger seat at her seated eye level, medium shot from the waist up. She is in the driver's seat on the LEFT half of the frame, body facing the windshield, face turned three-quarters toward camera. The windshield with the Paris avenue and the traffic jam of red tail lights fills the right and top of the frame. The car is standing still in traffic.
+WARDROBE: black leather biker jacket over a plain grey T-shirt, big dark sunglasses pushed up on top of her head, hair pulled back.
+ACTION:
+0.00-0.50 Both hands rest on the steering wheel at ten and two. Head still, chin slightly raised, eyes look up and to the right toward the rear-view mirror, neutral face: waiting in traffic.
+0.50-0.70 Eyes roll slowly further up; a tiny breath in through the nose.
+0.70-1.40 BORED POUT: she pushes her closed lips to one side of her mouth and holds them there, cheeks slightly puffed, eyes stay rolled up. Her expression says: "this traffic will never move."
+1.40-1.70 Lips release back to centre with a small exhale through the mouth, shoulders drop a few millimetres.
+1.70-2.45 She looks forward-up through the windshield, one slow blink, faint resigned half-smile at one corner of the mouth. Hands never leave the wheel.
+
+SHOT 2 — 2.45-4.95 — Parisian pastry cafe (@image3)
+CAMERA: low seated eye level, slightly below her face, medium-wide from the knees up. She sits back in the bentwood armchair with the cream velvet seat, the round marble table with the candle and white roses in the lower right corner, the pastry counters and pale green panelled walls behind her.
+WARDROBE: oversized cream cable-knit cashmere sweater, black wide trousers, small gold hoops, hair long and loose.
+PROPS: the iced latte with the striped straw from @image3 is now in her RIGHT hand (frame left), held at chest height, the straw near her chin. Her LEFT arm rests along the back and armrest of the chair. Legs crossed.
+ACTION:
+0.00-0.40 Relaxed, head straight, soft neutral face, eyes to camera: settling into her favourite cafe.
+0.40-1.00 A warm smile grows, lips part to show teeth a little, head tilts toward her left shoulder, eyes narrow softly with the smile: she is genuinely happy to be there.
+1.00-1.80 Holds the smile, tiny head sway side to side, the glass stays steady, ice moves gently.
+1.80-2.50 Smile softens to a calm content look, chin lifts a little, eyes stay on camera.
+
+SHOT 3 — 4.95-7.40 — penthouse living room (@image4)
+CAMERA: slightly above her eye level looking a little down, medium shot from the knees up. She sits cross-legged in the middle of the cream boucle sofa, the chunky knit throw over her legs and the lower edge of frame, the marble fireplace and the blue-hour skyline window behind her.
+WARDROBE: oversized taupe cashmere hoodie and matching joggers, hair in a messy high bun.
+PROPS: a phone held in BOTH hands at chest height, screen toward her.
+ACTION:
+0.00-1.20 Eyes down on the phone for the whole shot, lids lowered. Right thumb scrolls with small upward flicks every ~0.4 s. Calm, cosy, unbothered.
+1.20-1.90 Something on the screen amuses her: a small closed-mouth smile, cheeks lift.
+1.90-2.45 The smile widens, head tilts slightly to her right, eyes still on the phone. She never looks at camera.
+
+SHOT 4 — 7.40-9.80 — glamorous vanity (@image5)
+CAMERA: seated eye level, medium close-up from mid-chest up. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror and its warm round bulbs behind her left shoulder, perfumes, pearls and peonies on the marble table beside her.
+WARDROBE: champagne satin robe, large velcro hair rollers in her long hair.
+PROPS: the gold curling iron from @image5 is in her RIGHT hand (frame left), held upright beside her face, barrel pointing up, not touching her hair.
+ACTION:
+0.00-0.30 Eyes look up and to frame right, toward the bulbs, neutral face: waiting for the iron to heat.
+0.30-1.00 Lips part and move as if quietly humming along to music, brows lift slightly with concentration.
+1.00-1.70 Keeps humming, a small playful eyebrow raise, eyes stay up and to the right.
+1.70-2.40 Mouth closes, eyes drift down to camera for a moment, calm confident look. The iron stays upright and still.
+
+SHOT 5 — 9.80-12.20 — Art Deco diner booth (@image6)
+CAMERA: seated eye level across the marble table, medium shot from the waist up. She sits in the burgundy velvet booth, the strawberry milkshake with cherry, fries cone and ketchup carafe on the table in the lower foreground, the jukebox and gold Deco mirror wall behind her.
+WARDROBE: black fitted long-sleeve top, black trousers, stacked thin gold bangles on her right wrist, hair long and loose.
+ACTION:
+0.00-0.60 Right elbow on the table, chin resting on the back of her right hand, eyes look dreamily off to frame left, soft smile: daydreaming.
+0.60-1.20 Eyes glide to camera, smile grows a little.
+1.20-1.80 Holds the soft smile, head tilts a few degrees into her hand.
+1.80-2.40 Eyes drift back to frame left, one slow blink. The milkshake and fries stay untouched in place.
+
+SHOT 6 — 12.20-15.00 — hotel suite bed (@image7)
+CAMERA: from the foot of the bed at mattress height, medium shot. She lies on her stomach in the middle of the ivory bed facing camera, propped on her forearms, the chunky knit throw rumpled in the foreground, the tall taupe velvet headboard, brass lamps and gilded mirror behind her. Upper third of the frame (headboard) stays clean.
+WARDROBE: black silk camisole, hair long and loose.
+PROPS: a phone held to her RIGHT ear with her right hand (frame left). Her lower legs are raised behind her, ankles crossed in the air.
+ACTION:
+0.00-0.80 Listening to a long phone call, eyes wide open to camera, then rolling slowly up: "she is still talking."
+0.80-1.10 She lets her face drop forward, forehead down into the duvet, hair spilling over her face and shoulders, the phone stays at her ear.
+1.10-2.00 Stays face-down, completely still; her raised feet sway once left and right.
+2.00-2.50 Lifts her head back up, hair falling messily around her face, phone still at the ear.
+2.50-2.80 Looks straight into camera with a flat deadpan face: "help." Final frame, hold. Hard end.
+
+ACTING: natural, small, real reactions; every reaction has its reason as written. Eyes react before the mouth. No mugging, no wink, no smirk to camera, no exaggerated faces.
+
+PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: leather creases, knit stretches, satin catches light, silk drapes. Hair moves with the head and with gravity. Five fingers on each hand.
+
+NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no blue contact-lens eyes, no change of face between shots, no extra people near her, no text, no logos, no subtitles, no watermark, no dark or grey face, no harsh shadows on the face, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
+
+HARD RULES:
+1. Face only from @image1 in all 6 shots; nose and lips locked.
+2. Each location exactly as its image (@image2 ... @image7).
+3. Exactly 6 shots with the exact times above; hard cuts.
+4. Locked camera in every shot.
+5. Faces bright and dewy as in @image1, never darker.
+6. Real woman, never a doll.
+
+=================== END PROMPT ===================
+
+PRODUCTION CHECK (honest):
+- 6 shots of ~2.4 s each in one 15 s generation: the model may shorten or merge one shot. The shot lock and the
+  motion reference reduce that risk.
+- Rooms will be close to the images, not pixel-identical (the model redraws them).
+- Shot 6 face-down: the face may change slightly when she lifts it.
+- Hairstyles and outfits change every shot by design (as in the original).
