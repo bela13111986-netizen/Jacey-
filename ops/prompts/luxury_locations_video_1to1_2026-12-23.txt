@@ -26,25 +26,25 @@ IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows,
 
 LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4, shot 4 = @image5, shot 5 = @image6, shot 6 = @image7. Do not add, remove or move furniture or props. No reference image is used as a first frame.
 
-CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small.
+CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small. Her face is always clearly visible and sharp, turned toward camera; she never turns away from camera (the only exception is the written face-down moment in shot 6).
 
 SHOT COUNT LOCK: exactly 6 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
 
 TIMELINE
 
 SHOT 1 — 0.00-2.45 — luxury car in Paris traffic (@image2)
-CAMERA: from the front passenger seat at her seated eye level, close medium shot from the waist up, the camera about 60 cm from her: her head and shoulders fill the left half of the frame, her head in the upper third. Not a wide shot of the cabin, not from the back seat, not from above. She is in the driver's seat on the LEFT half of the frame, body facing the windshield, face turned three-quarters toward camera. The windshield with the Paris avenue and the traffic jam of red tail lights fills the right and top of the frame. The car is standing still in traffic.
+CAMERA: a phone camera fixed on the dashboard just right of the steering wheel, facing her, at her eye level, about 60 cm from her face. Close shot from the chest up: her face is large, sharp and fully visible in the middle of the frame, turned almost straight to camera (at most a slight three-quarter), both eyes clearly visible. She never turns her head away from camera and never shows the back or side of her head. Behind her and beside her the side window shows the Paris avenue and the traffic jam of red tail lights. The car stands still in traffic.
 WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; tortoiseshell sunglasses pushed up on top of her head; a thin gold bracelet on her wrist; no earrings, no other accessories.
 HAIR: swept back off the face into a loose, slightly messy low bun at the nape of the neck, a few soft strands falling around the face.
 ACTION:
 EMOTION OF THE SHOT (sassy): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
-0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees toward frame right, chin slightly up, eyes up and toward frame right, to the rear-view mirror, flat unimpressed face: stuck again.
+0.00-0.30 Both hands on the wheel at ten and two, face to camera. Head tipped a few degrees to one side, chin slightly up, eyes rolled up toward the car roof, flat unimpressed face: stuck again.
 0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
 0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
 0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Head still.
 1.40-1.60 Releases the lip; the mouth falls slightly open.
 1.60-1.90 A heavy irritated exhale through the open mouth, shoulders drop a few millimetres.
-1.90-2.45 Mouth stays slightly open, eyes still up to the right, head tipped, tired sarcastic face, one slow heavy blink near 2.20. Hands never leave the wheel.
+1.90-2.45 Mouth stays slightly open, eyes still rolled up, head tipped, tired sarcastic face, one slow heavy blink near 2.20. Hands never leave the wheel.
 
 SHOT 2 — 2.45-4.95 — Parisian pastry cafe (@image3)
 CAMERA: low seated eye level, slightly below her face, medium-wide from the knees up. She sits back in the bentwood armchair with the cream velvet seat, the round marble table with the candle and white roses in the lower right corner, the pastry counters and pale green panelled walls behind her.
