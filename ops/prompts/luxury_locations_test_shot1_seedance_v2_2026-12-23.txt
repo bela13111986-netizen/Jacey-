@@ -1,0 +1,26 @@
+TEST v2: shot 1 (car), Seedance 2.5 omni_reference, 4 s, 480p, 9:16, NO video reference (Bella: head came out huge). 0-2.45 used, rest cut locally. @image1 = face 7ac7531f, @image2 = car 47a95db9.
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+LOCATION: the luxury car interior exactly as in @image2: its seats, steering wheel, dashboard, starlight headliner, colours and light, with the Paris avenue and a traffic jam of red tail lights through the windshield. Do not add or remove anything. @image2 is not used as a first frame.
+
+CAMERA: completely locked-off phone camera on a tripod at the front passenger seat, at her seated eye level, medium shot from the waist up, 26-28 mm phone lens look. No handheld sway, no zoom, no pan, no tilt, no push-in. She is in the driver's seat on the LEFT half of the frame, body facing the windshield, face turned three-quarters toward camera. The windshield fills the right and top of the frame. The car stands still in traffic.
+
+WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; tortoiseshell sunglasses pushed up on top of her head; hair pulled back into a loose low bun with a few loose strands; a thin gold bracelet on her wrist.
+
+EMOTION (sassy and expressive, but natural, like a real actress in real life, never a caricature): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
+0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees toward frame right, chin slightly up, eyes up and toward frame right, to the rear-view mirror, flat unimpressed face: stuck again.
+0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
+0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
+0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Head still.
+1.40-1.60 Releases the lip; the mouth falls slightly open.
+1.60-1.90 A heavy irritated exhale through the open mouth, shoulders drop a few millimetres.
+1.90-2.45 Mouth stays slightly open, eyes still up toward frame right, head tipped, tired sarcastic face, one slow heavy blink near 2.20.
+2.45-4.00 Holds exactly this tired sarcastic face and pose, almost still, natural breathing only. Hands never leave the wheel.
+
+Expressive but still a real human face: face shape, nose and lips stay exactly as in @image1 in every expression; no distortion, no caricature, no swollen lips, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, hands stay on the wheel, suede creases with the shoulders, hair moves with the head.
+NEGATIVE: no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people in the car, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
