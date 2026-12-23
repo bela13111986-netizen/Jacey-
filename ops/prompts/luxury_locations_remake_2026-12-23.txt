@@ -1,0 +1,48 @@
+LUXURY LOCATIONS REMAKE — location prompts (23.12)
+Reference: assets/refs_incoming/locations_remake/ref_locations.mp4 (14.9 s, 6 shots, one location each, hard cuts)
+
+Breakdown of the original (shot / time / location / what she does):
+1. 0.00–2.43  car in city traffic, driver seat, hands on wheel, bored sigh
+2. 2.43–4.90  cafe, armchair at marble table, iced latte with straw, smiles
+3. 4.90–7.37  cosy sofa, hoodie, scrolls phone, eyes down
+4. 7.37–9.77  vanity with bulb mirror, hair rollers, curling iron in hand, satin robe
+5. 9.77–12.20 retro diner booth, chin on hand, milkshake + fries on table
+6. 12.20–14.90 bed, lying on stomach, phone to ear, feet up, drops face into the bed and lifts it again
+
+Every prompt: EMPTY location (no people), vertical 9:16, same camera height, lens and framing as the original,
+with clear space where Jacey will be. Photorealistic, natural soft light, real textures.
+
+---------------------------------------------------------------
+LOCATION 1 — Ultra-luxury car in Paris traffic
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. Driver's seat of an ultra-luxury sedan seen from the passenger side at seated eye level, 28mm lens: hand-stitched cream leather seat on the left, polished walnut dashboard, a slim leather steering wheel, a starlight headliner with tiny points of light, crystal-cut gear selector. Through the large windshield: a wide Haussmann avenue in Paris, cream stone buildings with wrought-iron balconies, a line of cars in a soft traffic jam with glowing red tail lights, overcast soft daylight. Clean glass, gentle reflections, real leather grain, natural colours, soft even light on the seat, sharp interior, slightly soft street. Clear empty seat space on the left for a driver.
+
+---------------------------------------------------------------
+LOCATION 2 — Parisian luxury pastry cafe
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. A refined Parisian salon de the: a curved dark-wood bistro armchair with cream velvet cushion in the foreground left, a round white Carrara marble table in the lower right with a tall glass of iced latte with a paper straw, a small crystal vase of white roses and a lit candle in a glass. Behind: pastel pistachio and cream panelled walls with gold mouldings, glass display cases of macarons and pastries, brass pendant lamps, trailing greenery, softly blurred guests in the far background, tall windows with soft daylight. Camera at seated eye level, 35mm lens, shallow depth of field, warm but natural colours, soft even light. Clear space in the armchair for one person.
+
+---------------------------------------------------------------
+LOCATION 3 — Penthouse living room, cosy evening
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. A luxury penthouse living room: a deep cream boucle sofa filling the frame, plush ivory cushions, a chunky cream cashmere knit throw spilling over the lower edge, a silver tray with a cup of hot chocolate on a travertine side table. Behind: a modern marble fireplace with a low fire, brass picture lights over framed art, tall potted olive tree, floor-to-ceiling windows with a city skyline at blue hour, warm table lamps. Camera slightly above seated eye level looking down a little, 35mm lens, soft warm lamplight balanced with cool window light, gentle depth of field. Clear space in the middle of the sofa for one person sitting cross-legged.
+
+---------------------------------------------------------------
+LOCATION 4 — Hollywood marble dressing room
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. A glamorous dressing room: a large Hollywood vanity mirror framed with round warm bulbs, a white-and-gold marble vanity table covered with crystal perfume bottles, a pearl necklace in a glass dish, gold makeup brushes in a crystal cup, an open velvet jewellery box, a vase of blush peonies, a gold curling iron resting on a stand. Behind: champagne silk walls, a tufted blush velvet stool, trailing greenery, soft glow of the bulbs. Camera at seated eye level facing the vanity at a slight angle, 35mm lens, soft flattering light from the bulbs, warm natural colours, shallow depth of field. Clear space in front of the mirror for one person seated.
+
+---------------------------------------------------------------
+LOCATION 5 — Art Deco hotel diner booth
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. A luxury Art Deco hotel diner: a curved burgundy velvet channel-tufted booth, a grey-veined marble table with a polished chrome edge in the foreground, on it a tall crystal glass strawberry milkshake with whipped cream and a cherry, golden fries in a silver cone, a small crystal ketchup carafe, a folded linen napkin. Behind: a vintage chrome jukebox glowing softly, black-and-white checkered floor, smoked mirror wall with gold Deco lines, soft neon script sign, warm globe lamps. Camera at seated eye level across the table, 35mm lens, soft warm light, natural colours, gentle depth of field. Clear space in the booth for one person seated with an elbow on the table.
+
+---------------------------------------------------------------
+LOCATION 6 — Grand hotel suite bed
+---------------------------------------------------------------
+Vertical 9:16 photorealistic interior photograph, empty, no people. A luxurious hotel suite bed seen from the foot of the bed at mattress height, 35mm lens: crisp ivory silk-cotton sheets, a chunky cream cashmere knit blanket rumpled in the foreground, plump pillows against a tall upholstered headboard in soft taupe velvet. Around: twin brass bedside lamps glowing warmly, a stack of coffee-table books and a porcelain cup on the nightstand, trailing ivy over a gilded mirror, heavy linen curtains with soft daylight. Soft even light, warm natural colours, real fabric texture, gentle depth of field. Clear space in the middle of the bed for one person lying on her stomach facing the camera.
+
+---------------------------------------------------------------
+Next step (after the locations): one video prompt for the whole 14.9 s film,
+6 shots x ~2.45 s, hard cuts on the beat, Jacey from the master reference,
+locations as @image2..@image7. Storyboard first, then video only on Bella's "да".
