@@ -4,55 +4,44 @@ IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows,
 
 LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4. Do not add, remove or move furniture or props. No reference image is used as a first frame.
 
-CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small. Her face is always clearly visible and sharp, turned toward camera; she never turns away from camera (the only exception is the written face-down moment in shot 3).
+CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small. Her face is always clearly visible and sharp, turned toward camera; she never turns away from camera and nothing ever covers her face, in every shot and every frame.
 
 SHOT COUNT LOCK: exactly 3 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
 
 TIMELINE
 
 SHOT 1 — 0.00-2.40 — glamorous vanity (@image2)
-CAMERA: seated eye level, medium close-up from mid-chest up. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror with its warm round bulbs behind her at frame left, the marble vanity with perfumes, pearls, brushes and peonies beside her, all placed exactly as in @image2.
+CAMERA: seated eye level, close medium shot from mid-chest up, her face large and clearly visible. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror with its warm round bulbs behind her at frame left, the marble vanity with perfumes, pearls, brushes and peonies beside her, all placed exactly as in @image2.
 WARDROBE: blush-pink satin robe with ivory piping and a wide shawl collar, closed and tied; no jewellery, no earrings, no other accessories.
 HAIR: three or four large pink velcro rollers rolled into the hair on the crown and both sides of the head, the lower lengths falling in long loose waves over her shoulders.
 PROPS: the gold curling iron from @image2 is in her RIGHT hand (frame left), held upright beside her face, barrel pointing up, not touching her hair.
 ACTION:
 EMOTION OF THE SHOT (sassy, self-ironic): "I am so tired of being this beautiful."
-0.00-0.40 Eyes to the side toward frame right, bored diva face, lips closed; the iron upright in her right hand.
-0.40-0.90 A slow eye-roll upward; brows lift; the head tips back a few degrees.
-0.90-1.40 A small tired exhale through barely parted lips, eyes still up: the effort of being gorgeous.
-1.40-1.90 The eyes come down and the head returns upright.
-1.90-2.40 Eyes reach camera: slightly haughty, self-ironic look with a small closed-lip half-smile. The iron stays upright and still the whole shot.
+0.00-0.80 One slow eye-roll up toward frame right, brows lift, head tips back a few degrees, lips softly closed.
+0.80-1.60 Holds it, almost still: bored diva, "so tired of being this beautiful". A clear pause, nothing else moves.
+1.60-2.40 Eyes come down into camera: a slightly haughty, self-ironic look with a small closed-lip half-smile, held still to the cut. The iron stays upright and still the whole shot.
 
 SHOT 2 — 2.40-4.80 — Art Deco diner booth (@image3)
-CAMERA: seated eye level across the marble table, medium shot from the waist up. She sits in the burgundy velvet booth, the strawberry milkshake with the cherry, the fries cone, the ketchup carafe and the napkin on the marble table in front of her exactly as in @image3, the jukebox and gold Deco mirror wall behind her.
+CAMERA: seated eye level across the marble table, close medium shot from the chest up, her face large and clearly visible. She sits in the burgundy velvet booth, the strawberry milkshake with the cherry, the fries cone, the ketchup carafe and the napkin on the marble table in front of her exactly as in @image3, the jukebox and gold Deco mirror wall behind her.
 WARDROBE: dark cherry-red fitted fine-knit crew-neck top with long sleeves, black straight trousers; a stack of thin gold bangles on her right wrist; gold hoop earrings; no other accessories.
 HAIR: long, loose, tousled voluminous waves, a soft side part, falling over her shoulders past the chest.
 ACTION:
 EMOTION OF THE SHOT (sassy): cunning, flirtatious, a little superior.
-0.00-0.30 Right elbow on the table, chin resting on her right hand, a small closed-lip smile, eyes off to frame left.
-0.30-0.60 Holds the side glance, smile unchanged.
-0.60-0.90 Eyes slide to camera.
-0.90-1.20 The small smile deepens slightly, lips closed and relaxed: flirtatious and knowing.
-1.20-1.80 Holds the look, slight superiority; head tilts a few degrees into the hand.
-1.80-2.10 Slowly moves her gaze away to frame left.
-2.10-2.40 Holds the side glance with the sly smile. The milkshake and fries stay untouched in place.
+0.00-0.80 Eyes slide slowly from frame left into camera; the small closed-lip smile deepens slightly: flirtatious and knowing.
+0.80-2.40 Holds the sly, slightly superior look straight into camera, chin in her hand, almost still, one natural blink. The milkshake and fries stay untouched in place.
 
 SHOT 3 — 4.80-8.00 — hotel suite bed (@image4)
-CAMERA: from the foot of the bed at mattress height, medium shot. She lies on her front in the middle of the ivory bed facing camera, propped up on her forearms, covered by the knit throw from the waist down, the chunky knit throw rumpled in the foreground, the tall taupe velvet headboard, brass lamps and gilded mirror behind her. Upper third of the frame (headboard) stays clean.
+CAMERA: at mattress height in front of her, close medium shot from the chest up, her face large and clearly visible in the middle of the frame. She lies on her front on the ivory bed facing camera, propped up on her forearms, the chunky knit throw rumpled over her from the waist down and in the foreground, the tall taupe velvet headboard, brass lamps and gilded mirror behind her. Upper third of the frame (headboard) stays clean.
 WARDROBE: ordinary everyday cotton pyjama set, white with thin pale-blue stripes: a long-sleeve button-up shirt, buttoned up, and matching long trousers down to the ankles; a fine delicate gold chain necklace; no earrings, no other accessories. Fully covered, cosy and modest.
-HAIR: long, loose, very tousled big messy waves, falling over her shoulders and over her face when she drops face-down.
-PROPS: a phone held to her RIGHT ear with her right hand (frame left). The chunky knit throw covers her from the waist down; only her feet in the long pyjama trousers peek up behind her, ankles crossed.
+HAIR: just-woke-up bed hair: long, loose, messy and tousled, slightly flattened and frizzy on one side, flyaway strands, a few strands across her cheek, but the hair never covers her eyes or her face; the face stays fully visible.
+PROPS: a phone held to her RIGHT ear with her right hand (frame left).
 ACTION:
 EMOTION OF THE SHOT (sassy): total emotional exhaustion on an endless call, tired and indifferent.
-0.00-0.30 Phone at her right ear, propped on forearms, eyes to camera, neutral face, lips closed: listening.
-0.30-0.80 A slow eye-roll up; brows lift; the face goes tired and indifferent.
-0.80-0.95 Her head starts to sink forward.
-0.95-1.10 Forehead lowers softly onto the duvet, hair falling over her face and shoulders, the phone stays at her ear: complete emotional powerlessness.
-1.10-2.00 Stays face-down, limp; her crossed feet behind her sway once left and right.
-2.00-2.50 Lifts her head back up, hair falling messily around her face, phone still at the ear.
-2.50-3.20 Looks into camera with a tired, indifferent deadpan face, lips closed. Final frame, hold, almost still. Hard end.
+0.00-0.80 Phone at her right ear, eyes to camera, then one slow eye-roll up; the face goes tired and indifferent.
+0.80-1.40 Her head sinks slowly sideways until her cheek rests on the duvet, face still turned toward camera and fully visible, eyes half-closed: complete emotional powerlessness. The phone stays at her ear.
+1.40-3.20 Stays like this, cheek on the duvet, looking into camera with a tired deadpan face, lips closed, one slow blink; almost still to the end. Final frame, hold. Hard end.
 
-ACTING: natural, subtle, real-life facial expressions, like a real woman filming herself on her phone. The sassy, self-ironic emotion of each shot is played with the eyes, the brows and small head movements; the mouth stays calm and natural. Lips stay relaxed and exactly the shape and size of @image1 in every frame: never pushed out, never pouted, never bitten, never stretched, never swollen, never wide open. Understated, never a caricature, never mugging, never grimacing. Eyes react first, then the brows, then the head. Face shape, nose and lips stay exactly as in @image1 in every expression.
+ACTING: natural, subtle, real-life facial expressions, like a real woman filming herself on her phone. The sassy, self-ironic emotion of each shot is played with the eyes, the brows and small head movements; the mouth stays calm and natural. Lips stay relaxed and exactly the shape and size of @image1 in every frame: never pushed out, never pouted, never bitten, never stretched, never swollen, never wide open. Understated, never a caricature, never mugging, never grimacing. Eyes react first, then the brows, then the head. One clear emotion per shot, played once and then held still so it reads; never rushed, never a chain of quick expressions. Face shape, nose and lips stay exactly as in @image1 in every expression.
 
 PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: suede creases, knit stretches, satin catches light, cotton pyjamas fold softly. Hair moves with the head and with gravity. Five fingers on each hand. Hands never pass through objects; nothing appears or disappears.
 
