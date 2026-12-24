@@ -1,0 +1,25 @@
+LUXURY LOCATIONS v5: cafe, comedy tone (Bella 24.12: funny, sarcastic, self-ironic, not sad). Kling 4.0 reference-to-video, 4 s, 720p, 9:16. @image1 = face 7ac7531f, @image2 = cafe 5f957480.
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+TONE: COMEDY. Funny, sarcastic, self-ironic, like a viral comedy reel: a glamorous woman who is fed up with everything in life finds her one true love, an iced latte. Never sad, never tired-sad, never melancholic. Playful, witty, light; the viewer laughs. Real human acting, never a caricature, never a grimace.
+
+LOCATION: the Parisian pastry cafe exactly as in @image2: its bentwood armchair, table, pastries, colours and light. Do not add or remove anything. @image2 is not used as a first frame.
+
+CAMERA: completely locked-off phone camera standing on the table across from her, at her eye level, pointed at her FACE from the front at a slight three-quarter angle. Close-up from the chest up: her face is large, sharp and fully visible in every frame. Natural 40-50 mm perspective, no wide-angle distortion. No handheld sway, no zoom, no pan, no tilt, no push-in. She does not know the camera is there and never looks into the lens. A candid real moment, not a performance for the camera.
+
+WARDROBE: oversized oatmeal-beige cable-knit V-neck sweater over a white T-shirt; small gold hoop earrings. Hair: long loose blowout, big soft waves, soft side part, over both shoulders.
+PROPS: one iced latte in a clear glass with a striped straw, in her RIGHT hand (frame left). It stays in her right hand the whole time.
+
+ACTION AND EMOTION ("Finally. The only relationship in my life that works."):
+0.00-0.70 She sits back in the armchair, glass raised, and takes a sip through the straw with her eyes closed, brows slightly raised, a little impatient: she needed this.
+0.70-1.50 She freezes mid-sip. Her eyes stay closed, her brows lift, her shoulders melt down: a comically huge, blissful relief, as if the coffee just fixed her whole life.
+1.50-2.60 She lowers the glass from her lips and lets her head fall back a little against the armchair, eyes closed, a big blissful smile with teeth, a tiny happy wiggle of her shoulders: pure heaven.
+2.60-4.00 She opens her eyes and looks down at the glass in her hand with a smug, adoring, sarcastic look, one brow raised, lips closed in a satisfied half-smile, and gives the glass a slight tender lift, as if toasting her only true love. Hold.
+
+Funny but still a real human face: face shape, nose and lips stay exactly as in @image1 in every expression; lips relaxed and natural, never pushed out, never pouting, never puffed; no distortion, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, the glass stays in her right hand, ice and coffee move with the glass, the straw stays in the glass, the sweater creases with her shoulders, hair moves with the head.
+NEGATIVE: sad face, crying, melancholy, tired-sad look, looking into the lens, posing, pushed-out or pouting lips, no camera behind her, no view from above, no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people near her, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
