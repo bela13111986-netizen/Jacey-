@@ -1,0 +1,25 @@
+LUXURY LOCATIONS v5: vanity, natural understated comedic sarcasm (Bella 24.12: no overacting). Kling 4.0 reference-to-video, 4 s, 720p, 9:16. @image1 = face 7ac7531f, @image2 = vanity 83fc6d42.
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+TONE: natural, understated comedic sarcasm. Real, living human emotions, never overacted. Like a real woman caught on a hidden camera: dry, deadpan, self-ironic, funny because it is so real and relatable. Small, honest, believable reactions: no wide-open eyes, no big open mouth, no exaggerated faces, no sudden lunges. Never sad.
+
+LOCATION: the glamorous vanity exactly as in @image2: the Hollywood bulb mirror, the table, products, colours and light. Do not add or remove anything. @image2 is not used as a first frame.
+
+CAMERA: completely locked-off phone camera standing on the vanity table beside the mirror, at her eye level, pointed at her FACE from the front at a slight three-quarter angle. Close-up from the shoulders up: her face is large, sharp and fully visible in every frame, and stays the same size in the frame the whole time (she stays seated at the same distance). Natural 40-50 mm perspective, no wide-angle distortion. No handheld sway, no zoom, no pan, no tilt, no push-in. She looks at her reflection in the mirror beside the camera, never into the lens. A candid real moment.
+
+WARDROBE: blush-pink satin robe with ivory piping, wide shawl collar, closed and tied; no jewellery, no earrings. Hair: three large pink velcro rollers on the crown, the lower lengths in long loose waves.
+PROPS: a gold curling iron in her RIGHT hand (frame left), held to a lock of hair at the side of her head, never touching her face. It stays in her right hand the whole time.
+
+ACTION AND EMOTION ("The same hair. Every. Single. Day."):
+0.00-1.00 She holds the curling iron on a lock of hair and looks at her reflection with a calm, flat, bored face, lips closed and relaxed: the thousandth time.
+1.00-2.00 A small, slow, unimpressed eye-roll up and back; her head tilts slightly to the side; a quiet sigh through the nose, her shoulders drop a little.
+2.00-2.80 She lets the curling iron sink slowly down to rest on her shoulder, still in her hand.
+2.80-4.00 She looks back at her reflection with a dry, deadpan, slightly sarcastic look: one corner of her mouth lifts in a tiny ironic half-smile, one slow blink: "gorgeous again, how exhausting." Hold.
+
+Natural real human face: face shape, nose and lips stay exactly as in @image1 in every expression; lips relaxed and natural, never pushed out, never pouting, never puffed; no distortion, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, the curling iron stays in her right hand, satin folds move with her shoulders, the rollers stay in place, hair moves naturally with the head.
+NEGATIVE: overacting, exaggerated expressions, wide-open eyes, big open mouth, mugging, grimaces, sad face, crying, looking into the lens, posing, leaning toward the camera, face changing size in the frame, pushed-out or pouting lips, no camera behind her, no view from above, no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
