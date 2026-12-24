@@ -1,0 +1,25 @@
+LUXURY LOCATIONS v5: sofa, comedy tone. Kling 4.0 reference-to-video, 4 s, 720p, 9:16. @image1 = face 7ac7531f, @image2 = sofa 822c8f1a.
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+TONE: COMEDY. Funny, sarcastic, self-ironic, like a viral comedy reel: a glamorous woman dying of boredom in her penthouse suddenly finds the gossip of the year on her phone. Never sad, never melancholic. Playful, witty, light; the viewer laughs. Real human acting, never a caricature, never a grimace.
+
+LOCATION: the penthouse living room exactly as in @image2: the cream boucle sofa, cushions, furniture, colours and light. Do not add or remove anything. @image2 is not used as a first frame.
+
+CAMERA: completely locked-off phone camera on the coffee table in front of the sofa, at her eye level, pointed at her FACE from the front at a slight three-quarter angle. Close-up from the chest up: her face is large, sharp and fully visible in every frame. Natural 40-50 mm perspective, no wide-angle distortion. No handheld sway, no zoom, no pan, no tilt, no push-in. She does not know the camera is there and never looks into the lens. A candid real moment, not a performance for the camera.
+
+WARDROBE: dusty-rose cashmere zip-up hoodie, zipped up; no jewellery, no earrings. Hair: very messy high top-knot bun with flyaway strands.
+PROPS: one phone held in BOTH hands at chest height, screen toward her, back of the phone toward the camera. It stays in her hands the whole time.
+
+ACTION AND EMOTION ("Dying of boredom... wait. WHAT? Oh, this is GOOD."):
+0.00-1.00 She sits slumped deep in the sofa, scrolling with her right thumb, eyes half-closed, lips pushed lazily to one side, head propped heavily: comically, dramatically bored with her whole rich life.
+1.00-1.50 Her thumb freezes. A double take: her eyes snap back to the screen, her brows jump, she sits up straight in one quick move.
+1.50-2.60 She pulls the phone closer to her face, eyes wide, brows high, mouth slightly open in a silent delighted "no way", then a slow wicked grin spreads.
+2.60-4.00 She slowly lifts her eyes from the phone and stares off into the room, toward frame right, with a wicked, delighted, scheming grin and one brow raised, already planning who to tell first: "oh, this is GOOD". Hold.
+
+Funny but still a real human face: face shape, nose and lips stay exactly as in @image1 in every expression; lips relaxed and natural, never pushed out, never pouting, never puffed; no distortion, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, the phone stays in both hands, its screen faces her and is never shown to the camera, the hoodie creases with her body, the sofa cushions dent under her, flyaway hair moves with the head.
+NEGATIVE: sad face, melancholy, looking into the lens, posing, pushed-out or pouting lips, readable phone screen, no camera behind her, no view from above, no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
