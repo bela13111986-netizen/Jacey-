@@ -1,0 +1,137 @@
+ЧАСТЬ 1 (машина, кафе, диван). Seedance 2.5, 8 сек, 480p, 9:16, без звука.
+@image1 = лицо Jacey, @image2 = машина, @image3 = кафе, @image4 = диван
+Запущено 23.12, результат: renders/luxury_locations/partA_shots1-3_raw_2026-12-23.mp4
+
+===== PROMPT =====
+A 8-second vertical 9:16 lifestyle film, "a day of a luxury girl", three shots in three luxury locations, hard cuts, no transitions. She is the only person in the foreground of every shot; any other people exist only as the small, blurred far-background guests already in the location images. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. ALIVE AS IN @image1: she looks exactly as alive and real as the woman in the photo @image1, a real person filmed on a phone, not a rendered character. Real skin with visible pores, fine natural texture and tiny natural imperfections exactly as in @image1, the same light natural shine on the nose, forehead and cheeks as in @image1. Wet, living eyes with natural reflections, natural blinking, natural breathing, small involuntary micro-movements of the face. No smoothing, no beauty filter, no airbrushed skin, no AI glossy look, no wax, no porcelain, no CGI. Her hair colour and texture (long, thick, dark, curly) come from @image1; only the styling changes per shot as written. DIRECTIONS: "frame left" and "frame right" always mean the viewer's left and right.
+
+LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4. Do not add, remove or move furniture or props. No reference image is used as a first frame.
+
+CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small. Her face is always clearly visible and sharp, turned toward camera; she never turns away from camera.
+
+SHOT COUNT LOCK: exactly 3 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
+
+TIMELINE
+
+SHOT 1 — 0.00-2.45 — luxury car in Paris traffic (@image2)
+CAMERA: a phone camera fixed on the dashboard just right of the steering wheel, facing her, at her eye level, about 60 cm from her face. Close shot from the chest up: her face is large, sharp and fully visible in the middle of the frame, turned almost straight to camera (at most a slight three-quarter), both eyes clearly visible. She never turns her head away from camera and never shows the back or side of her head. Behind her and beside her the side window shows the Paris avenue and the traffic jam of red tail lights. The car stands still in traffic.
+WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; tortoiseshell sunglasses pushed up on top of her head; a thin gold bracelet on her wrist; no earrings, no other accessories.
+HAIR: swept back off the face into a loose, slightly messy low bun at the nape of the neck, a few soft strands falling around the face.
+ACTION:
+EMOTION OF THE SHOT (sassy): theatrical "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam.
+0.00-0.30 Both hands on the wheel at ten and two, face to camera. Head tipped a few degrees to one side, chin slightly up, eyes rolled up toward the car roof, flat unimpressed face: stuck again.
+0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
+0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
+0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Head still.
+1.40-1.60 Releases the lip; the mouth falls slightly open.
+1.60-1.90 A heavy irritated exhale through the open mouth, shoulders drop a few millimetres.
+1.90-2.45 Mouth stays slightly open, eyes still rolled up, head tipped, tired sarcastic face, one slow heavy blink near 2.20. Hands never leave the wheel.
+
+SHOT 2 — 2.45-4.95 — Parisian pastry cafe (@image3)
+CAMERA: low seated eye level, slightly below her face, medium-wide from the knees up. She sits back in the bentwood armchair with the cream velvet seat, the round marble table with the candle and white roses in the lower right corner, the pastry counters and pale green panelled walls behind her.
+WARDROBE: oversized chunky oatmeal-beige cable-knit V-neck sweater with long sleeves over a white T-shirt; camel wide-leg trousers; small gold hoop earrings; no other accessories.
+HAIR: long, loose blowout with big soft voluminous waves, lifted at the crown, a soft side part, falling over both shoulders and down the back.
+PROPS: the iced latte with the striped straw from @image3 is now in her RIGHT hand (frame left), held at chest height, the straw near her chin. Her LEFT arm rests along the back and armrest of the chair. Legs crossed.
+ACTION:
+EMOTION OF THE SHOT (sassy): smug, total enjoyment of the moment.
+0.00-0.20 Sits back relaxed, eyes to camera, easy calm face, the glass at chest height.
+0.20-0.40 The corners of her mouth start to lift.
+0.40-0.70 A relaxed satisfied smile opens and shows her top teeth, eyes narrow slightly.
+0.70-1.00 The head tilts easily toward frame right.
+1.00-1.80 Holds the smug, pleased smile, eyes slightly squinted; tiny easy head movement of a few degrees; the glass steady, ice moves gently.
+1.80-2.10 The smile closes a little, chin lifts a touch.
+2.10-2.50 Self-satisfied look to camera, complete pleasure and a little self-admiration.
+
+SHOT 3 — 4.95-8.00 — penthouse living room (@image4)
+CAMERA: slightly above her eye level looking a little down, medium shot from the knees up. She sits cross-legged in the middle of the cream boucle sofa, the chunky knit throw over her legs and the lower edge of frame, the marble fireplace and the blue-hour skyline window behind her.
+WARDROBE: soft dusty-rose cashmere zip-up hoodie, zipped up, with matching dusty-rose joggers; no jewellery, no earrings, no other accessories.
+HAIR: a very messy high top-knot bun on the crown of the head, loose flyaway strands, the face fully open.
+PROPS: a phone held in BOTH hands at chest height, screen toward her.
+ACTION:
+EMOTION OF THE SHOT (sassy): bored and a little haughty, then a sly smirk, as if she just read some juicy gossip.
+0.00-0.40 Eyes down on the phone, heavy unimpressed lids, a bored slightly arrogant look at the screen; lips pushed into a displeased pout. Right thumb flicks up once.
+0.40-0.80 Pout held, thumb flicks up again; head completely still.
+0.80-1.20 Thumb flicks up a third time, brows a touch lowered: nothing interesting.
+1.20-1.50 Something catches her: the eyes stop on one spot of the screen, the pout relaxes.
+1.50-1.90 The corners of her lips slowly start to rise, closed mouth.
+1.90-2.20 A sly knowing smirk spreads, one brow lifts a little.
+2.20-3.05 Holds the smirk, eyes still on the phone: juicy gossip, almost still. She never looks at camera. Hard end.
+
+ACTING: sassy facial expressions in every shot: sarcastic, theatrical, dramatic, slightly haughty, full of female self-irony, expressive but natural like a real actress in real life, never a caricature. She does not just pose, she plays a character, exactly as written per shot. Every emotion is clear without sound. Eyes react first, then the mouth and the head. Expressive but still a real human face: face shape, nose and lips stay exactly as in @image1 even in the biggest expressions; no distortion, no cartoon faces.
+
+PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: suede creases, knit stretches, satin catches light, silk pyjamas drape loosely. Hair moves with the head and with gravity. Five fingers on each hand. Hands never pass through objects; nothing appears or disappears.
+
+NEGATIVE: no doll look, no plastic or porcelain skin, no airbrushed or filtered skin, no CGI face, no glossy figurine face, no accessories that are not written in WARDROBE (the earrings in @image1 are not copied), no oversized head, no caricature, no swollen lips, no blue contact-lens eyes, no change of face between shots, no extra people near her, no revealing clothes, no bare legs, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
+
+HARD RULES:
+1. Face only from @image1 in all 3 shots; nose and lips locked.
+2. Each location exactly as its image (@image2 ... @image4).
+3. Exactly 3 shots with the exact times above; hard cuts.
+4. Completely locked camera in every shot, zero movement.
+5. Faces bright and dewy as in @image1, never darker.
+6. Real woman, never a doll.
+
+
+ЧАСТЬ 2 (зеркало, кафе с коктейлем, кровать). Seedance 2.5, 8 сек, 480p, 9:16, без звука.
+@image1 = лицо Jacey, @image2 = зеркало, @image3 = кафе с коктейлем, @image4 = кровать
+Запущено 23.12, результат: renders/luxury_locations/partB_shots4-6_raw_2026-12-23.mp4
+
+===== PROMPT =====
+An 8-second vertical 9:16 lifestyle film, "a day of a luxury girl", three shots in three luxury locations, hard cuts, no transitions. She is the only person in the foreground of every shot; any other people exist only as the small, blurred far-background guests already in the location images. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every shot and every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner, never fuller, never swollen. Never change, beautify, slim or age her face. No other face ever appears on her. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. ALIVE AS IN @image1: she looks exactly as alive and real as the woman in the photo @image1, a real person filmed on a phone, not a rendered character. Real skin with visible pores, fine natural texture and tiny natural imperfections exactly as in @image1, the same light natural shine on the nose, forehead and cheeks as in @image1. Wet, living eyes with natural reflections, natural blinking, natural breathing, small involuntary micro-movements of the face. No smoothing, no beauty filter, no airbrushed skin, no AI glossy look, no wax, no porcelain, no CGI. Her hair colour and texture (long, thick, dark, curly) come from @image1; only the styling changes per shot as written. DIRECTIONS: "frame left" and "frame right" always mean the viewer's left and right.
+
+LOCATIONS: each shot takes its room, furniture, props, colours and light exactly from its image: shot 1 = @image2, shot 2 = @image3, shot 3 = @image4. Do not add, remove or move furniture or props. No reference image is used as a first frame.
+
+CAMERA (all shots): completely locked-off phone camera on a tripod, no handheld sway, no zoom, no pan, no tilt, no push-in. 26-28 mm phone lens look, everything in focus except a softly blurred far background. Each shot is one fixed framing for its whole length. In every shot she is close to camera and large in frame, exactly at the framing written for that shot; never a wide shot where she looks small. Her face is always clearly visible and sharp, turned toward camera; she never turns away from camera and nothing ever covers her face, in every shot and every frame.
+
+SHOT COUNT LOCK: exactly 3 shots, in this order, with these exact durations. No shot may be dropped, merged, stretched, repeated or added. Hard cut at each boundary.
+
+TIMELINE
+
+SHOT 1 — 0.00-2.40 — glamorous vanity (@image2)
+CAMERA: seated eye level, close medium shot from mid-chest up, her face large and clearly visible. She sits on the blush velvet stool turned three-quarters toward camera, the Hollywood bulb mirror with its warm round bulbs behind her at frame left, the marble vanity with perfumes, pearls, brushes and peonies beside her, all placed exactly as in @image2.
+WARDROBE: blush-pink satin robe with ivory piping and a wide shawl collar, closed and tied; no jewellery, no earrings, no other accessories.
+HAIR: three or four large pink velcro rollers rolled into the hair on the crown and both sides of the head, the lower lengths falling in long loose waves over her shoulders.
+PROPS: the gold curling iron from @image2 is in her RIGHT hand (frame left), held upright beside her face, barrel pointing up, not touching her hair.
+ACTION:
+EMOTION OF THE SHOT (sassy, self-ironic): "I am so tired of being this beautiful."
+0.00-0.80 One slow eye-roll up toward frame right, brows lift, head tips back a few degrees, lips softly closed.
+0.80-1.60 Holds it, almost still: bored diva, "so tired of being this beautiful". A clear pause, nothing else moves.
+1.60-2.40 Eyes come down into camera: a slightly haughty, self-ironic look with a small closed-lip half-smile, held still to the cut. The iron stays upright and still the whole shot.
+
+SHOT 2 — 2.40-4.80 — Art Deco diner booth (@image3)
+CAMERA: seated eye level across the marble table, close medium shot from the chest up, her face large and clearly visible. She sits in the burgundy velvet booth, the strawberry milkshake with the cherry, the fries cone, the ketchup carafe and the napkin on the marble table in front of her exactly as in @image3, the jukebox and gold Deco mirror wall behind her.
+WARDROBE: dark cherry-red fitted fine-knit crew-neck top with long sleeves, black straight trousers; a stack of thin gold bangles on her right wrist; gold hoop earrings; no other accessories.
+HAIR: long, loose, tousled voluminous waves, a soft side part, falling over her shoulders past the chest.
+ACTION:
+EMOTION OF THE SHOT (sassy): cunning, flirtatious, a little superior.
+0.00-0.80 Eyes slide slowly from frame left into camera; the small closed-lip smile deepens slightly: flirtatious and knowing.
+0.80-2.40 Holds the sly, slightly superior look straight into camera, chin in her hand, almost still, one natural blink. The milkshake and fries stay untouched in place.
+
+SHOT 3 — 4.80-8.00 — hotel suite bed (@image4)
+CAMERA: at mattress height in front of her, close medium shot from the chest up, her face large and clearly visible in the middle of the frame. She lies on her front on the ivory bed facing camera, propped up on her forearms, the chunky knit throw rumpled over her from the waist down and in the foreground, the tall taupe velvet headboard, brass lamps and gilded mirror behind her. Upper third of the frame (headboard) stays clean.
+WARDROBE: ordinary everyday cotton pyjama set, white with thin pale-blue stripes: a long-sleeve button-up shirt, buttoned up, and matching long trousers down to the ankles; a fine delicate gold chain necklace; no earrings, no other accessories. Fully covered, cosy and modest.
+HAIR: just-woke-up bed hair: long, loose, messy and tousled, slightly flattened and frizzy on one side, flyaway strands, a few strands across her cheek, but the hair never covers her eyes or her face; the face stays fully visible.
+PROPS: a phone held to her RIGHT ear with her right hand (frame left).
+ACTION:
+EMOTION OF THE SHOT (sassy): total emotional exhaustion on an endless call, tired and indifferent.
+0.00-0.80 Phone at her right ear, eyes to camera, then one slow eye-roll up; the face goes tired and indifferent.
+0.80-1.40 Her head sinks slowly sideways until her cheek rests on the duvet, face still turned toward camera and fully visible, eyes half-closed: complete emotional powerlessness. The phone stays at her ear.
+1.40-3.20 Stays like this, cheek on the duvet, looking into camera with a tired deadpan face, lips closed, one slow blink; almost still to the end. Final frame, hold. Hard end.
+
+ACTING: natural, subtle, real-life facial expressions, like a real woman filming herself on her phone. The sassy, self-ironic emotion of each shot is played with the eyes, the brows and small head movements; the mouth stays calm and natural. Lips stay relaxed and exactly the shape and size of @image1 in every frame: never pushed out, never pouted, never bitten, never stretched, never swollen, never wide open. Understated, never a caricature, never mugging, never grimacing. Eyes react first, then the brows, then the head. One clear emotion per shot, played once and then held still so it reads; never rushed, never a chain of quick expressions. Face shape, nose and lips stay exactly as in @image1 in every expression.
+
+PHYSICAL REALISM: hands keep their props for the whole shot (wheel, glass, phone, iron, chin on hand, phone at ear). Real weight of fabric: suede creases, knit stretches, satin catches light, cotton pyjamas fold softly. Hair moves with the head and with gravity. Five fingers on each hand. Hands never pass through objects; nothing appears or disappears.
+
+NEGATIVE: no doll look, no plastic or porcelain skin, no airbrushed or filtered skin, no CGI face, no glossy figurine face, no accessories that are not written in WARDROBE (the earrings in @image1 are not copied), no oversized head, no caricature, no swollen, puffed or pouting lips, no grimaces, no gaunt or hollow cheeks, no blue contact-lens eyes, no change of face between shots, no extra people near her, no revealing clothes, no bare legs, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no added transitions, no zooms, no slow motion, no extra shots.
+
+HARD RULES:
+1. Face only from @image1 in all 3 shots; nose and lips locked.
+2. Each location exactly as its image (@image2 ... @image4).
+3. Exactly 3 shots with the exact times above; hard cuts.
+4. Completely locked camera in every shot, zero movement.
+5. Faces bright and dewy as in @image1, never darker.
+6. Real woman, never a doll.
