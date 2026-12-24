@@ -1,0 +1,42 @@
+LUXURY LOCATIONS v5: bed, 1:1 of Bella's own acting in IMG_1805 (Bella 24.12: "этот ролик она должна повторить эмоции 1 в 1 на кровати и голова взъерошенная"). Replaces the IMG_1806 version (not launched).
+Original 5.23 s, 60 fps; breakdown at 10 fps is the TIMING LOCK below. Generate 6 s, trim locally to 5.23 s. Text only, no video reference.
+Kling 4.0 reference-to-video, 6 s, 720p, 9:16. @image1 = face 7ac7531f, @image2 = bed 208d0085.
+
+=== PROMPT ===
+A 6-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+TONE: natural, real, unstaged comedic sarcasm, exactly like a real woman on an endless boring phone call: deadpan, fed up, self-ironic, funny because it is so real. Real living human emotions, never overacted: no wide-open eyes, no exaggerated grimaces, no cartoon faces. Never sad.
+
+LOCATION: the hotel suite bed exactly as in @image2: the ivory bedding, pillows, headboard, room, colours and light. Do not add or remove anything. @image2 is not used as a first frame.
+
+POSITION: she lies on her front across the bed, facing camera, propped up on both forearms on the duvet, upper body raised, her face at the height of the camera.
+CAMERA: completely locked-off phone camera standing on the bed in front of her, a little below her face, looking slightly up at her, pointed at her FACE from the front. Close medium shot from the chest up: her face is large, sharp and fully visible in every frame and stays about the same size in the frame (she does not move toward or away from the camera). Natural 40-50 mm perspective, no wide-angle distortion. No handheld sway, no zoom, no pan, no tilt, no push-in. At the start and at the end she looks toward the camera with half-closed, bored eyes, exactly as in the timing below; in between her eyes roll up and away.
+
+WARDROBE: ordinary everyday cotton pyjama set, white with thin pale-blue stripes, long sleeves, buttoned up to the collar; a fine gold chain; no earrings.
+HAIR: wild just-woke-up bed hair like an explosion: big, frizzy, tangled dark curly hair sticking out in every direction, flattened on one side and puffed up on the other, flyaways standing up. Definitely not neat loose hair.
+PROPS: one phone. It is held to her RIGHT ear with her RIGHT hand (frame left) from the start; her right elbow rests on the duvet and her head leans into that hand; her LEFT forearm lies flat on the duvet in front of her (frame right) the whole time.
+
+TIMING LOCK: one continuous shot; every beat below happens at exactly these times, in this order; nothing dropped, added or reordered.
+0.00-0.70 Phone at her right ear, her head leaning into her right hand, tilted toward frame left. Half-closed, heavy, bored eyes looking toward the camera; lips relaxed, the corners turned slightly down: listening to someone who will not stop talking.
+0.70-0.90 Her eyes start to roll up and away toward the upper frame right.
+0.90-1.10 Eyes rolled up toward the upper frame right; her lips part slightly.
+1.10-1.50 Eyes still rolled up; her mouth half-open, lips twisting a little to one side, a tiny silent "ugh, still talking" movement of the lips, no words.
+1.50-1.90 Eyes rolled all the way up toward the ceiling, lips closed and slightly pressed, head still tilted into her hand.
+1.90-2.20 Her eyes come down to half-closed; her lips bunch and push slightly to one side: bored, unimpressed.
+2.20-2.30 Half-closed eyes look down, lips flat.
+2.30-2.60 Eyes down, she takes the phone away from her ear with her right hand and turns it in her fingers.
+2.60-2.80 She holds the phone in front of her for a moment and looks down at it with a flat, bored face.
+2.80-3.00 With a lazy swing of her right arm she drops the phone down onto the duvet at frame left. It lands out of her hand.
+3.00-3.20 Her right hand rests empty on the duvet; she looks down to the side with a flat face, lips pressed.
+3.20-3.40 Her right hand lifts in a loose, lazy, dismissive flick.
+3.40-3.60 Her open right palm is raised at the side of her head, "whatever"; her eyes close and her head tips back a little.
+3.60-3.80 Her right hand comes to her temple; her eyes roll up toward the ceiling.
+3.80-4.10 Palm against her right cheek and temple, eyes rolled up, lips pursed: "I can't".
+4.10-4.30 Her head settles down into her hand, her cheek resting on her fingers.
+4.30-6.00 Head resting heavily in her right hand, fingers under her cheekbone; half-closed eyes look toward the camera with a flat, deadpan, exhausted stare; lips relaxed, corners slightly down; one tiny slow nod and natural breathing. Hold until the end.
+
+Natural real human face: face shape, nose and lips stay exactly as in @image1 in every expression; lips natural, never puffed or pushed out; no distortion, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand; the phone exists only once: at her ear, then in front of her, then dropped and lying on the duvet at frame left, never reappearing in her hand; her left forearm stays on the duvet; the duvet dents under her forearms and the phone; the pyjama fabric creases with her arms; the hair moves with her head.
+NEGATIVE: overacting, exaggerated expressions, wide-open eyes, mugging, grimaces, sad face, crying, posing, leaning toward the camera, face changing size in the frame, second phone, phone reappearing in her hand, extra hands, revealing clothes, open buttons, neat combed hair, no camera behind her, no view from above, no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
