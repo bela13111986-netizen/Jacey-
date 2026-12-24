@@ -1,0 +1,26 @@
+LUXURY LOCATIONS v5: car scene. Emotion beats = the first car test Bella liked (23.12), plus a whole-body sigh; ONLY the camera changed to the dashboard, facing her face. Seedance 2.5 omni_reference, 4 s, 480p, 9:16. @image1 = face 7ac7531f, @image2 = car 47a95db9.
+
+=== PROMPT ===
+A 4-second vertical 9:16 single shot, one continuous take, no cuts. Photorealistic, filmed as on a new iPhone: clean, bright, natural, real living skin. She is a real woman, never a doll, never plastic.
+
+IDENTITY: SHE is ALWAYS the woman in @image1. Her face, nose, lips, eyes, brows, skin and proportions are exactly as in @image1 in every frame. Her nose exactly as in @image1, never smaller, never straightened or refined. Lips exactly as in @image1, never thinner. Never change, beautify, slim or age her face. Light, skin glow and colour on her face come from @image1: bright from the front, the same dewy healthy sheen, never darker, greyer or more orange than @image1. Real pores and a light natural sheen, never matte, waxy or plastic. Natural real human proportions: a normal-sized head in true proportion to her shoulders and body, never an oversized head, never a big-head doll or bobblehead look. Hair colour and texture (long, thick, dark, curly) from @image1. "Frame left" and "frame right" mean the viewer's left and right.
+
+LOCATION: the luxury car interior exactly as in @image2: its seats, steering wheel, dashboard, starlight headliner, colours and light, with the Paris avenue and a traffic jam of red tail lights through the windshield. Do not add or remove anything. @image2 is not used as a first frame.
+
+CAMERA: completely locked-off phone camera mounted on the dashboard just right of the steering wheel, at her eye level, pointed at her FACE from the front at a slight three-quarter angle. Close medium shot from the chest up: her face is large, sharp and fully visible in every frame, never seen from behind, never from above, never from the back seat. Natural 35-40 mm perspective, no wide-angle distortion. No handheld sway, no zoom, no pan, no tilt, no push-in. The steering wheel rim crosses the bottom edge of the frame; behind her the side window shows the Paris avenue. The car stands still in traffic. She does not know the camera is there and never looks into the lens: her eyes go to the windshield, the traffic and the rear-view mirror. A candid real moment, not a performance for the camera.
+
+WARDROBE: dark chocolate-brown suede biker jacket with gold zips, worn open over a plain white ribbed crew-neck T-shirt; tortoiseshell sunglasses pushed up on top of her head; hair pulled back into a loose low bun with a few loose strands; a thin gold bracelet on her wrist.
+
+EMOTION (real, unstaged, whole-body exhaustion with sarcasm, like a real woman who is completely fed up, never a caricature): "God, why me? Why all of this?" Sarcastic, dramatic exasperation in a traffic jam that does not move. The tiredness is in her whole body, not only the eyes.
+0.00-0.30 Both hands on the wheel at ten and two. Head tipped a few degrees toward frame right, chin slightly up, eyes up and toward frame right, to the rear-view mirror, flat unimpressed face: stuck again.
+0.30-0.60 A demonstrative eye-roll starts: the irises travel further up under the upper lids; the head tips a little more to the side.
+0.60-0.80 Her lower lip slides in under her upper teeth: she starts to bite it.
+0.80-1.40 Holds the bite, lips pulled slightly to one side, brows raised a little, eyes rolled up: "God, why me?" Meanwhile she draws in a long deep breath: her chest and shoulders visibly rise.
+1.40-1.60 Releases the lip; the mouth falls slightly open.
+1.60-2.40 A long, heavy, audible-looking sigh out through the open mouth with her whole body: shoulders drop, chest sinks, her back slumps into the seat, her head sinks back and to the side against the headrest, her hands slide down the wheel a little and stay on it. Completely done.
+2.40-3.00 Mouth stays slightly open, eyes half-closed and still up toward frame right, head resting tipped against the headrest, one slow heavy blink: tired sarcastic face, "I can't anymore".
+3.00-4.00 Holds exactly this slumped, exhausted, sarcastic face and pose, almost still, natural breathing only. Hands never leave the wheel.
+
+Expressive but still a real human face: face shape, nose and lips stay exactly as in @image1 in every expression; no distortion, no caricature, no swollen lips, no stretched face, no cartoon face.
+PHYSICAL REALISM: five fingers on each hand, hands stay on the wheel, suede creases with the shoulders, hair moves with the head.
+NEGATIVE: no camera behind her, no view from the back seat or from above, no back of the head, no looking into the lens, no posing, no doll look, no plastic or porcelain skin, no glossy figurine face, no oversized head, no blue contact-lens eyes, no other people in the car, no added text, no added logos, no subtitles, no watermark, no dark or grey face, the face always bright, no HDR, no heavy film grade, no cuts, no zoom, no slow motion, no speech, no music.
