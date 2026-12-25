@@ -1,178 +1,222 @@
-JACEY MEDIA KIT — "PROFILE LIGHTS" 1:1 REMAKE — 12.10 s, 9:16
-Reference reel: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (12.12 s, 24 fps, one continuous shot, NO cuts)
-STATUS: draft for Bella. Nothing launched.
+JACEY MEDIA KIT — "PROFILE LIGHTS" 1:1 REMAKE — 12.10 s, 9:16 — Higgsfield Seedance 2.5
+Reference reel: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (12.12 s, 24 fps, one continuous
+shot, NO cuts). Broken down at 10 fps. STATUS: v3 draft for Bella. Nothing launched.
 
 =====================================================================
 A. BLUEPRINT
 =====================================================================
-What the original is: a real woman filmed full-body against a plain light wall, with a screenshot of her
-own Instagram profile laid over the footage (multiply blend). She "steps out" of her own avatar, decorates the
-profile with warm fairy lights along the screen border, tosses a Santa hat onto her avatar, a glowing light
-ball appears in her hands, snow starts, and the whole screen zooms in to her waist-up smiling into the lens.
+The original: a woman filmed full body against a plain white wall; a screenshot of her own Instagram profile
+laid over the footage. She climbs out of her own avatar circle, hangs warm fairy lights along the edges of
+the screen, tosses a Santa hat onto her avatar, takes a little light from it into her cupped hands where it
+becomes a glowing ball, snow starts, and the whole screen zooms in to her waist-up smiling into the lens.
 
-How we make it (so the profile text is perfect and the face is never distorted):
-1. ONE Seedance generation (12 s): Jacey on a plain white wall, locked-off camera, full body, doing every
-   action below on the exact timing. No phone UI in the generation.
-2. Local, free (ffmpeg): Jacey's real Instagram screenshot laid over the video (multiply), the "out of the
-   avatar" growth at 0.00-1.60, the Santa hat landing on the avatar, and the zoom-in at 9.00-11.00.
-FINAL GOAL: brands see Jacey's real profile, numbers and grid "come alive" — a living media kit.
+Production:
+1. ONE Seedance 2.5 generation, 12 s: Jacey on a plain white wall, locked-off camera, full body, every
+   movement of the original girl on the original timing. No phone interface in the generation.
+2. Local, free: Jacey's real profile screenshot laid over the video with its colours untouched; the
+   "climbing out of the avatar" growth 0.00-1.60; the hat sitting on the avatar; the zoom 9.00-11.00.
+FINAL GOAL: a brand sees Jacey's real page (43.3K followers, 1.8M views in 30 days, reels with 2.9M / 4.4M /
+7M views) come alive: a living media kit.
 
-Brand layer (CLAUDE.md):
-- Category: jewellery / fashion / home-decor & festive (the gold bangles, the glowing ball = a product slot).
-- Product moment: 8.40-12.10 she presents the glowing ball in cupped hands at chest, zoomed in — any small
-  product (perfume, candle, jewellery box, skincare jar) can replace the ball in a brand version.
-- Hook 0-2 s: her face/body stepping out of her own avatar.
-- End frame 11.00-12.10: waist-up, product at chest, top third = her profile name and numbers (logo space).
+Brand layer:
+- Category: fashion & jewellery (the cobalt sequin suit, the silver hoops); festive / home decor.
+- Product moment: 8.40-12.10 she presents the glowing ball in cupped hands at chest, zoomed in: in a brand
+  version any small product (perfume, jewellery box, candle, cream jar) takes its place.
+- Hook 0-2 s: Jacey climbing out of her own avatar on her real profile.
+- End frame 11.00-12.10: waist-up, the ball at chest, the top third = her profile name and numbers.
 - Caption ends: "Brands: this could be your product. DM for collabs".
 
 =====================================================================
-B. TIMELINE MAP (from the 10 fps breakdown; absolute seconds)
+B. TIMELINE MAP (absolute seconds, from the 10 fps breakdown)
 =====================================================================
-0.00-1.60  steps out of the avatar, growing (growth = local edit), hops down and lands
-1.60-2.60  crouches, puts the hat and the coil of lights on the floor at frame left, rises with the garland
-2.60-4.30  walks to frame right, hangs lights up the right edge and across the top
-4.30-5.50  walks to frame left, hangs lights down the left edge
-5.50-6.50  crouches at bottom left, picks up the hat, rises
-6.50-7.60  tosses the hat up to the avatar (top left), watches it land, pleased
-7.60-9.00  hands come together at chest, a warm glowing ball appears in her cupped palms, she looks at it, smiles
-9.00-11.00 zoom in (local edit) from full body to waist-up; snow starts falling
-11.00-12.10 hold: soft closed-lip smile into the lens, breathing, the ball sparkles
+0.00-1.60  climbs out of the avatar and steps down, two big steps and a high-knee step, lands
+1.60-2.60  crouches, sets the hat and the lights on the floor, untangles, rises with the string
+2.60-4.00  walks right, hangs the lights up the right edge and along the top
+4.00-5.60  faces camera with the loops, walks left, hangs the lights down the left edge
+5.60-6.50  bends down at bottom left, picks up the hat, rises
+6.50-7.60  swings and tosses the hat onto the avatar, watches it land, delighted
+7.60-9.00  reaches up to the hat, takes a little light, brings it down into cupped hands: a glowing ball
+9.00-11.00 zoom in (local) from full body to waist-up; snow falls
+11.00-12.10 hold: soft closed-lip smile into the lens
 
 =====================================================================
 C. ASSET MAP
 =====================================================================
-@image1 = assets/jacey_ref_mediakit_2026-12-25.jpg (Bella, 25.12), uploaded EXACTLY as it is: no crop, no
-          grade, no retouch, no processing. Controls her face, nose, lips, eyes, skin, hair, the light and glow
-          on her face and skin, and her silver hoop earrings. Never the outfit or the wall.
-@video1 (optional, Bella decides) = the reference reel with the woman's face blurred.
-          Controls ONLY body motion and timing. Never face, hair, clothes, wall, phone screen or text.
-Local overlay (not sent to the model) = a light-theme screenshot of @jacey_influencer's profile from Bella.
+@image1 = assets/jacey_ref_mediakit_2026-12-25.jpg, uploaded EXACTLY as it is (no crop, grade, retouch).
+          Controls: her face, eyes, nose, lips, skin, hair, the light and glow on her face and skin, and the
+          silver hoop earrings. Never the outfit, the wall or the pose.
+@image2 = assets/refs_incoming/mediakit/jacey_suit_blue_sequin_2026-12-25.jpg (Bella's suit).
+          Controls ONLY the fabric, colour and sequins of the suit. Never a face, hair, skin, body, pose,
+          jewellery, rings, earrings, wall or floor from @image2. Changes vs @image2: a closed matching top
+          under the blazer, a classic hip-length blazer, trousers to the floor.
+@video1 = the reference reel with the woman's face blurred (made locally, shown to Bella first).
+          Controls ONLY body motion, steps, turns, hand actions and timing. Never a face, hair, clothes,
+          wall, phone screen, interface, text or numbers.
+Local overlay (never sent to the model) = assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png,
+          colours, brightness and every pixel left exactly as Bella's screenshot.
 
 =====================================================================
-D. GENERATION PROMPT — Higgsfield Seedance 2.5, 12 s, 9:16, 480p unless Bella names 720p
+D. GENERATION PROMPT — Seedance 2.5, 12 s, 9:16, 480p unless Bella names 720p
 =====================================================================
 SHE ALWAYS means the woman in @image1. Her face, eyes, nose, lips, skin and hair exactly as in @image1 in
-every frame. Her nose exactly as in @image1: large, prominent, with its own shape; never smaller, never
-straightened or refined. Her lips exactly as in @image1, never thinner. Chin and jawline never changed. The
-light, warmth, glow and dewy sheen on her face and skin exactly as in @image1, bright from the front, never
-darker, greyer, more contrasty or more orange than @image1. Real living skin with pores and a light healthy
-sheen, never matte, waxy or plastic. Silver hoop earrings exactly as in @image1. DO NOT use any reference as
-the first frame. [If @video1 is used: @video1 gives ONLY her body motion, steps and timing; never take a face,
-hair, clothes, a wall, a phone screen or any text from @video1.]
+every frame and from every angle. Her nose exactly as in @image1: large, prominent, with its own shape and
+hump; never smaller, never straightened, never refined. Her lips exactly as in @image1, never thinner. Chin,
+jawline, cheekbones and eye shape never changed. The light, warmth, glow and dewy sheen on her face and skin
+exactly as in @image1, bright from the front, never darker, greyer, more contrasty or more orange than
+@image1. Real living skin with pores and a light healthy sheen, never matte, waxy or plastic. Silver hoop
+earrings exactly as in @image1. The suit's fabric, colour and sequins exactly as in @image2; nothing else
+from @image2. @video1 gives ONLY her body motion, steps, turns, hand actions and timing; never take a face,
+hair, clothes, a wall, a phone screen, an interface, text or numbers from @video1. DO NOT use any reference
+as the first frame.
 
 ONE CONTINUOUS SHOT, 12.10 seconds, no cuts, no transitions.
-CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on. The whole frame is a plain smooth
-white wall with a pale white floor line at the very bottom and a low white step, as wide as the frame's left
-half, standing against the wall at frame upper left (white on white, almost invisible). She is full body,
-head to toe and the dress hem visible, about 60% of the frame height, never cropped, never larger. The
-camera never moves, never zooms, never tilts.
-WARDROBE (identical all 12 s): a long elegant floor-length dress in deep chocolate brown, thick matte
-fully opaque fabric with a lining, nothing see-through anywhere; long sleeves to the wrist; a high round
-neckline that covers the chest; fitted at the waist, then falling straight and soft to the floor, the hem
-just touching the floor and covering the shoes; a thin brown leather belt at the waist. No slit. Simple
-brown pointed-toe heels, seen only when she lifts the hem. Silver hoops as in @image1; no other jewellery.
-The dress moves like real heavy fabric: it sways with each step and settles back.
-PROPS: a red velvet Santa hat with white fur trim and a white pompom; one long string of warm-white micro
-fairy lights on a thin clear wire, already glowing softly, coiled in a loose bundle. Exactly one hat and one
-string of lights for the whole shot; nothing appears or disappears except the glowing ball at 8.40.
-HANDS AT THE START: her LEFT hand (frame right) holds the coil of lights against her waist with the Santa
-hat hooked over the same wrist by its fur trim; her RIGHT hand (frame left) is free for the dress.
 
-ACTION — exact timing; every beat at its time; no beat dropped, merged, stretched or added:
-0.00-0.30  She stands on the low white step at frame upper left, facing camera three-quarter to frame left.
-           With her RIGHT hand she gently gathers the skirt at her right thigh and lifts the hem a little,
-           just above the ankles, the way a woman lifts her dress to step into a car: elegant, unhurried,
-           little finger relaxed. She looks down at her feet with a soft, pleased half-smile.
-0.30-0.70  Holding the skirt lifted, she steps down off the step with her right foot, pointed toe first, knee
-           together, the dress gathering in her hand; her left arm with the lights and hat stays at her waist.
-0.70-1.20  Her left foot follows her down onto the floor; the hem, still lifted, swings softly; her body moves
-           gracefully, hips steady, shoulders relaxed, chin a little down.
-1.20-1.50  One more small light step forward toward frame left of centre, the right hand still lifting the
-           skirt.
-1.50-1.60  She stops, both feet together, and lets the skirt go: the hem falls back to the floor and settles;
-           a small pleased exhale through a closed-lip smile.
-1.60-1.80  She bends her knees together and lowers herself into a graceful crouch, sweeping the skirt under
-           her with her right hand so it does not pull, back straight, looking down at the floor.
-1.80-2.10  Crouched, she slides the hat off her left wrist with her right hand and sets it on the floor at
-           frame bottom-left, then sets the bundle of lights beside it with her left hand.
-2.10-2.40  Still crouched, both hands find one end of the light string in the pile; she starts to rise.
-2.40-2.60  She stands up holding the end of the lights in both hands at chest height, the string trailing to
-           the pile on the floor; the dress falls straight again.
-2.60-3.00  She turns toward frame right and walks there with two relaxed steps, the dress swaying, the string
-           unrolling behind her across the floor.
-3.00-3.40  At the right edge of the frame she rises onto her toes and reaches up high with her LEFT arm
-           (frame right) and presses the lights against the wall near the top right corner; her right hand at
-           her waist feeds the string.
-3.40-3.80  Left arm fully stretched up at the top right corner, she runs the lights along the top edge; her
-           gaze follows her hand, lips softly parted in concentration.
-3.80-4.00  Her arm comes down; the lights now hang along the whole right edge and across the top edge of the
-           wall, glowing.
-4.00-4.30  She turns to face camera at frame centre, gathering the remaining string in both hands at her
-           waist; a few loops drape over her shoulder and down the front of the dress; she glances down at them.
-4.30-4.60  She turns toward frame left, the loops still over her.
-4.60-5.00  She walks to the left edge and reaches up with her RIGHT arm (frame left) to the upper left of the
-           wall, attaching the lights there.
-5.00-5.40  Right arm up, she runs the lights down the left edge of the wall; she looks up at her hand.
-5.40-5.60  The light string now frames all four edges of the wall like a glowing border; she lowers her arm
-           and steps toward the bottom-left corner.
-5.60-6.20  She bends her knees together and reaches down to the hat on the floor at frame bottom-left, the
-           skirt pooling softly; her right hand picks the hat up by the fur trim.
-6.20-6.50  She rises with the hat in her right hand, held low by her right hip; the dress falls straight.
-6.50-6.90  Standing at frame left of centre, she swings the hat back once, looking up at the upper left of the
-           wall with a playful little smile.
-6.90-7.10  She tosses the hat up and to frame upper left with an easy underhand flick of her right arm.
-7.10-7.30  The hat flies up and comes to rest hanging on the wall at the upper left, its centre about one fifth
+CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on, perfectly level. The whole
+frame is a plain smooth matte white wall, with a pale white floor line at the very bottom of the frame. She
+is full body, head to toe, about 60% of the frame height when standing, never cropped, never larger. The
+camera never moves, never zooms, never tilts, never shakes.
+
+LIGHT: soft, bright and even across the whole wall; her face always lit and glowing exactly as in @image1.
+The fairy lights are warm white, glow softly and are never brighter than her face.
+
+WARDROBE (identical all 12 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
+flat sequins that softly catch the light.
+- Blazer: classic single-breasted cut, length to the hip bone (a normal classic blazer, not long), long
+  sleeves to the wrist, structured shoulders, closed with one button at the waist.
+- Under the blazer: a top in the same cobalt sequin fabric with a high round neckline that covers the chest
+  and collarbones completely; no skin visible between the lapels.
+- Trousers: high-waisted, wide-leg, the same cobalt sequin fabric, falling straight to the floor and
+  covering the shoes, the hem just touching the floor.
+- Silver hoops as in @image1. No rings, no bracelets, no necklace, no other jewellery.
+The sequins are small and stay fixed on the fabric: they only glint softly when she moves; they never
+flicker, crawl, boil or change size. The fabric moves like real heavy velvet.
+
+PROPS: a red velvet Santa hat with white fur trim and a white pompom; one long string of warm-white micro
+fairy lights on a thin clear wire, already glowing, coiled in a loose bundle. Exactly one hat and one string
+for the whole shot. Nothing appears or disappears, except the little light at 8.00 that becomes the ball.
+
+HANDS AT THE START: the Santa hat in her RIGHT hand (frame left), held by the fur trim; the coil of lights in
+her LEFT hand (frame right). This stays until she sets them down at 1.90-2.00.
+
+ACTION — every beat at its exact time; nothing dropped, merged, stretched, slowed, sped up or added:
+0.00-0.10  She is crouched low at frame upper left of centre, knees bent, as if sitting on a ledge, the hat
+           in her right hand at her hip, the coil of lights in her left hand against her stomach; head down,
+           looking at where she will step.
+0.10-0.30  She pushes up out of the crouch, stepping her right foot forward and down; torso leaning forward,
+           hat swinging slightly out to frame left.
+0.30-0.50  Standing half-up, knees still soft, she steps down with her left foot; the coil of lights held in
+           front of her stomach; eyes on her feet; a focused, playful little smile.
+0.50-0.80  Big step down with her right foot toward frame lower left, left leg trailing; her right arm with
+           the hat swings out to frame left for balance; shoulders relaxed.
+0.80-1.10  Her left knee lifts and she steps down again, torso leaning to frame left, hat held out wide at
+           hip height, lights against her body; head down.
+1.10-1.40  Weight on the left leg, her right knee lifts high, almost to hip height, for one more step down;
+           her chin dips, eyes on the floor.
+1.40-1.60  She steps down onto the right foot and lands, feet apart, knees bent; her right arm swings the hat
+           out to frame left at shoulder height; the coil of lights in her left hand hangs at her side; a quick
+           pleased breath.
+1.60-1.80  She drops straight into a deep crouch, knees bent wide, back straight, looking down at the floor.
+1.80-1.90  Crouched, she sets the hat down on the floor at frame bottom-left with her right hand.
+1.90-2.00  She drops the coil of lights onto the floor in front of her, slightly to frame right, with her
+           left hand.
+2.00-2.30  Still crouched, both hands go into the pile of lights, finding one end and loosening the coil;
+           head down, concentrating.
+2.30-2.40  She starts to rise, still bent at the hips, both hands holding the end of the string.
+2.40-2.60  She rises to standing, bent slightly forward, both hands holding the string at waist height,
+           turning toward frame right; the rest of the string trails back to the pile.
+2.60-3.00  She walks toward frame right with two long relaxed strides, the string in both hands at chest
+           height, looking down at it; the string unrolls across the floor behind her.
+3.00-3.10  At the right side of the frame, mid-stride, she raises the arm on the frame-right side of her body
+           and reaches up toward the top right corner of the wall.
+3.10-3.40  On her toes, that arm fully stretched up, she presses the lights against the wall at the top
+           right corner; her other hand at her waist feeds the string; her face turned up to her hand, lips
+           softly parted in concentration.
+3.40-3.70  Her raised hand runs the lights along the top edge of the wall toward the centre while her body
+           stays at the right edge; the lights now hang down the whole right edge of the wall and glow.
+3.70-3.80  She lowers that arm.
+3.80-4.00  She turns to face the camera, standing right of centre, gathering the remaining string in both
+           hands at her chest; loops of lights hang over her forearms and down the front of her suit to the
+           floor.
+4.00-4.40  Facing camera, both hands at chest height sort the loops; she glances down at her hands, a
+           calm, content little smile; a light now runs across the whole top edge of the wall.
+4.40-4.60  She turns toward frame left and starts to walk, hands still at her chest with the loops.
+4.60-4.80  Walking toward frame left, she raises the arm on the frame-left side of her body.
+4.80-5.00  At the left side of the frame, she reaches up to the upper left of the wall, about one third of the
+           frame height from the top, and presses the lights against the wall.
+5.00-5.30  Arm stretched up and to frame left, in a long stride, she runs the lights down the left edge of the
+           wall; she looks up at her hand.
+5.30-5.40  The lights now frame all four edges of the wall like a glowing border.
+5.40-5.60  She lowers her arm and steps toward the bottom left corner, looking down at the hat.
+5.60-6.00  She bends forward at the hips and knees and reaches down to the hat on the floor at frame
+           bottom-left with her right hand.
+6.00-6.20  Crouched, her right hand picks the hat up by the fur trim.
+6.20-6.40  She rises with the hat held low in her right hand by her right thigh, the pompom hanging down.
+6.40-6.60  Standing at frame left of centre, she turns her body slightly toward frame upper left and looks up
+           at the upper left of the wall.
+6.60-6.90  She swings the hat down and back once, a playful little smile, eyes on the upper left.
+6.90-7.00  She tosses the hat up toward frame upper left with an easy underhand flick of her right arm.
+7.00-7.10  The hat flies up past her shoulder toward the upper left.
+7.10-7.20  The hat reaches the upper left and comes to rest hanging on the wall, its centre about one fifth
            of the frame width from the left edge and one eighth of the frame height from the top; it stays
-           there, still, for the rest of the shot.
-7.30-7.70  Her right arm stays raised after the throw, her head tilted back, watching the hat; a delighted
-           closed-lip smile, her eyebrows lifting slightly: "it landed".
-7.70-8.00  She lowers her right arm slowly, still looking up at the hat.
-8.00-8.40  She brings both hands together in front of her chest, palms up, cupped; she turns her head down
-           toward her hands.
-8.40-8.70  A small warm light glows into being in her cupped palms and grows into a glowing ball of tiny warm
-           lights the size of an orange; its glow softly warms her palms and the dress in front of her, never
-           brighter than her face.
+           there, completely still, for the rest of the shot.
+7.20-7.60  Her right arm stays raised high after the throw, her head tilted back, watching the hat; a
+           delighted closed-lip smile, eyebrows lifting slightly: "it landed".
+7.60-7.90  Her raised right hand reaches a little further up toward the hat, fingertips stretching.
+7.90-8.10  Her fingertips touch the hat's fur trim and a tiny warm point of light, like a single fairy light,
+           appears at her fingertips.
+8.10-8.30  She brings that little light down in front of her face, holding it between her fingertips,
+           watching it with a soft smile.
+8.30-8.50  She brings both hands together in front of her chest, palms up, cupped, the little light resting
+           in her palms; head turned down toward her hands.
+8.50-8.70  The little light grows into a glowing ball of tiny warm lights the size of an orange in her cupped
+           palms; its glow warms her palms and the sequins in front of her, never brighter than her face.
 8.70-9.00  She looks at the ball, then lifts her eyes to the lens with a soft, warm, closed-lip smile. Soft
            white snowflakes begin to fall slowly across the whole frame.
-9.00-11.00 She stands still at frame centre, the ball held at chest height in both cupped hands; she keeps
-           looking into the lens with the same soft smile, a tiny head tilt to her right, slow natural blinks,
-           gentle breathing. Snow keeps falling slowly.
+9.00-10.00 She stands still at frame centre, feet together, the ball held at chest height in both cupped
+           hands; she looks into the lens with the same soft smile, a slow natural blink.
+10.00-11.00 A tiny head tilt to her right, gentle breathing, the smile softening a little; snow keeps falling.
 11.00-12.10 Hold: the same soft smile into the lens, a tiny breath, the ball sparkling softly. The shot ends on
-           this frame; no further action.
+           this frame; nothing more happens.
 
 NEGATIVE: no phone screen, no Instagram interface, no text, letters, numbers or logos anywhere; no other
-people; no second hat or second light string; no props appearing from nowhere (except the glowing ball at
-8.40); no camera move, no zoom, no cut; no face change, no different woman, no nose change, no thinner lips;
-no dark, grey or orange face; no plastic or waxy skin; no see-through, sheer, shiny or clinging fabric, no
-slit, no low neckline, no bare legs, no short dress; the skirt is lifted only at 0.00-1.50 and only to the
-ankles; no overacting, no wide-open mouth, no wink, no grimace; no extra fingers or merged hands; the hat never
-floats except during the throw; the lights never tangle into a different shape once hung.
+people; no second hat, no second light string; nothing appearing from nowhere except the little light at
+7.90; no camera move, no zoom, no cut, no shake; no face change, no different woman, no nose change, no
+thinner lips; no dark, grey or orange face; no plastic or waxy skin; no deep neckline, no bare chest, no
+cleavage, no skin between the lapels; no long or oversized blazer; no cropped trousers; no flickering,
+crawling or boiling sequins; no rings or bracelets; no overacting, no wide-open mouth, no wink, no grimace;
+no extra fingers or merged hands; the hat never floats except during the throw and never moves once it lands;
+the lights never change shape once hung.
 
 HARD RULES
 - Seedance 2.5, one shot, 12.10 s, locked-off camera, full body, plain white wall.
-- Face, nose, lips, skin light only from @image1, exactly as in the photo.
-- Long, opaque, floor-length dress fitted at the waist; skirt lifted gracefully only while stepping down.
-- Every timed beat at its exact time; nothing dropped, merged, stretched or added.
-- Exactly one hat, one light string; the hat ends hanging at the upper left.
+- Face, nose, lips, skin and face light only from @image1, exactly as in the photo.
+- Suit fabric only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top,
+  wide floor-length trousers.
+- Motion and timing exactly as @video1 and the beats above; nothing dropped, merged, stretched or added.
+- Exactly one hat, one light string; the hat ends hanging at the upper left; the ball appears only from the
+  little light she takes at 7.90.
 
 =====================================================================
 E. ASSEMBLY GUIDE (local, free)
 =====================================================================
-1. Canvas 9:16 white. 0.00-1.60: Jacey's layer scales from the avatar circle (about 14% size, centred on the
-   avatar of the screenshot) up to 100% at her standing place, ease-out, matching the original's growth.
-2. Jacey's screenshot over everything with multiply blend, full frame, 0.00-12.10.
-3. Hat: if the generated hat does not land exactly on the avatar, cut the hat from the generated frames
-   (red on white) and place it on top of the avatar from 7.20 on.
-4. 9.00-11.00: zoom the whole composite (video + screenshot together) from full frame to waist-up of Jacey,
+1. Canvas 9:16 white. 0.00-1.60: Jacey's layer grows from the avatar circle of the screenshot (about 14%
+   size, centred on the avatar) to 100% at her standing place, ease-out, as in the original.
+2. The screenshot over the whole frame with multiply blend, pixels and colours exactly as Bella's file
+   (no darkening, no colour change); Jacey's face and body kept clear of the overlay so her face stays
+   exactly as generated.
+3. Hat: if the generated hat does not land exactly on the avatar, cut the hat out of the generated frames
+   and place it on the avatar from 7.20 on.
+4. 9.00-11.00: zoom the whole picture (video + screenshot together) from full frame to Jacey waist-up,
    ease-in-out, centred on her face and the ball; hold 11.00-12.10.
-5. Sound: the original's music (if Bella wants it) or Instagram library music added by Bella.
+5. Sound: Bella adds music in Instagram, or the original's music on request.
 
 =====================================================================
 F. CONSISTENCY NOTES / HONEST PRODUCTION CHECK
 =====================================================================
-- Text-only timing drifts 0.2-0.5 s (seen on the bed clip); a face-blurred @video1 makes timing much closer,
-  but it may leak the woman's Instagram screen into the picture.
-- The dress is chocolate brown, not white: on a white wall a white dress would melt into the profile overlay.
-- 480p becomes soft after the 2x zoom at the end; 720p keeps the close-up sharp (higher price).
-- The frost on the profile cards in the original (white fluffy edges) is not reproduced; only falling snow.
-- The hat landing exactly on the avatar is not guaranteed; fallback is the local hat cut-out (free).
+- Timing: with @video1 close to the original; without it 0.2-0.5 s drift is likely.
+- @video1 may leak the other girl's profile interface into the picture; the prompt forbids it, but it can
+  happen. Then the generation fails the goal.
+- Sequins in AI video can shimmer; held down by the prompt, not guaranteed.
+- The little light from the hat and the ball are a small "magic" effect; the model may simplify it.
+- 480p goes soft after the 2x zoom at the end; 720p keeps the close-up sharp.
+- The frosty edges on the profile cards in the original are not reproduced; only falling snow.
