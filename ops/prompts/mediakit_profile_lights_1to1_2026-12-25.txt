@@ -49,7 +49,8 @@ C. ASSET MAP
           Controls ONLY the fabric, colour and sequins of the suit. Never a face, hair, skin, body, pose,
           jewellery, rings, earrings, wall or floor from @image2. Changes vs @image2: a closed matching top
           under the blazer, a classic hip-length blazer, trousers to the floor.
-@video1 = the reference reel with the woman's face blurred (made locally, shown to Bella first).
+@video1 = the reference reel cleaned locally: the woman cut out onto pure white (no profile, no text, no
+          numbers, no avatar), her face masked frame by frame; shown to Bella before any launch.
           Controls ONLY body motion, steps, turns, hand actions and timing. Never a face, hair, clothes,
           wall, phone screen, interface, text or numbers.
 Local overlay (never sent to the model) = assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png,
@@ -58,6 +59,18 @@ Local overlay (never sent to the model) = assets/refs_incoming/mediakit/jacey_pr
 =====================================================================
 D. GENERATION PROMPT — Seedance 2.5, 12 s, 9:16, 480p unless Bella names 720p
 =====================================================================
+REFERENCE ROLES — read first, obey in every frame:
+- @image1 = THE ONLY SOURCE of her face, eyes, nose, lips, skin, hair, the light and glow on her face, and
+  her silver hoop earrings. Upload order: first.
+- @image2 = THE ONLY SOURCE of the suit's fabric, colour and sequins. Nothing else from it: no face, hair,
+  skin, body, pose, hands, rings, earrings, wall or floor. Upload order: second.
+- @video1 = THE ONLY SOURCE of body motion, steps, turns, hand actions and timing, second by second. Nothing
+  else from it: no face, hair, skin, clothes, colours, wall, phone screen, interface, icons, story circles,
+  profile photo, username, text, letters or numbers. Everything in @video1 except the moving body is ignored.
+- The result shows ONLY: Jacey (@image1) in the suit (@image2), the Santa hat, the fairy lights, the glowing
+  ball and snow, on a plain white wall. Nothing written anywhere in the frame.
+- Never merge faces: there is exactly one woman, and she is always the woman from @image1.
+
 SHE ALWAYS means the woman in @image1. Her face, eyes, nose, lips, skin and hair exactly as in @image1 in
 every frame and from every angle. Her nose exactly as in @image1: large, prominent, with its own shape and
 hump; never smaller, never straightened, never refined. Her lips exactly as in @image1, never thinner. Chin,
