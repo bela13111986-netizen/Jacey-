@@ -1,0 +1,33 @@
+JACEY MEDIA KIT — KLING 4 VIDEO-EDIT of the Seedance v1 — 18 s, 9:16, 720p — 45 credits
+Base video: renders/mediakit/mediakit_profile_lights_seedance_raw_2026-12-25.mp4 (Bella: "все идеально").
+Change ONLY (Bella, 25.12): 1) no steps; 2) the background is her own profile page and she climbs out of her
+avatar at the start, like the reference girl; 3) blazer fully buttoned, chest covered. Everything else as is.
+References (order): image 1 = assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png
+(her page); image 2 = assets/jacey_ref_mediakit_2026-12-25.jpg (face); image 3 =
+assets/refs_incoming/mediakit/jacey_suit_blue_sequin_2026-12-25.jpg (suit).
+After: Bella's original screenshot laid back over the page area locally, so the text stays sharp.
+STATUS: draft for Bella. Nothing launched.
+
+PROMPT (Kling):
+Edit the input video. Keep everything in it exactly as it is: the woman, every movement and its timing, the
+camera, the fairy lights, the Santa hat, the Christmas tree with the bow, the glitter, the framing and the
+light. Change only these three things:
+
+1. BACKGROUND: replace the plain white wall and floor with the Instagram profile page from image 1, filling
+the whole frame, flat and still, exactly as in image 1: the same layout, colours and brightness, never darker.
+The woman is in front of the page. The fairy lights hang around the edges of the page, the Santa hat lands on
+the round profile photo (avatar) at the upper left, the tree stands on the page at frame right.
+
+2. NO STEPS: remove the white steps at frame left completely; there is nothing there but the page. The start
+changes: 0.00-0.30 she is tiny, sitting inside the round avatar of image 1 at the upper left, the hat in her
+right hand, the lights in her left hand. 0.30-0.60 she grows out of the avatar to full size and sits on the
+lower edge of the avatar circle, legs hanging down. 0.60-1.30 she sits on the edge, leans forward and slides
+down off it. 1.40-1.60 she hops down onto the page and lands on her feet, knees bent, the hat swung out to
+frame left. From 1.60 on, everything continues exactly as in the input video.
+
+3. BLAZER: the cobalt sequin blazer is fully buttoned all the way up, fabric exactly as in image 3, with a
+closed matching high-neck top underneath; the chest and cleavage are fully covered in every frame. No rings.
+
+Her face exactly as in image 2 and as in the input video: same nose (large, prominent, with its hump), same
+lips, same eyes, same skin and the same bright glow on the face; never changed, never darker.
+No text other than the page in image 1; no steps, no stairs, no ledge, no extra objects, no extra people.
