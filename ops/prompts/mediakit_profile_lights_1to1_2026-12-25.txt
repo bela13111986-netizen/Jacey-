@@ -1,6 +1,8 @@
-JACEY MEDIA KIT — "PROFILE LIGHTS" 1:1 REMAKE — 12.10 s, 9:16 — Higgsfield Seedance 2.5
+JACEY MEDIA KIT — "PROFILE LIGHTS" 1:1 REMAKE — 13.50 s, 9:16 — Higgsfield Seedance 2.5
 Reference reel: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (12.12 s, 24 fps, one continuous
-shot, NO cuts). Broken down at 10 fps. STATUS: v3 draft for Bella. Nothing launched.
+shot, NO cuts). Broken down at 10 fps. Ending (7.60-13.50) from the second reel: assets/refs_incoming/mediakit/ref2_cabinet_tree_2026-12-25.mp4,
+its walk to camera and breath at 8.00-12.00 (no drawer, no tree, no heart, no wink).
+STATUS: v4 draft for Bella. Nothing launched.
 
 =====================================================================
 A. BLUEPRINT
@@ -9,21 +11,23 @@ The original: a woman filmed full body against a plain white wall; a screenshot 
 laid over the footage. She climbs out of her own avatar circle, hangs warm fairy lights along the edges of
 the screen, tosses a Santa hat onto her avatar, takes a little light from it into her cupped hands where it
 becomes a glowing ball, snow starts, and the whole screen zooms in to her waist-up smiling into the lens.
+Our ending (Bella, 25.12) replaces the light/ball and zoom: Jacey walks up to the camera and blows blue
+glitter off her palms toward the lens, with a real, natural smile (motion from the second reel).
 
 Production:
 1. ONE Seedance 2.5 generation, 12 s: Jacey on a plain white wall, locked-off camera, full body, every
    movement of the original girl on the original timing. No phone interface in the generation.
 2. Local, free: Jacey's real profile screenshot laid over the video with its colours untouched; the
-   "climbing out of the avatar" growth 0.00-1.60; the hat sitting on the avatar; the zoom 9.00-11.00.
+   "climbing out of the avatar" growth 0.00-1.60; the hat sitting on the avatar. No zoom: she walks to the camera herself.
 FINAL GOAL: a brand sees Jacey's real page (43.3K followers, 1.8M views in 30 days, reels with 2.9M / 4.4M /
 7M views) come alive: a living media kit.
 
 Brand layer:
 - Category: fashion & jewellery (the cobalt sequin suit, the silver hoops); festive / home decor.
-- Product moment: 8.40-12.10 she presents the glowing ball in cupped hands at chest, zoomed in: in a brand
-  version any small product (perfume, jewellery box, candle, cream jar) takes its place.
+- Product moment: 7.80-11.40 blue glitter from her pocket blown off her palms toward the lens: in a brand
+  version a body shimmer / highlighter / glitter product, or any small product on her palms.
 - Hook 0-2 s: Jacey climbing out of her own avatar on her real profile.
-- End frame 11.00-12.10: waist-up, the ball at chest, the top third = her profile name and numbers.
+- End frame 12.20-13.50: waist-up close to camera, smiling; the top third = her profile name and numbers.
 - Caption ends: "Brands: this could be your product. DM for collabs".
 
 =====================================================================
@@ -35,9 +39,10 @@ B. TIMELINE MAP (absolute seconds, from the 10 fps breakdown)
 4.00-5.60  faces camera with the loops, walks left, hangs the lights down the left edge
 5.60-6.50  bends down at bottom left, picks up the hat, rises
 6.50-7.60  swings and tosses the hat onto the avatar, watches it land, delighted
-7.60-9.00  reaches up to the hat, takes a little light, brings it down into cupped hands: a glowing ball
-9.00-11.00 zoom in (local) from full body to waist-up; snow falls
-11.00-12.10 hold: soft closed-lip smile into the lens
+7.60-8.00  takes a pinch of blue glitter from her blazer pocket into her palms
+8.00-10.00 walks straight up to the camera, from full body to waist-up (second reel's walk)
+10.00-11.40 opens her palms under her chin and blows the glitter toward the lens
+11.40-13.50 a real warm smile into the lens, hold
 
 =====================================================================
 C. ASSET MAP
@@ -68,7 +73,7 @@ REFERENCE ROLES — read first, obey in every frame:
   else from it: no face, hair, skin, clothes, colours, wall, phone screen, interface, icons, story circles,
   profile photo, username, text, letters or numbers. Everything in @video1 except the moving body is ignored.
 - The result shows ONLY: Jacey (@image1) in the suit (@image2), the Santa hat, the fairy lights, the glowing
-  ball and snow, on a plain white wall. Nothing written anywhere in the frame.
+  blue glitter, on a plain white wall. Nothing written anywhere in the frame.
 - Never merge faces: there is exactly one woman, and she is always the woman from @image1.
 
 SHE ALWAYS means the woman in @image1. Her face, eyes, nose, lips, skin and hair exactly as in @image1 in
@@ -82,12 +87,12 @@ from @image2. @video1 gives ONLY her body motion, steps, turns, hand actions and
 hair, clothes, a wall, a phone screen, an interface, text or numbers from @video1. DO NOT use any reference
 as the first frame.
 
-ONE CONTINUOUS SHOT, 12.10 seconds, no cuts, no transitions.
+ONE CONTINUOUS SHOT, 13.50 seconds, no cuts, no transitions.
 
 CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on, perfectly level. The whole
 frame is a plain smooth matte white wall, with a pale white floor line at the very bottom of the frame. She
-is full body, head to toe, about 60% of the frame height when standing, never cropped, never larger. The
-camera never moves, never zooms, never tilts, never shakes.
+is full body, head to toe, about 60% of the frame height when standing, until 8.00; from 8.00 she walks up to
+the camera and ends waist-up. The camera never moves, never zooms, never tilts, never shakes.
 
 LIGHT: soft, bright and even across the whole wall; her face always lit and glowing exactly as in @image1.
 The fairy lights are warm white, glow softly and are never brighter than her face.
@@ -106,7 +111,7 @@ flicker, crawl, boil or change size. The fabric moves like real heavy velvet.
 
 PROPS: a red velvet Santa hat with white fur trim and a white pompom; one long string of warm-white micro
 fairy lights on a thin clear wire, already glowing, coiled in a loose bundle. Exactly one hat and one string
-for the whole shot. Nothing appears or disappears, except the little light at 8.00 that becomes the ball.
+for the whole shot. Nothing appears or disappears; the blue glitter comes out of her blazer pocket at 7.80.
 
 HANDS AT THE START: the Santa hat in her RIGHT hand (frame left), held by the fur trim; the coil of lights in
 her LEFT hand (frame right). This stays until she sets them down at 1.90-2.00.
@@ -174,26 +179,34 @@ ACTION — every beat at its exact time; nothing dropped, merged, stretched, slo
            there, completely still, for the rest of the shot.
 7.20-7.60  Her right arm stays raised high after the throw, her head tilted back, watching the hat; a
            delighted closed-lip smile, eyebrows lifting slightly: "it landed".
-7.60-7.90  Her raised right hand reaches a little further up toward the hat, fingertips stretching.
-7.90-8.10  Her fingertips touch the hat's fur trim and a tiny warm point of light, like a single fairy light,
-           appears at her fingertips.
-8.10-8.30  She brings that little light down in front of her face, holding it between her fingertips,
-           watching it with a soft smile.
-8.30-8.50  She brings both hands together in front of her chest, palms up, cupped, the little light resting
-           in her palms; head turned down toward her hands.
-8.50-8.70  The little light grows into a glowing ball of tiny warm lights the size of an orange in her cupped
-           palms; its glow warms her palms and the sequins in front of her, never brighter than her face.
-8.70-9.00  She looks at the ball, then lifts her eyes to the lens with a soft, warm, closed-lip smile. Soft
-           white snowflakes begin to fall slowly across the whole frame.
-9.00-10.00 She stands still at frame centre, feet together, the ball held at chest height in both cupped
-           hands; she looks into the lens with the same soft smile, a slow natural blink.
-10.00-11.00 A tiny head tilt to her right, gentle breathing, the smile softening a little; snow keeps falling.
-11.00-12.10 Hold: the same soft smile into the lens, a tiny breath, the ball sparkling softly. The shot ends on
-           this frame; nothing more happens.
+7.60-7.80  She lowers her right arm, her eyes leave the hat and come to the lens; a small natural smile.
+7.80-8.00  Her right hand slips into the right pocket of her blazer and takes out a small pinch of fine
+           cobalt-blue glitter; she pours it into her left palm and closes her right palm over it lightly.
+8.00-8.40  She starts walking straight toward the camera from frame centre, relaxed, unhurried steps, both
+           hands held together in front of her waist, cupping the glitter; eyes on the lens.
+8.40-9.20  Still walking toward the camera, step after step; she grows in the frame from full body to knees
+           up; shoulders loose, the trousers swaying; a soft, easy smile, as if walking up to a friend.
+9.20-10.00 Last steps: she stops close to the camera, now waist-up in the frame, her face large and centred
+           in the upper half of the frame.
+10.00-10.40 She leans in a little toward the lens and opens her hands: both palms flat and facing up,
+           side by side, just below her chin, a small heap of sparkling blue glitter on them; she glances
+           down at the glitter for a moment.
+10.40-10.60 Her eyes come back up to the lens; she takes a small breath in through the nose.
+10.60-11.40 She blows gently across her palms, lips softly rounded, not puffed: the blue glitter lifts off her
+           palms and floats toward the lens in a light sparkling cloud, the flecks catching the warm fairy
+           lights; it drifts past the camera and around her, never covering her eyes or her face.
+11.40-12.20 The glitter keeps drifting and slowly falling; she lowers her hands a little and a real, warm
+           smile spreads over her face, the kind you can't hold back, lips closed or just parted, a tiny
+           breath of a laugh; eyes on the lens, a slow natural blink.
+12.20-13.50 Hold: she stays waist-up close to camera, a tiny head tilt to her right, the same soft genuine
+           smile into the lens, gentle breathing; the last blue flecks drift down. The shot ends on this
+           frame; nothing more happens.
 
 NEGATIVE: no phone screen, no Instagram interface, no text, letters, numbers or logos anywhere; no other
-people; no second hat, no second light string; nothing appearing from nowhere except the little light at
-7.90; no camera move, no zoom, no cut, no shake; no face change, no different woman, no nose change, no
+people; no second hat, no second light string; nothing appearing from nowhere (the glitter comes from her
+pocket at 7.80); no camera move, no zoom, no cut, no shake (she walks to the camera, the camera stays still);
+no glitter on her face, no glitter covering her eyes, no puffed cheeks, no exaggerated blowing;
+no wink, no heart drawn, no tree, no drawer, no glowing ball; no face change, no different woman, no nose change, no
 thinner lips; no dark, grey or orange face; no plastic or waxy skin; no deep neckline, no bare chest, no
 cleavage, no skin between the lapels; no long or oversized blazer; no cropped trousers; no flickering,
 crawling or boiling sequins; no rings or bracelets; no overacting, no wide-open mouth, no wink, no grimace;
@@ -201,13 +214,14 @@ no extra fingers or merged hands; the hat never floats except during the throw a
 the lights never change shape once hung.
 
 HARD RULES
-- Seedance 2.5, one shot, 12.10 s, locked-off camera, full body, plain white wall.
+- Seedance 2.5, one shot, 13.50 s, locked-off camera, full body, plain white wall.
 - Face, nose, lips, skin and face light only from @image1, exactly as in the photo.
 - Suit fabric only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top,
   wide floor-length trousers.
 - Motion and timing exactly as @video1 and the beats above; nothing dropped, merged, stretched or added.
-- Exactly one hat, one light string; the hat ends hanging at the upper left; the ball appears only from the
-  little light she takes at 7.90.
+- Exactly one hat, one light string; the hat ends hanging at the upper left; the blue glitter comes from her
+  blazer pocket and is blown toward the lens at 10.60-11.40.
+- Natural and alive, never acted: real small smiles, no mugging.
 
 =====================================================================
 E. ASSEMBLY GUIDE (local, free)
@@ -219,8 +233,7 @@ E. ASSEMBLY GUIDE (local, free)
    exactly as generated.
 3. Hat: if the generated hat does not land exactly on the avatar, cut the hat out of the generated frames
    and place it on the avatar from 7.20 on.
-4. 9.00-11.00: zoom the whole picture (video + screenshot together) from full frame to Jacey waist-up,
-   ease-in-out, centred on her face and the ball; hold 11.00-12.10.
+4. No zoom: the screenshot stays full frame and still while she walks up to the camera.
 5. Sound: Bella adds music in Instagram, or the original's music on request.
 
 =====================================================================
@@ -230,6 +243,7 @@ F. CONSISTENCY NOTES / HONEST PRODUCTION CHECK
 - @video1 may leak the other girl's profile interface into the picture; the prompt forbids it, but it can
   happen. Then the generation fails the goal.
 - Sequins in AI video can shimmer; held down by the prompt, not guaranteed.
-- The little light from the hat and the ball are a small "magic" effect; the model may simplify it.
-- 480p goes soft after the 2x zoom at the end; 720p keeps the close-up sharp.
+- Motion reference = cleaned first reel 0.00-7.60 + cleaned second reel's walk-up and breath, joined.
+- Glitter is a fine particle effect; the model may make it thicker or thinner than asked.
+- Close to the lens the face must stay exactly as @image1; this is where any drift shows most.
 - The frosty edges on the profile cards in the original are not reproduced; only falling snow.
