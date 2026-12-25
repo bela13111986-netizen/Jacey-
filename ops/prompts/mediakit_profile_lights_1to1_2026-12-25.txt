@@ -1,7 +1,7 @@
-JACEY MEDIA KIT — "PROFILE LIGHTS" — 14.50 s, 9:16 — Higgsfield Seedance 2.5 — TEXT ONLY, NO VIDEO REFERENCE
+JACEY MEDIA KIT — "PROFILE LIGHTS" — 15.00 s, 9:16 — Higgsfield Seedance 2.5 — TEXT ONLY, NO VIDEO REFERENCE
 Motion source for 0.00-7.60: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (broken down at 10 fps,
 described below beat by beat; the reel itself is NOT sent to the model, so nothing of the other girl's page can
-leak). 7.60-14.50: Bella's own ending (tree + glitter blown at the lens, face close).
+leak). 7.60-15.00: Bella's own ending (tree + glitter blown at the lens, face close).
 STATUS: v6 draft for Bella. Nothing launched.
 
 =====================================================================
@@ -14,7 +14,7 @@ dusts off her palms ("phew"), walks up close to the camera and blows sparkling g
 across the whole screen, with a real, warm smile.
 
 Production:
-1. ONE Seedance 2.5 generation, 14.50 s, text + 5 images (no video reference): Jacey on a plain white wall,
+1. ONE Seedance 2.5 generation, 15.00 s, text + 5 images (no video reference): Jacey on a plain white wall,
    locked-off camera.
 2. Local, free: Jacey's profile screenshot over the video, pixels and colours exactly as Bella's file, kept off
    Jacey's face and body; the "climbing out of the avatar" growth 0.00-1.60; the hat aligned on the avatar.
@@ -27,7 +27,7 @@ Brand layer:
 - Product moment: 11.80-13.00, glitter on her open palm next to her face, blown at the lens: in a brand
   version a shimmer / highlighter / glitter product or any small product on her palm.
 - Hook 0-2 s: Jacey climbing out of her own avatar on her real profile.
-- End frame 13.00-14.50: her face large, smiling, glitter falling; the top of the frame = her profile name and
+- End frame 13.00-15.00: her face large, smiling, glitter falling; the top of the frame = her profile name and
   numbers.
 - Caption ends: "Brands: this could be your product. DM for collabs".
 
@@ -44,7 +44,7 @@ B. TIMELINE MAP (absolute seconds)
 10.00-11.80 walks up close to the camera: from full body to chest-up, face large
 11.80-12.30 lifts the fist below her lips, opens the palm, breath in
 12.30-13.00 blows: glitter bursts across the whole screen
-13.00-14.50 real warm smile into the lens as the glitter falls, hold
+13.00-15.00 real warm smile into the lens as the glitter falls, hold
 
 =====================================================================
 C. ASSET MAP (upload in this order)
@@ -86,19 +86,32 @@ her face and skin exactly as in @image1, bright from the front, never darker, gr
 orange than @image1. Real living skin with pores and a light healthy sheen, never matte, waxy or plastic.
 Silver hoop earrings exactly as in @image1.
 
-ONE CONTINUOUS SHOT, 14.50 seconds, no cuts, no transitions.
+STORY / FINAL GOAL: Jacey decorates her own Instagram page for Christmas from the inside, then comes up to
+the viewer and blows sparkle at them. The viewer should think: "her page is alive, and she is real and warm".
 
-CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on, perfectly level. The camera never
-moves, zooms, tilts or shakes. The whole frame is a plain smooth matte white wall with a pale white floor at
-the very bottom. Until 10.00 she is full body, head to toe, about 60% of the frame height when standing, never
+ONE CONTINUOUS SHOT, 15.00 seconds, no cuts, no transitions.
+
+SOUND: no dialogue, no voice, no music, no singing. Only soft natural sounds: her footsteps, the rustle of the
+velvet, a faint tinkle of the lights, the soft brush of her palms at 9.20-9.60, the small "phew" exhale, a
+soft breath when she blows. Bella adds the music later.
+
+CAMERA: locked-off on a tripod at her chest height, 50mm lens (natural proportions, no wide-angle stretch of
+the face or nose), straight-on, perfectly level. The camera never moves, zooms, tilts or shakes. Focus follows
+her, always sharp on her face.
+GEOGRAPHY: the whole frame is a plain smooth matte white wall with a pale white floor at the very bottom.
+Against the wall at frame left stand three low wide white steps (white on white, almost invisible), the top
+step about knee height; she starts on the top step and walks down them to the floor. The floor in front of
+the wall is free. Just outside the right edge of the frame stands the tree. Small clear hooks on the wall,
+invisible, hold the lights and the hat where she places them. Until 10.00 she is full body, head to toe, about 60% of the frame height when standing, never
 cropped. From 10.00 she walks up to the camera herself and from 11.80 she is chest-up, her face large in the
-upper middle of the frame, the top of her head about one tenth of the frame height from the top edge.
+upper middle of the frame, the top of her head about one tenth of the frame height from the top edge. She
+stops at chest-up distance and never comes closer, so her face is never stretched by the lens.
 
 LIGHT: soft, bright and even on the whole wall and on her; her face always lit and glowing exactly as in
 @image1, including close to the lens. The fairy lights are bright, dense and sparkling exactly as in @image5, but
 never brighter than her face and never casting shadows on it.
 
-WARDROBE (identical all 14.50 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
+WARDROBE (identical all 15.00 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
 flat sequins that softly catch the light.
 - Blazer: classic single-breasted cut, length to the hip bone, long sleeves to the wrist, structured shoulders,
   closed with one button at the waist, a pocket on each side at the hip.
@@ -129,7 +142,7 @@ her LEFT hand (frame right), against her stomach.
 ACTION — every beat at its exact time; nothing dropped, merged, stretched, slowed, sped up or added.
 (Frame left / frame right = as seen by the camera. When she faces the camera her RIGHT hand is on frame left.)
 
-0.00-0.10  She is crouched low at frame upper left of centre, as if sitting on a small ledge, knees drawn up,
+0.00-0.10  She is crouched low on the top white step at frame upper left of centre, knees drawn up,
            the hat resting on her right knee in her RIGHT hand, the coil of lights in her lap in her LEFT hand.
            Head bowed, eyes on the floor below her; a small, focused, playful half-smile.
 0.10-0.20  She leans forward and down toward frame lower left, weight moving onto her feet; her right foot
@@ -199,7 +212,8 @@ ACTION — every beat at its exact time; nothing dropped, merged, stretched, slo
            edge of the wall; she looks up at her hand.
 5.10-5.20  The lights run further down the left edge.
 5.20-5.30  The lights reach the lower part of the left edge.
-5.30-5.40  The lights now frame all four edges of the wall like a glowing border.
+5.30-5.40  The lights now frame all four edges of the wall like a glowing border; the whole string is on the
+           wall and her hands are empty.
 5.40-5.50  She lowers her arm.
 5.50-5.60  She steps toward the bottom left corner, looking down at the hat on the floor.
 5.60-5.70  She starts to bend forward at the hips and knees.
@@ -254,7 +268,7 @@ ACTION — every beat at its exact time; nothing dropped, merged, stretched, slo
 13.00-13.80 The flakes slowly drift and fall across the whole frame, glinting as they turn; a few land on her
            shoulders and sleeves; none cover her eyes. A real, warm smile spreads across her face, lips closed or
            just parted, a tiny breath of a laugh; eyes on the lens.
-13.80-14.50 Hold: chest-up, face large, a tiny head tilt to her right, the same soft genuine smile into the lens,
+13.80-15.00 Hold: chest-up, face large, a tiny head tilt to her right, the same soft genuine smile into the lens,
            gentle breathing; the last flakes sparkle as they float down. The shot ends on this frame.
 
 EXPRESSION RULES: everything natural and alive, never acted. Small real smiles that come from what she is doing
@@ -273,7 +287,7 @@ floats except during the throw and never moves once it lands; the lights never c
 fingers or merged hands.
 
 HARD RULES
-- Seedance 2.5, one shot, 14.50 s, locked-off camera, plain white wall, no video reference.
+- Seedance 2.5, one shot, 15.00 s, locked-off camera, plain white wall, no video reference.
 - Face, nose, lips, skin and face light only from @image1, exactly as in the photo, near and far.
 - Fairy lights only from @image5: a thick, fluffy, sparkling silver-wire cluster garland.
 - Suit only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top, wide
@@ -300,7 +314,7 @@ F. HONEST PRODUCTION CHECK
 =====================================================================
 - Without a video reference the model follows text: the order of the beats is reliable, exact 0.1 s timing is
   not; expect 0.2-0.5 s drift in places.
-- 14.50 s with this many actions is dense; the model may shorten or simplify small beats (for example one fewer
+- 15.00 s (Seedance 2.5 ceiling) with this many actions is dense; the model may shorten or simplify small beats (for example one fewer
   step coming down, or a shorter light-hanging).
 - Glitter is a fine particle effect; it may come out thicker or thinner than asked.
 - Close to the lens the face must stay exactly as @image1; this is where any drift shows most.
