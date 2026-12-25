@@ -6,7 +6,9 @@ V2 (Bella, 25.12, after v1): changed ONLY: her profile page is the background in
 out of her avatar like the reference girl; no steps; blazer buttoned, no rings. Everything else = v1.
 V3 (Bella, 25.12): the avatar exit re-broken down at 12 fps, beat for beat as the reference girl; her page
 screenshot is the FIRST FRAME (start_image), so the page is real from frame one. No montage afterwards.
-STATUS: v3 draft for Bella. Nothing launched.
+STATUS: LAUNCHED 25.12 (Bella: "Всегда запускаем 480"), Seedance 2.5, 18 s, 480p, 9:16, 54 cr, job 4c83bc73-dc6d-4247-b66b-e5e39af84b48.
+start_image = jacey_profile_firstframe_9x16 (media f1429a2e…), refs @image1-5 as in C, @image6 = same screenshot.
+In the launched text the hat lands ON the round avatar (Bella's idea: Santa hat on her avatar).
 
 =====================================================================
 A. BLUEPRINT
