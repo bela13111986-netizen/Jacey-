@@ -14,7 +14,7 @@ dusts off her palms ("phew"), walks up close to the camera and blows sparkling g
 across the whole screen, with a real, warm smile.
 
 Production:
-1. ONE Seedance 2.5 generation, 14.50 s, text + 4 images (no video reference): Jacey on a plain white wall,
+1. ONE Seedance 2.5 generation, 14.50 s, text + 5 images (no video reference): Jacey on a plain white wall,
    locked-off camera.
 2. Local, free: Jacey's profile screenshot over the video, pixels and colours exactly as Bella's file, kept off
    Jacey's face and body; the "climbing out of the avatar" growth 0.00-1.60; the hat aligned on the avatar.
@@ -58,7 +58,8 @@ C. ASSET MAP (upload in this order)
           Controls ONLY the tree and its bow.
 @image4 = assets/refs_incoming/mediakit/glitter_ref_2026-12-25.jpg (Bella's glitter).
           Controls ONLY the look of the glitter.
-[@image5 = Bella's fairy-light photo, when she sends it: controls ONLY the look of the fairy lights.]
+@image5 = assets/refs_incoming/mediakit/lights_ref_clean_2026-12-25.png (Bella's lights, app buttons cropped).
+          Controls ONLY the look of the fairy lights.
 NOT sent to the model: the reference reels; the profile screenshot (laid over locally, untouched).
 
 =====================================================================
@@ -72,6 +73,8 @@ REFERENCE ROLES — obey in every frame:
 - @image3 is THE ONLY SOURCE of the Christmas tree and its cream velvet bow. Nothing else from @image3: no
   wall, curtain, room or light.
 - @image4 is THE ONLY SOURCE of how the glitter looks. Nothing else from @image4.
+- @image5 is THE ONLY SOURCE of how the fairy lights look. Nothing else from @image5: no floor, wall or
+  background.
 - DO NOT use any reference as the first frame. There is exactly one woman, always the woman from @image1;
   never merge faces.
 
@@ -92,8 +95,8 @@ cropped. From 10.00 she walks up to the camera herself and from 11.80 she is che
 upper middle of the frame, the top of her head about one tenth of the frame height from the top edge.
 
 LIGHT: soft, bright and even on the whole wall and on her; her face always lit and glowing exactly as in
-@image1, including close to the lens. The fairy lights are bright, dense warm-white micro lights that sparkle,
-but never brighter than her face.
+@image1, including close to the lens. The fairy lights are bright, dense and sparkling exactly as in @image5, but
+never brighter than her face and never casting shadows on it.
 
 WARDROBE (identical all 14.50 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
 flat sequins that softly catch the light.
@@ -109,8 +112,10 @@ crawl, boil or change size. The fabric moves like real heavy velvet.
 
 PROPS (exactly one of each for the whole shot):
 - Santa hat: red velvet, white fur trim, white pompom.
-- Fairy lights: one long string of bright warm-white micro lights on a thin clear wire, already glowing,
-  coiled in a loose bundle.
+- Fairy lights, exactly as in @image5: one long, thick "cluster" garland — a rope of many fine silver wires,
+  each wire ending in short sprigs packed with hundreds of tiny bright warm-white LEDs, so the garland looks
+  fluffy and sparkling, like a glowing branch; already glowing, coiled in a loose bundle at the start. Hung on
+  the wall it forms a thick, bright, twinkling border, never a thin single line.
 - Christmas tree, exactly as in @image3: a slim, real-looking dark-green spruce exactly her height, dense
   natural needles, tiny warm-white lights glowing deep inside the branches, a big soft cream velvet bow near
   the top with two long tails falling down the front; on a small plain white stand. It waits just outside the
@@ -270,6 +275,7 @@ fingers or merged hands.
 HARD RULES
 - Seedance 2.5, one shot, 14.50 s, locked-off camera, plain white wall, no video reference.
 - Face, nose, lips, skin and face light only from @image1, exactly as in the photo, near and far.
+- Fairy lights only from @image5: a thick, fluffy, sparkling silver-wire cluster garland.
 - Suit only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top, wide
   floor-length trousers.
 - 0.00-7.60 every 0.10 s beat exactly as written; nothing dropped, merged, stretched or added.
