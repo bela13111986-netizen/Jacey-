@@ -5,7 +5,7 @@ at the start like the reference girl; no steps; blazer buttoned, chest covered, 
 References: @image1 = assets/jacey_ref_mediakit_2026-12-25.jpg (face); @image2 =
 assets/refs_incoming/mediakit/jacey_suit_blue_sequin_2026-12-25.jpg (suit); @image3 =
 assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png (her page).
-After: Bella's original screenshot laid back over the page area locally, so the text stays sharp.
+No overlay afterwards (Bella, 25.12): the result goes to her exactly as generated.
 STATUS: draft for Bella. Nothing launched.
 
 PROMPT:
