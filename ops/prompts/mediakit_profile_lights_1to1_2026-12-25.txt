@@ -1,282 +1,302 @@
-JACEY MEDIA KIT — "PROFILE LIGHTS" 1:1 REMAKE — 14.50 s, 9:16 — Higgsfield Seedance 2.5
-Reference reel: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (12.12 s, 24 fps, one continuous
-shot, NO cuts). Broken down at 10 fps. Ending (10.00-14.50) from the second reel: assets/refs_incoming/mediakit/ref2_cabinet_tree_2026-12-25.mp4,
-its walk to camera and breath at 8.00-12.00 (no drawer, no tree, no heart, no wink).
-Added (Bella, 25.12): she brings a tree her own height and stands it on the floor beside her, then blows
-glitter off her open fist toward the lens.
-STATUS: v5 draft for Bella. Nothing launched.
+JACEY MEDIA KIT — "PROFILE LIGHTS" — 14.50 s, 9:16 — Higgsfield Seedance 2.5 — TEXT ONLY, NO VIDEO REFERENCE
+Motion source for 0.00-7.60: assets/refs_incoming/mediakit/ref_mediakit_2026-12-25.mp4 (broken down at 10 fps,
+described below beat by beat; the reel itself is NOT sent to the model, so nothing of the other girl's page can
+leak). 7.60-14.50: Bella's own ending (tree + glitter blown at the lens, face close).
+STATUS: v6 draft for Bella. Nothing launched.
 
 =====================================================================
 A. BLUEPRINT
 =====================================================================
-The original: a woman filmed full body against a plain white wall; a screenshot of her own Instagram profile
-laid over the footage. She climbs out of her own avatar circle, hangs warm fairy lights along the edges of
-the screen, tosses a Santa hat onto her avatar, takes a little light from it into her cupped hands where it
-becomes a glowing ball, snow starts, and the whole screen zooms in to her waist-up smiling into the lens.
-Our ending (Bella, 25.12) replaces the light/ball and zoom: Jacey brings in a Christmas tree her own height
-with a big cream velvet bow and stands it beside her, walks toward the camera and blows sparkling glitter
-off her open fist, with a real, natural smile (walk and breath from the second reel).
+Jacey climbs out of her own avatar on her real Instagram profile, hangs warm fairy lights around the edges of
+the screen, tosses a Santa hat onto her avatar (all of this 1:1 with the reference girl's movements and
+timing), then slides in a Christmas tree her own height with a big cream velvet bow, stands it beside her,
+dusts off her palms ("phew"), walks up close to the camera and blows sparkling glitter off her open palm
+across the whole screen, with a real, warm smile.
 
 Production:
-1. ONE Seedance 2.5 generation, 12 s: Jacey on a plain white wall, locked-off camera, full body, every
-   movement of the original girl on the original timing. No phone interface in the generation.
-2. Local, free: Jacey's real profile screenshot laid over the video with its colours untouched; the
-   "climbing out of the avatar" growth 0.00-1.60; the hat sitting on the avatar. No zoom: she walks to the camera herself.
+1. ONE Seedance 2.5 generation, 14.50 s, text + 4 images (no video reference): Jacey on a plain white wall,
+   locked-off camera.
+2. Local, free: Jacey's profile screenshot over the video, pixels and colours exactly as Bella's file, kept off
+   Jacey's face and body; the "climbing out of the avatar" growth 0.00-1.60; the hat aligned on the avatar.
 FINAL GOAL: a brand sees Jacey's real page (43.3K followers, 1.8M views in 30 days, reels with 2.9M / 4.4M /
-7M views) come alive: a living media kit.
+7M views) come alive: a living media kit, ending on her face.
 
 Brand layer:
-- Category: fashion & jewellery (the cobalt sequin suit, the silver hoops); festive / home decor.
-- Product moment: 9.60-12.80 the glitter on her open palm, blown toward the lens: in a brand version a body
-  shimmer / highlighter / glitter product, or any small product on her palm. The tree = home-decor slot.
+- Category: fashion & jewellery (cobalt sequin suit, silver hoops), beauty (glitter / shimmer), home decor
+  (the tree).
+- Product moment: 11.80-13.00, glitter on her open palm next to her face, blown at the lens: in a brand
+  version a shimmer / highlighter / glitter product or any small product on her palm.
 - Hook 0-2 s: Jacey climbing out of her own avatar on her real profile.
-- End frame 12.80-14.50: Jacey knees-up, smiling, the tree at frame right, the hat on the avatar, the lights
-  around the screen; the top third = her profile name and numbers.
+- End frame 13.00-14.50: her face large, smiling, glitter falling; the top of the frame = her profile name and
+  numbers.
 - Caption ends: "Brands: this could be your product. DM for collabs".
 
 =====================================================================
-B. TIMELINE MAP (absolute seconds, from the 10 fps breakdown)
+B. TIMELINE MAP (absolute seconds)
 =====================================================================
-0.00-1.60  climbs out of the avatar and steps down, two big steps and a high-knee step, lands
-1.60-2.60  crouches, sets the hat and the lights on the floor, untangles, rises with the string
-2.60-4.00  walks right, hangs the lights up the right edge and along the top
-4.00-5.60  faces camera with the loops, walks left, hangs the lights down the left edge
-5.60-6.50  bends down at bottom left, picks up the hat, rises
-6.50-7.60  swings and tosses the hat onto the avatar, watches it land, delighted
-7.60-9.60  slides a tree her own height in from the right edge, stands it beside her, dusts off her palms "phew"
+0.00-1.60  climbs out of the avatar and steps down, lands                     (1:1 reference)
+1.60-2.60  crouches, sets down the hat and the lights, rises with the string  (1:1 reference)
+2.60-4.00  hangs the lights up the right edge and along the top                (1:1 reference)
+4.00-5.60  faces camera with the loops, hangs the lights down the left edge   (1:1 reference)
+5.60-7.60  picks up the hat, tosses it onto the avatar, delighted              (1:1 reference)
+7.60-9.60  slides in the tree her own height, stands it beside her, dusts off her palms "phew"
 9.60-10.00 takes a pinch of glitter from her blazer pocket, closes her fist
-10.00-11.60 walks a few steps toward the camera, full body to knees-up (second reel's walk)
-11.60-12.80 raises the fist to her lips, opens the palm, blows: the glitter bursts out in all directions
-12.80-14.50 a real warm smile into the lens as the glitter falls, hold
+10.00-11.80 walks up close to the camera: from full body to chest-up, face large
+11.80-12.30 lifts the fist below her lips, opens the palm, breath in
+12.30-13.00 blows: glitter bursts across the whole screen
+13.00-14.50 real warm smile into the lens as the glitter falls, hold
 
 =====================================================================
-C. ASSET MAP
+C. ASSET MAP (upload in this order)
 =====================================================================
-@image1 = assets/jacey_ref_mediakit_2026-12-25.jpg, uploaded EXACTLY as it is (no crop, grade, retouch).
+@image1 = assets/jacey_ref_mediakit_2026-12-25.jpg, EXACTLY as it is (no crop, grade, retouch).
           Controls: her face, eyes, nose, lips, skin, hair, the light and glow on her face and skin, and the
-          silver hoop earrings. Never the outfit, the wall or the pose.
+          silver hoop earrings. Nothing else.
 @image2 = assets/refs_incoming/mediakit/jacey_suit_blue_sequin_2026-12-25.jpg (Bella's suit).
-          Controls ONLY the fabric, colour and sequins of the suit. Never a face, hair, skin, body, pose,
-          jewellery, rings, earrings, wall or floor from @image2. Changes vs @image2: a closed matching top
-          under the blazer, a classic hip-length blazer, trousers to the floor.
+          Controls ONLY the fabric, colour and sequins of the suit.
 @image3 = assets/refs_incoming/mediakit/tree_bow_ref_clean_2026-12-25.png (Bella's tree, app buttons covered).
-          Controls ONLY the tree: slim dark-green spruce with tiny warm-white lights and a big cream velvet
-          bow with long tails on top. Never the wall or the room from @image3. Size: her own height.
+          Controls ONLY the tree and its bow.
 @image4 = assets/refs_incoming/mediakit/glitter_ref_2026-12-25.jpg (Bella's glitter).
-          Controls ONLY the look of the glitter: fine flakes, silver-white and iridescent sparkles.
-@video1 = the reference reel cleaned locally: the woman cut out onto pure white (no profile, no text, no
-          numbers, no avatar), her face masked frame by frame; shown to Bella before any launch.
-          Controls ONLY body motion, steps, turns, hand actions and timing. Never a face, hair, clothes,
-          wall, phone screen, interface, text or numbers.
-Local overlay (never sent to the model) = assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png,
-          colours, brightness and every pixel left exactly as Bella's screenshot.
+          Controls ONLY the look of the glitter.
+[@image5 = Bella's fairy-light photo, when she sends it: controls ONLY the look of the fairy lights.]
+NOT sent to the model: the reference reels; the profile screenshot (laid over locally, untouched).
 
 =====================================================================
-D. GENERATION PROMPT — Seedance 2.5, 12 s, 9:16, 480p unless Bella names 720p
+D. GENERATION PROMPT
 =====================================================================
-REFERENCE ROLES — read first, obey in every frame:
-- @image1 = THE ONLY SOURCE of her face, eyes, nose, lips, skin, hair, the light and glow on her face, and
-  her silver hoop earrings. Upload order: first.
-- @image2 = THE ONLY SOURCE of the suit's fabric, colour and sequins. Nothing else from it: no face, hair,
-  skin, body, pose, hands, rings, earrings, wall or floor. Upload order: second.
-- @video1 (7.60 s, covers 0.00-7.60 only) = THE ONLY SOURCE of body motion, steps, turns, hand actions and
-  timing for 0.00-7.60, second by second. From 7.60 on, follow the text only. Nothing
-  else from it: no face, hair, skin, clothes, colours, wall, phone screen, interface, icons, story circles,
-  profile photo, username, text, letters or numbers. Everything in @video1 except the moving body is ignored.
-- The result shows ONLY: Jacey (@image1) in the suit (@image2), the Santa hat, the fairy lights, the glowing
-  the Christmas tree with the bow, the glitter, on a plain white wall. Nothing written anywhere in the frame.
-- @image3 = THE ONLY SOURCE of the Christmas tree and its cream velvet bow. Nothing else from it. Upload
-  order: third.
-- @image4 = THE ONLY SOURCE of how the glitter looks. Nothing else from it. Upload order: fourth.
-- Never merge faces: there is exactly one woman, and she is always the woman from @image1.
+REFERENCE ROLES — obey in every frame:
+- @image1 is THE ONLY SOURCE of her face, eyes, nose, lips, skin, hair, the light and glow on her face, and her
+  silver hoop earrings.
+- @image2 is THE ONLY SOURCE of the suit's fabric, colour and sequins. Nothing else from @image2: no face,
+  hair, skin, body, pose, hands, rings, earrings, wall or floor.
+- @image3 is THE ONLY SOURCE of the Christmas tree and its cream velvet bow. Nothing else from @image3: no
+  wall, curtain, room or light.
+- @image4 is THE ONLY SOURCE of how the glitter looks. Nothing else from @image4.
+- DO NOT use any reference as the first frame. There is exactly one woman, always the woman from @image1;
+  never merge faces.
 
-SHE ALWAYS means the woman in @image1. Her face, eyes, nose, lips, skin and hair exactly as in @image1 in
-every frame and from every angle. Her nose exactly as in @image1: large, prominent, with its own shape and
-hump; never smaller, never straightened, never refined. Her lips exactly as in @image1, never thinner. Chin,
-jawline, cheekbones and eye shape never changed. The light, warmth, glow and dewy sheen on her face and skin
-exactly as in @image1, bright from the front, never darker, greyer, more contrasty or more orange than
-@image1. Real living skin with pores and a light healthy sheen, never matte, waxy or plastic. Silver hoop
-earrings exactly as in @image1. The suit's fabric, colour and sequins exactly as in @image2; nothing else
-from @image2. @video1 gives ONLY her body motion, steps, turns, hand actions and timing; never take a face,
-hair, clothes, a wall, a phone screen, an interface, text or numbers from @video1. DO NOT use any reference
-as the first frame.
+IDENTITY: SHE ALWAYS means the woman in @image1. Her face, eyes, nose, lips, skin and hair exactly as in
+@image1 in every frame and from every angle, near or far. Her nose exactly as in @image1: large, prominent,
+with its own shape and hump; never smaller, never straightened, never refined. Her lips exactly as in @image1,
+never thinner. Chin, jawline, cheekbones and eye shape never changed. The light, warmth, glow and dewy sheen on
+her face and skin exactly as in @image1, bright from the front, never darker, greyer, more contrasty or more
+orange than @image1. Real living skin with pores and a light healthy sheen, never matte, waxy or plastic.
+Silver hoop earrings exactly as in @image1.
 
 ONE CONTINUOUS SHOT, 14.50 seconds, no cuts, no transitions.
 
-CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on, perfectly level. The whole
-frame is a plain smooth matte white wall, with a pale white floor line at the very bottom of the frame. She
-is full body, head to toe, about 60% of the frame height when standing, until 10.00; from 10.00 she walks a
-few steps toward the camera and ends knees-up, the tree still in frame. The camera never moves, never zooms, never tilts, never shakes.
+CAMERA: locked-off on a tripod at her chest height, 35mm lens, straight-on, perfectly level. The camera never
+moves, zooms, tilts or shakes. The whole frame is a plain smooth matte white wall with a pale white floor at
+the very bottom. Until 10.00 she is full body, head to toe, about 60% of the frame height when standing, never
+cropped. From 10.00 she walks up to the camera herself and from 11.80 she is chest-up, her face large in the
+upper middle of the frame, the top of her head about one tenth of the frame height from the top edge.
 
-LIGHT: soft, bright and even across the whole wall; her face always lit and glowing exactly as in @image1.
-The fairy lights are warm white, glow softly and are never brighter than her face.
+LIGHT: soft, bright and even on the whole wall and on her; her face always lit and glowing exactly as in
+@image1, including close to the lens. The fairy lights are bright, dense warm-white micro lights that sparkle,
+but never brighter than her face.
 
-WARDROBE (identical all 12 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
+WARDROBE (identical all 14.50 s), fabric exactly as in @image2: a cobalt-blue velvet suit covered in small
 flat sequins that softly catch the light.
-- Blazer: classic single-breasted cut, length to the hip bone (a normal classic blazer, not long), long
-  sleeves to the wrist, structured shoulders, closed with one button at the waist.
-- Under the blazer: a top in the same cobalt sequin fabric with a high round neckline that covers the chest
-  and collarbones completely; no skin visible between the lapels.
-- Trousers: high-waisted, wide-leg, the same cobalt sequin fabric, falling straight to the floor and
-  covering the shoes, the hem just touching the floor.
-- Silver hoops as in @image1. No rings, no bracelets, no necklace, no other jewellery.
-The sequins are small and stay fixed on the fabric: they only glint softly when she moves; they never
-flicker, crawl, boil or change size. The fabric moves like real heavy velvet.
+- Blazer: classic single-breasted cut, length to the hip bone, long sleeves to the wrist, structured shoulders,
+  closed with one button at the waist, a pocket on each side at the hip.
+- Under the blazer: a top in the same cobalt sequin fabric with a high round neckline covering the chest and
+  collarbones completely; no skin between the lapels.
+- Trousers: high-waisted, wide-leg, same fabric, straight to the floor, covering the shoes, hem touching the
+  floor.
+- Silver hoops as in @image1. No rings, bracelets, necklace or other jewellery.
+The sequins are small and fixed on the fabric; they only glint softly when she moves; they never flicker,
+crawl, boil or change size. The fabric moves like real heavy velvet.
 
-PROPS: a red velvet Santa hat with white fur trim and a white pompom; one long string of warm-white micro
-fairy lights on a thin clear wire, already glowing, coiled in a loose bundle. Exactly one hat and one string
-for the whole shot. Nothing appears or disappears; the tree waits just outside the right edge of the frame and is slid in at
-8.20; the glitter comes out of her blazer pocket at 9.70.
-- THE TREE, exactly as in @image3: a slim, real-looking dark-green spruce exactly her height, dense natural
-  needles, tiny warm-white lights glowing deep inside the branches, a big soft cream velvet bow at the top
-  with two long tails falling down the front; it stands on a small plain white stand. It slides easily on the floor.
-- THE GLITTER, exactly as in @image4: fine glitter flakes, silver-white with iridescent blue-green flecks.
+PROPS (exactly one of each for the whole shot):
+- Santa hat: red velvet, white fur trim, white pompom.
+- Fairy lights: one long string of bright warm-white micro lights on a thin clear wire, already glowing,
+  coiled in a loose bundle.
+- Christmas tree, exactly as in @image3: a slim, real-looking dark-green spruce exactly her height, dense
+  natural needles, tiny warm-white lights glowing deep inside the branches, a big soft cream velvet bow near
+  the top with two long tails falling down the front; on a small plain white stand. It waits just outside the
+  right edge of the frame until 7.80 and slides easily on the floor.
+- Glitter, exactly as in @image4: fine glitter flakes, silver-white with iridescent blue-green flecks, in her
+  right blazer pocket.
 
 HANDS AT THE START: the Santa hat in her RIGHT hand (frame left), held by the fur trim; the coil of lights in
-her LEFT hand (frame right). This stays until she sets them down at 1.90-2.00.
+her LEFT hand (frame right), against her stomach.
 
-ACTION — every beat at its exact time; nothing dropped, merged, stretched, slowed, sped up or added:
-0.00-0.10  She is crouched low at frame upper left of centre, knees bent, as if sitting on a ledge, the hat
-           in her right hand at her hip, the coil of lights in her left hand against her stomach; head down,
-           looking at where she will step.
-0.10-0.30  She pushes up out of the crouch, stepping her right foot forward and down; torso leaning forward,
-           hat swinging slightly out to frame left.
-0.30-0.50  Standing half-up, knees still soft, she steps down with her left foot; the coil of lights held in
-           front of her stomach; eyes on her feet; a focused, playful little smile.
-0.50-0.80  Big step down with her right foot toward frame lower left, left leg trailing; her right arm with
-           the hat swings out to frame left for balance; shoulders relaxed.
-0.80-1.10  Her left knee lifts and she steps down again, torso leaning to frame left, hat held out wide at
-           hip height, lights against her body; head down.
-1.10-1.40  Weight on the left leg, her right knee lifts high, almost to hip height, for one more step down;
-           her chin dips, eyes on the floor.
-1.40-1.60  She steps down onto the right foot and lands, feet apart, knees bent; her right arm swings the hat
-           out to frame left at shoulder height; the coil of lights in her left hand hangs at her side; a quick
-           pleased breath.
-1.60-1.80  She drops straight into a deep crouch, knees bent wide, back straight, looking down at the floor.
-1.80-1.90  Crouched, she sets the hat down on the floor at frame bottom-left with her right hand.
-1.90-2.00  She drops the coil of lights onto the floor in front of her, slightly to frame right, with her
-           left hand.
-2.00-2.30  Still crouched, both hands go into the pile of lights, finding one end and loosening the coil;
-           head down, concentrating.
+ACTION — every beat at its exact time; nothing dropped, merged, stretched, slowed, sped up or added.
+(Frame left / frame right = as seen by the camera. When she faces the camera her RIGHT hand is on frame left.)
+
+0.00-0.10  She is crouched low at frame upper left of centre, as if sitting on a small ledge, knees drawn up,
+           the hat resting on her right knee in her RIGHT hand, the coil of lights in her lap in her LEFT hand.
+           Head bowed, eyes on the floor below her; a small, focused, playful half-smile.
+0.10-0.20  She leans forward and down toward frame lower left, weight moving onto her feet; her right foot
+           reaches out and down.
+0.20-0.30  She pushes up out of the crouch; the hat swings slightly out to frame left; the coil of lights
+           stays pressed to her stomach.
+0.30-0.40  Half standing, knees soft, she places her right foot down a step lower; her torso leans forward;
+           eyes still on her feet.
+0.40-0.50  Her left knee bends and lifts; she steps down with the left foot; her right arm with the hat drifts
+           out to frame left for balance.
+0.50-0.60  Left foot lands a step lower; her body grows lower in the frame; head bowed, chin down.
+0.60-0.70  Weight shifts onto the left foot; the coil of lights lifts to chest height in her left hand.
+0.70-0.80  Her right leg straightens down to the next step; her left knee starts to lift.
+0.80-0.90  Left knee lifted, she steps down again; her right arm holds the hat out wide at hip height, elbow
+           soft.
+0.90-1.00  Left foot lands; torso leans a little toward frame left; her head tilts slightly toward frame right,
+           eyes on the floor.
+1.00-1.10  Weight on the left leg; her right knee begins to lift.
+1.10-1.20  Right knee rising toward hip height; the hat still held out to frame left.
+1.20-1.30  Right knee at hip height, foot hanging, a big stepping-down movement; chin dips.
+1.30-1.40  She reaches the right foot down to the floor; the coil of lights stays at her stomach.
+1.40-1.50  Right foot lands on the floor, a springy landing; her right arm swings the hat out to frame left at
+           shoulder height.
+1.50-1.60  Both feet on the floor, apart, knees bent; the hat out at shoulder height on frame left, the coil of
+           lights hanging at her left side; a quick pleased breath, the half-smile widening a little.
+1.60-1.70  She bends her knees and drops toward the floor, lowering the hat toward frame bottom-left.
+1.70-1.80  In a deep crouch, back straight, she sets the hat down on the floor at frame bottom-left with her
+           right hand.
+1.80-1.90  Still crouched, she lets go of the hat and drops the coil of lights onto the floor in front of her,
+           slightly to frame right, with her left hand.
+1.90-2.00  Both hands go to the pile of lights; head down, looking at the pile.
+2.00-2.10  Her fingers search the coil for one end; lips softly pressed, concentrating.
+2.10-2.20  She finds the end and loosens a few loops.
+2.20-2.30  She holds the end in both hands; her weight shifts forward onto her feet.
 2.30-2.40  She starts to rise, still bent at the hips, both hands holding the end of the string.
-2.40-2.60  She rises to standing, bent slightly forward, both hands holding the string at waist height,
-           turning toward frame right; the rest of the string trails back to the pile.
-2.60-3.00  She walks toward frame right with two long relaxed strides, the string in both hands at chest
-           height, looking down at it; the string unrolls across the floor behind her.
-3.00-3.10  At the right side of the frame, mid-stride, she raises the arm on the frame-right side of her body
-           and reaches up toward the top right corner of the wall.
-3.10-3.40  On her toes, that arm fully stretched up, she presses the lights against the wall at the top
-           right corner; her other hand at her waist feeds the string; her face turned up to her hand, lips
-           softly parted in concentration.
-3.40-3.70  Her raised hand runs the lights along the top edge of the wall toward the centre while her body
-           stays at the right edge; the lights now hang down the whole right edge of the wall and glow.
+2.40-2.50  Rising, bent slightly forward, hands at waist height; she turns her body toward frame right.
+2.50-2.60  Standing, turned toward frame right, she takes the first step; the string trails back to the pile.
+2.60-2.70  Long relaxed stride toward frame right, the string held in both hands at chest height; eyes on it.
+2.70-2.80  Second stride; the string unrolls across the floor behind her.
+2.80-2.90  Third stride; she nears the right side of the frame.
+2.90-3.00  Last step; her face lifts toward the top right corner of the wall.
+3.00-3.10  Mid-stride at the right side of the frame, she raises the arm on the frame-right side of her body
+           toward the top right corner.
+3.10-3.20  She rises onto her toes, that arm stretching up; her other hand at her waist feeds the string.
+3.20-3.30  Arm fully stretched, she presses the lights against the wall at the top right corner; face turned up
+           to her hand, lips softly parted.
+3.30-3.40  The lights now hang down the right edge of the wall, glowing.
+3.40-3.50  Her raised hand runs the lights along the top edge toward the centre.
+3.50-3.60  Still on her toes, she keeps running the lights along the top edge; her gaze follows her hand.
+3.60-3.70  The lights glow along the top right part of the top edge; she comes down off her toes.
 3.70-3.80  She lowers that arm.
-3.80-4.00  She turns to face the camera, standing right of centre, gathering the remaining string in both
-           hands at her chest; loops of lights hang over her forearms and down the front of her suit to the
-           floor.
-4.00-4.40  Facing camera, both hands at chest height sort the loops; she glances down at her hands, a
-           calm, content little smile; a light now runs across the whole top edge of the wall.
-4.40-4.60  She turns toward frame left and starts to walk, hands still at her chest with the loops.
-4.60-4.80  Walking toward frame left, she raises the arm on the frame-left side of her body.
-4.80-5.00  At the left side of the frame, she reaches up to the upper left of the wall, about one third of the
-           frame height from the top, and presses the lights against the wall.
-5.00-5.30  Arm stretched up and to frame left, in a long stride, she runs the lights down the left edge of the
-           wall; she looks up at her hand.
+3.80-3.90  She turns toward the camera, standing right of centre.
+3.90-4.00  Facing the camera, she gathers the rest of the string in both hands at chest height; loops hang over
+           her forearms and down the front of her suit to the floor.
+4.00-4.10  Both hands at chest height sort the loops; she glances down at her hands.
+4.10-4.20  A calm, content little smile; she shakes one loop free.
+4.20-4.30  The lights now glow along the whole top edge of the wall.
+4.30-4.40  She lifts her eyes and turns her head toward frame left.
+4.40-4.50  She turns her body toward frame left, loops still over her forearms.
+4.50-4.60  First step toward frame left.
+4.60-4.70  Walking toward frame left, she raises the arm on the frame-left side of her body.
+4.70-4.80  The arm rises past her shoulder.
+4.80-4.90  At the left side of the frame she reaches up to the upper left of the wall, about one third of the
+           frame height from the top.
+4.90-5.00  She presses the lights against the wall there.
+5.00-5.10  In a long stride, arm stretched up and to frame left, she starts running the lights down the left
+           edge of the wall; she looks up at her hand.
+5.10-5.20  The lights run further down the left edge.
+5.20-5.30  The lights reach the lower part of the left edge.
 5.30-5.40  The lights now frame all four edges of the wall like a glowing border.
-5.40-5.60  She lowers her arm and steps toward the bottom left corner, looking down at the hat.
-5.60-6.00  She bends forward at the hips and knees and reaches down to the hat on the floor at frame
-           bottom-left with her right hand.
-6.00-6.20  Crouched, her right hand picks the hat up by the fur trim.
-6.20-6.40  She rises with the hat held low in her right hand by her right thigh, the pompom hanging down.
-6.40-6.60  Standing at frame left of centre, she turns her body slightly toward frame upper left and looks up
-           at the upper left of the wall.
-6.60-6.90  She swings the hat down and back once, a playful little smile, eyes on the upper left.
-6.90-7.00  She tosses the hat up toward frame upper left with an easy underhand flick of her right arm.
+5.40-5.50  She lowers her arm.
+5.50-5.60  She steps toward the bottom left corner, looking down at the hat on the floor.
+5.60-5.70  She starts to bend forward at the hips and knees.
+5.70-5.80  Bending deeper, her right hand reaches down toward the hat.
+5.80-5.90  Bent low, her fingertips near the hat.
+5.90-6.00  Her right hand takes the hat by the fur trim.
+6.00-6.10  Crouched, she lifts the hat off the floor.
+6.10-6.20  She starts to rise, the hat held low in her right hand.
+6.20-6.30  Rising, the hat at her right thigh, the pompom hanging down.
+6.30-6.40  Standing at frame left of centre, the hat low at her side.
+6.40-6.50  She turns her body slightly toward frame upper left and looks up at the upper left of the wall.
+6.50-6.60  A playful little smile; she shifts her weight.
+6.60-6.70  She swings the hat down and back.
+6.70-6.80  The hat at the back of the swing, low behind her right hip.
+6.80-6.90  She swings it forward and up.
+6.90-7.00  At chest height she lets the hat go with an easy underhand flick toward frame upper left.
 7.00-7.10  The hat flies up past her shoulder toward the upper left.
-7.10-7.20  The hat reaches the upper left and comes to rest hanging on the wall, its centre about one fifth
-           of the frame width from the left edge and one eighth of the frame height from the top; it stays
-           there, completely still, for the rest of the shot.
-7.20-7.60  Her right arm stays raised high after the throw, her head tilted back, watching the hat; a
-           delighted closed-lip smile, eyebrows lifting slightly: "it landed".
-7.60-7.80  She lowers her right arm; her eyes leave the hat; she turns toward frame right.
-7.80-8.20  She walks two light steps to the right edge of the frame, bends a little and takes hold of the
-           Christmas tree just outside the edge with both hands: one on the trunk under the lowest branches,
-           one on the rim of its white stand.
+7.10-7.20  The hat comes to rest hanging on the wall at the upper left, its centre about one fifth of the frame
+           width from the left edge and one eighth of the frame height from the top; it never moves again.
+7.20-7.30  Her right arm stays raised high after the throw, her head tilted back, watching the hat.
+7.30-7.40  A delighted closed-lip smile spreads, eyebrows lifting slightly: "it landed".
+7.40-7.50  Arm still up, she holds the moment, eyes on the hat.
+7.50-7.60  She starts to lower her arm, still smiling at the hat.
+
+7.60-7.80  Her arm comes down; her eyes leave the hat; she turns toward frame right.
+7.80-8.20  She walks two light steps to the right edge of the frame, bends a little and takes hold of the tree
+           just outside the edge with both hands: one on the trunk under the lowest branches, one on the rim of
+           its white stand.
 8.20-8.90  Walking backwards in small steps, she slides the tree in along the floor by its stand, the tree
            tilting a little toward her and swaying; a small effort in her shoulders, lips pressed in a smile.
 8.90-9.20  She sets it upright at frame right, right beside her, and gives it one small nudge to stand
            straight; the branches settle with a soft bounce. From now on the tree never moves.
-9.20-9.60  She steps back half a step and brushes her palms against each other twice, quick and light, as
-           if dusting them off; a small relieved exhale through the lips, "phew, done", and a satisfied little
+9.20-9.60  She steps back half a step and brushes her palms against each other twice, quick and light, as if
+           dusting them off; a small relieved exhale through the lips, "phew, done", and a satisfied little
            smile at the tree.
 9.60-9.80  She turns to the camera; her right hand slips into the right pocket of her blazer.
 9.80-10.00 She takes out a small pinch of glitter and closes her hand around it into a loose fist.
-10.00-11.60 She walks a few relaxed steps straight toward the camera, the loose fist held in front of her chest,
-           eyes on the lens, an easy smile, as if walking up to a friend; she grows from full body to
-           knees-up; the tree stays standing at frame right behind her.
-11.60-11.90 She stops, lifts the fist to just below her lips, turns it palm up and opens it: the glitter lies
-           on her flat palm, sparkling.
-11.90-12.10 Her eyes on the lens over her palm; a small breath in through the nose.
-12.10-12.80 She blows once across her palm, lips softly rounded, cheeks not puffed. The glitter bursts off her
-           palm as thousands of tiny separate sparkling flakes that scatter outward in every direction —
-           toward the lens, up, to the sides and over her shoulders — each flake catching the light and
-           twinkling, tumbling and turning in the air, like the sparkle of a real handful of glitter blown off
-           a palm. It is not a cloud, not smoke, not dust, not fog: the air stays clear between the flakes.
-12.80-13.60 The flakes slowly drift and fall around her, glinting and flickering as they turn; a few land on
-           her shoulders and sleeves; none cover her eyes or face. A real, warm smile spreads across her face,
-           lips closed or just parted, a tiny breath of a laugh; eyes on the lens.
-13.60-14.50 Hold: knees-up in front of the tree, a tiny head tilt to her right, the same soft genuine smile
-           into the lens, gentle breathing; the last flakes sparkle as they float down. The shot ends on this
-           frame; nothing more happens.
+10.00-10.60 She starts walking straight toward the camera, relaxed and unhurried, the loose fist in front of her
+           chest, eyes on the lens, an easy smile, as if walking up to a friend.
+10.60-11.20 Step after step toward the camera; she grows in the frame from full body to waist-up; the tree stays
+           standing behind her at frame right, the lights and the hat stay where they are.
+11.20-11.80 Last steps; she stops close to the lens: chest-up, her face large in the upper middle of the frame.
+11.80-12.00 She lifts the loose fist to just below her lips and turns it palm up.
+12.00-12.10 She opens her fingers: the glitter lies on her flat palm, sparkling, beside her chin.
+12.10-12.30 Her eyes on the lens over her palm; a small breath in through the nose.
+12.30-13.00 She blows once across her palm, lips softly rounded, cheeks not puffed. The glitter bursts off her
+           palm as thousands of tiny separate sparkling flakes that scatter outward in every direction and fill
+           the whole screen, toward the lens, up, to the sides and past her shoulders; each flake catches the
+           light and twinkles, tumbling and turning in the air, like a real handful of glitter blown off a palm.
+           It is not a cloud, not smoke, not dust, not fog: the air stays clear between the flakes, and her face
+           stays clearly visible through them.
+13.00-13.80 The flakes slowly drift and fall across the whole frame, glinting as they turn; a few land on her
+           shoulders and sleeves; none cover her eyes. A real, warm smile spreads across her face, lips closed or
+           just parted, a tiny breath of a laugh; eyes on the lens.
+13.80-14.50 Hold: chest-up, face large, a tiny head tilt to her right, the same soft genuine smile into the lens,
+           gentle breathing; the last flakes sparkle as they float down. The shot ends on this frame.
 
-NEGATIVE: no phone screen, no Instagram interface, no text, letters, numbers or logos anywhere; no other
-people; no second hat, no second light string; nothing appearing from nowhere (the tree is slid in from
-the right edge at 8.20-8.90, the glitter comes from her pocket at 9.80); no camera move, no zoom, no cut, no shake (she walks to the camera, the camera stays still);
-no glitter on her face, no glitter covering her eyes, no puffed cheeks, no exaggerated blowing;
-no glitter cloud, no smoke, no fog, no dust haze, no blurry glow; no tree growing, shrinking or appearing
-by itself; the tree is exactly her height and never moves after 9.20; no ornaments other than the bow and
-lights; no wink, no heart drawn, no drawer, no glowing ball; no face change, no different woman, no nose change, no
-thinner lips; no dark, grey or orange face; no plastic or waxy skin; no deep neckline, no bare chest, no
-cleavage, no skin between the lapels; no long or oversized blazer; no cropped trousers; no flickering,
-crawling or boiling sequins; no rings or bracelets; no overacting, no wide-open mouth, no wink, no grimace;
-no extra fingers or merged hands; the hat never floats except during the throw and never moves once it lands;
-the lights never change shape once hung.
+EXPRESSION RULES: everything natural and alive, never acted. Small real smiles that come from what she is doing
+(concentrating on the lights, pleased the hat landed, relieved the tree is up, delighted by the glitter). No
+mugging, no wink, no grimace, no wide-open mouth, no pout.
+
+NEGATIVE: no phone screen, no Instagram interface, no text, letters, numbers or logos anywhere; no other people;
+no second hat, light string or tree; nothing appearing from nowhere (the tree is slid in from the right edge at
+8.20-8.90, the glitter comes from her pocket at 9.80); no camera move, zoom, cut or shake (she walks to the
+camera, the camera stays still); no face change, no different woman, no nose change, no thinner lips; no dark,
+grey or orange face; no plastic or waxy skin; no deep neckline, bare chest or cleavage; no long or oversized
+blazer; no cropped trousers; no flickering, crawling or boiling sequins; no rings or bracelets; no glitter cloud,
+smoke, fog, dust haze or blurry glow; no glitter covering her eyes or stuck on her face; no puffed cheeks; no
+tree growing, shrinking or moving by itself, no ornaments on it other than the bow and its lights; the hat never
+floats except during the throw and never moves once it lands; the lights never change shape once hung; no extra
+fingers or merged hands.
 
 HARD RULES
-- Seedance 2.5, one shot, 14.50 s, locked-off camera, full body, plain white wall.
-- Face, nose, lips, skin and face light only from @image1, exactly as in the photo.
-- Suit fabric only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top,
-  wide floor-length trousers.
-- Motion and timing exactly as @video1 and the beats above; nothing dropped, merged, stretched or added.
-- Exactly one hat, one light string; the hat ends hanging at the upper left; the tree (exactly @image3, her
-  height) is slid in and stands at frame right from 9.20; the glitter (exactly @image4) comes from her
-  blazer pocket and bursts off her open palm in separate sparkling flakes at 12.10-12.80.
-- Natural and alive, never acted: real small smiles, no mugging.
+- Seedance 2.5, one shot, 14.50 s, locked-off camera, plain white wall, no video reference.
+- Face, nose, lips, skin and face light only from @image1, exactly as in the photo, near and far.
+- Suit only from @image2: cobalt sequin velvet, classic hip-length blazer, closed matching top, wide
+  floor-length trousers.
+- 0.00-7.60 every 0.10 s beat exactly as written; nothing dropped, merged, stretched or added.
+- Tree exactly @image3, her height, slid in, standing at frame right from 9.20.
+- Glitter exactly @image4, bursting off her open palm in separate sparkling flakes over the whole screen at
+  12.30-13.00; her face large and clear at the end.
 
 =====================================================================
 E. ASSEMBLY GUIDE (local, free)
 =====================================================================
-1. Canvas 9:16 white. 0.00-1.60: Jacey's layer grows from the avatar circle of the screenshot (about 14%
-   size, centred on the avatar) to 100% at her standing place, ease-out, as in the original.
-2. The screenshot over the whole frame with multiply blend, pixels and colours exactly as Bella's file
-   (no darkening, no colour change); Jacey's face and body kept clear of the overlay so her face stays
-   exactly as generated.
-3. Hat: if the generated hat does not land exactly on the avatar, cut the hat out of the generated frames
-   and place it on the avatar from 7.20 on.
+1. Canvas 9:16 white. 0.00-1.60: Jacey's layer grows from the avatar circle of the screenshot (about 14% size,
+   centred on the avatar) to 100% at her standing place, ease-out, as in the reference.
+2. The screenshot over the whole frame (multiply), pixels and colours exactly as Bella's file; Jacey, the
+   tree and the glitter kept clear of the overlay so her face stays exactly as generated.
+3. Hat: if the generated hat does not land exactly on the avatar, cut it from the generated frames and place it
+   on the avatar from 7.20 on.
 4. No zoom: the screenshot stays full frame and still while she walks up to the camera.
 5. Sound: Bella adds music in Instagram, or the original's music on request.
 
 =====================================================================
-F. CONSISTENCY NOTES / HONEST PRODUCTION CHECK
+F. HONEST PRODUCTION CHECK
 =====================================================================
-- Timing: with @video1 close to the original; without it 0.2-0.5 s drift is likely.
-- @video1 may leak the other girl's profile interface into the picture; the prompt forbids it, but it can
-  happen. Then the generation fails the goal.
-- Sequins in AI video can shimmer; held down by the prompt, not guaranteed.
-- Motion reference = cleaned first reel 0.00-7.60 + cleaned second reel's walk-up and breath, joined.
-- Glitter is a fine particle effect; the model may make it thicker or thinner than asked.
-- @video1 covers only 0.00-7.60 (cleaned first reel). 7.60-14.50 is text only, by Bella's choice:
-  tree, palms, walk, glitter. Its timing may drift a little.
-- 14.50 s is close to Seedance's 15 s ceiling.
+- Without a video reference the model follows text: the order of the beats is reliable, exact 0.1 s timing is
+  not; expect 0.2-0.5 s drift in places.
+- 14.50 s with this many actions is dense; the model may shorten or simplify small beats (for example one fewer
+  step coming down, or a shorter light-hanging).
+- Glitter is a fine particle effect; it may come out thicker or thinner than asked.
 - Close to the lens the face must stay exactly as @image1; this is where any drift shows most.
-- The frosty edges on the profile cards in the original are not reproduced; only falling snow.
+- Sequins in AI video can shimmer; held down by the prompt, not guaranteed.
+- 480p is enough because there is no zoom; 720p gives a sharper close-up face.
