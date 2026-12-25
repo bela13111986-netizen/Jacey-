@@ -374,3 +374,5 @@ F. HONEST PRODUCTION CHECK
 - Close to the lens the face must stay exactly as @image1; this is where any drift shows most.
 - Sequins in AI video can shimmer; held down by the prompt, not guaranteed.
 - 480p is enough because there is no zoom; 720p gives a sharper close-up face.
+
+RESULT 25.12: job 4c83bc73 NSFW-blocked (refunded). Retry 1803ea5c (screenshot only as start_image, no @image6 ref, no "bare chest/cleavage" words) NSFW-blocked again (refunded). Likely trigger: the screenshot itself (many close-up faces in the grid).
