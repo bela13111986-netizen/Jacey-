@@ -13,8 +13,11 @@ Edit the input video. Keep everything in it exactly as it is: the woman, every m
 camera, the fairy lights, the Santa hat, the Christmas tree with the bow, the glitter, the framing and the
 light. Change only these three things:
 
-1. BACKGROUND: replace the plain white wall and floor with the Instagram profile page from image 1, filling
-the whole frame, flat and still, exactly as in image 1: the same layout, colours and brightness, never darker.
+1. BACKGROUND, FROM THE FIRST FRAME TO THE LAST (0.00-18.00): replace the plain white wall and floor with
+the Instagram profile page from image 1, filling the whole frame edge to edge, flat and still, exactly as in
+image 1: the same layout, text, avatar, highlights, grid, colours and brightness, never darker. The page is
+there in every single frame, including the close-up at the end behind her face and shoulders. There is never
+an empty white wall, an empty room, a floor or a corner: she moves over her page, not through a room.
 The woman is in front of the page. The fairy lights hang around the edges of the page, the Santa hat lands on
 the round profile photo (avatar) at the upper left, the tree stands on the page at frame right.
 
@@ -30,4 +33,4 @@ closed matching high-neck top underneath; the chest and cleavage are fully cover
 
 Her face exactly as in image 2 and as in the input video: same nose (large, prominent, with its hump), same
 lips, same eyes, same skin and the same bright glow on the face; never changed, never darker.
-No text other than the page in image 1; no steps, no stairs, no ledge, no extra objects, no extra people.
+No text other than the page in image 1; no empty white wall or room at any moment; no steps, no stairs, no ledge, no extra objects, no extra people.
