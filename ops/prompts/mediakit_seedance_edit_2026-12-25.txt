@@ -1,0 +1,38 @@
+JACEY MEDIA KIT — SEEDANCE 2.5 VIDEO EDIT of v1 — 18 s, 9:16, 480p
+Base video @video1: renders/mediakit/mediakit_profile_lights_seedance_raw_2026-12-25.mp4 (Bella: "все идеально").
+Change ONLY (Bella, 25.12): her profile page as the background in every frame; she climbs out of her avatar
+at the start like the reference girl; no steps; blazer buttoned, chest covered, no rings.
+References: @image1 = assets/jacey_ref_mediakit_2026-12-25.jpg (face); @image2 =
+assets/refs_incoming/mediakit/jacey_suit_blue_sequin_2026-12-25.jpg (suit); @image3 =
+assets/refs_incoming/mediakit/jacey_profile_screenshot_2026-12-25.png (her page).
+After: Bella's original screenshot laid back over the page area locally, so the text stays sharp.
+STATUS: draft for Bella. Nothing launched.
+
+PROMPT:
+Edit @video1. Keep everything in @video1 exactly as it is: the woman, every movement and its timing, the
+camera, the framing, the fairy lights, the Santa hat, the Christmas tree with its bow, the glitter and the
+light on her face. Change only these four things:
+
+1. BACKGROUND, EVERY FRAME 0.00-18.00: replace the white wall and floor with her Instagram profile page
+exactly as in @image3, filling the whole frame edge to edge, flat and still like a phone screen: the same
+layout, text, round avatar photo at the upper left, highlights, grid, colours and brightness, never darker.
+The page is behind her in every frame, also behind her face in the close-up at the end. Never a white wall,
+an empty room, a floor or a corner. The fairy lights hang around the edges of the page, the Santa hat lands
+on the round avatar photo at the upper left, the tree stands on the page at frame right.
+
+2. NO STEPS: the white steps at frame left are gone in every frame; there is only the page there.
+
+3. THE START, 0.00-1.60, she climbs out of her avatar: 0.00-0.30 she is tiny, about one seventh of her size,
+sitting inside the round avatar photo of @image3 at the upper left, the hat in her right hand, the lights in
+her left hand. 0.30-0.60 she climbs out over the lower edge of the avatar circle, growing to full size, and
+sits on that edge, legs hanging down. 0.60-1.30 she leans forward and slides down off the edge. 1.40-1.60 she
+hops down and lands on her feet, knees bent, the hat swung out to frame left. From 1.60 on, everything is
+exactly as in @video1.
+
+4. CLOTHES: the cobalt sequin blazer, fabric exactly as in @image2, is buttoned in every frame, with a closed
+matching high-neck top underneath; chest and cleavage fully covered in every frame. Bare fingers, no rings.
+
+Her face exactly as in @image1 and @video1: the same nose (large, prominent, with its hump), the same lips,
+eyes and skin, the same bright glow on her face; never changed, never darker.
+No text other than her page from @image3; no white wall or room; no steps, stairs or ledge; no extra objects
+or people.
