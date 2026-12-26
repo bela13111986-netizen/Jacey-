@@ -1,0 +1,89 @@
+PORTRAIT MIMIC — 1:1 remake of Bella's reference reel (27.12)
+Reference video: assets/refs_incoming/portrait_mimic/ref_portrait_mimic_2026-12-27.mp4
+(720x1280, 30 fps, 10.10 s, ONE continuous shot, no cuts — verified with scene detection, broken down at 12 fps)
+Face: assets/jacey_MASTER_2026-12-13.jpg (default master; Bella may name another photo)
+Model: Seedance 2.5, 9:16, 480p, 10 s. STATUS: NOT LAUNCHED — waiting for Bella's approval + "да".
+
+=== BREAKDOWN @12 fps (frame = left/right as seen on screen; "her right" = screen-left) ===
+CAMERA: one take, eye level, ~85 mm look, shallow depth of field, bokeh behind.
+0.00–4.60 medium close-up (head + top of shoulders), very slow drift; 4.60–6.00 slow push-in to a tight
+face close-up (forehead to chin fills frame); 6.00–10.10 tight close-up, only micro handheld drift.
+
+0.00–0.33  Open-mouth laughing smile, upper teeth fully visible, head tilted to screen-right, eyes on lens. Cause: she is delighted, mid-laugh.
+0.33–0.58  Her RIGHT hand rises into frame from bottom screen-left, fingertips reach the hair at her right temple. Smile holds.
+0.58–0.92  Fingers tuck a loose strand behind her right ear; head straightens slightly; big smile, eyes on lens.
+0.92–1.08  Smile softens, eyelids close slowly (her left eye a hair earlier) — a slow soft blink, lips start closing.
+1.08–1.42  Eyes reopen half; lips close and push forward, tip of tongue briefly touches the centre of the lower lip; chin dips, gaze up into the lens through lashes. Cause: playful tease.
+1.42–1.92  Upper teeth gently catch the lower lip (soft lip bite), one mouth corner lifts; head tilts slowly to screen-left; hand still resting by her ear.
+1.92–2.33  Hand slides down and exits bottom screen-left; lip bite relaxes; head turns a touch toward screen-right.
+2.33–2.58  Releases the lip, smile grows, teeth show.
+2.58–3.25  Breaks into an open laugh: head tips to screen-left (2.67) then swings to a screen-right tilt (2.83–3.25), chin up, eyes on lens. Cause: genuine amusement.
+3.25–3.42  Eyes squeeze shut with the laugh, head tilts further screen-right.
+3.50–4.17  Eyes open looking OFF-camera to screen-right and slightly up, head turned three-quarter to screen-right, bare shoulder line visible, laughing smile — as if someone off-camera made her laugh.
+4.17–4.42  Laugh fades, slow blink (eyes closed 4.25–4.42) while head turns back toward the lens.
+4.42–4.67  Eyes open on the lens, smile with teeth slightly showing, head tilted screen-left.
+4.67–5.25  Smile melts into a soft closed-mouth half smile, lips together, chin slightly down, steady confident gaze. Push-in starts.
+5.25–6.00  Still, calm, confident gaze into the lens, lips closed and relaxed, head tilted screen-left. Push-in continues.
+6.00–6.33  Slow blink (closed 6.08–6.25), face turns more frontal.
+6.33–6.83  Eyes open, chin lifts slightly, lips softly parted, gaze slightly down into the lens. Cause: quiet self-assurance.
+6.83–7.00  Slow blink (closed).
+7.00–7.33  Eyes open, chin up, lips parted, tiny head turn screen-right.
+7.33–8.00  Head turns three-quarter to screen-left, lips parted, then mouth corners lift into a soft smile (7.67–8.00).
+8.00–8.17  Soft smile, front teeth barely visible.
+8.17–8.33  Slow blink (closed 8.17–8.25) with the smile.
+8.33–8.67  Eyes open on the lens, small smile with a hint of teeth, head tilts further screen-left.
+8.67–9.25  Head returns toward frontal, smile settles closed and soft.
+9.25–10.10 Holds: closed-lip soft smile, warm confident gaze into the lens. End on this still frame.
+
+=== PROMPT (Seedance 2.5) ===
+REFERENCES (load in this order):
+@image1 = Jacey Moretti, the ONLY face. SHE ALWAYS means @image1.
+@video1 = Bella's reference clip with the face masked. Use @video1 ONLY for camera, timing, head motion,
+hand motion and the order of facial expressions. Never take face, hair, skin, clothes, location or light from @video1.
+DO NOT use any reference as the first frame.
+
+IDENTITY LOCK: her face exactly as in @image1 in every frame — same eyes, brows, nose, lips, jaw, chin, skin.
+Her nose exactly as in @image1: never smaller, never straightened or refined. Lips exactly as in @image1, never thinner.
+Hair exactly as in @image1. Clothes exactly as in @image1. Light, colours, background and look exactly as in @image1,
+the face bright from the front with the same dewy sheen, never darker or greyer than @image1.
+Real living skin with pores and a light healthy sheen; never plastic, waxy or doll-like. No beauty filter.
+
+SHOT: ONE continuous 10-second take, vertical 9:16, eye level, portrait lens look, soft background bokeh.
+0–4.6 s medium close-up (head and top of shoulders) with a very slow drift; 4.6–6.0 s slow push-in to a tight
+face close-up; 6.0–10.0 s hold the tight close-up with only micro handheld drift. No cuts. Shot count = 1.
+
+TIMELINE (screen-left = her right):
+0.00–0.33 She laughs with an open-mouth smile, upper teeth visible, head tilted to screen-right, eyes on the lens.
+0.33–0.58 Her right hand rises into frame from bottom screen-left; fingertips reach the hair at her right temple.
+0.58–0.92 Her fingers tuck a loose strand behind her right ear; head straightens slightly; big smile, eyes on the lens.
+0.92–1.08 Smile softens; a slow soft blink; lips begin to close.
+1.08–1.42 Eyes half reopen; lips close and push forward, the tip of her tongue lightly touches the centre of her lower lip; chin dips; she looks up into the lens through her lashes, playful.
+1.42–1.92 Her upper teeth gently catch her lower lip in a soft bite, one mouth corner lifts; head tilts slowly to screen-left; her hand still rests by her ear.
+1.92–2.33 Her hand slides down and leaves frame at bottom screen-left; the lip bite relaxes; head turns a touch to screen-right.
+2.33–2.58 She releases her lip; the smile grows and her teeth show.
+2.58–3.25 She breaks into a genuine open laugh: head tips to screen-left, then swings into a screen-right tilt, chin up, eyes on the lens.
+3.25–3.42 Her eyes close with the laugh; head tilts further to screen-right.
+3.42–4.17 Eyes open looking off-camera to screen-right and slightly up; head turned three-quarter to screen-right; still laughing softly, as if someone beside the camera made her laugh.
+4.17–4.42 The laugh fades; a slow blink while her head turns back toward the lens.
+4.42–4.67 Eyes open on the lens; smile with teeth slightly showing; head tilted to screen-left.
+4.67–5.25 The smile melts into a soft closed-mouth half smile; chin slightly down; steady confident gaze. Push-in begins.
+5.25–6.00 Still and calm, confident gaze into the lens, lips closed and relaxed, head tilted to screen-left.
+6.00–6.33 Slow blink; her face turns more frontal.
+6.33–6.83 Eyes open; chin lifts slightly; lips softly parted; quiet self-assured gaze down into the lens.
+6.83–7.00 Slow blink.
+7.00–7.33 Eyes open; chin up; lips parted; tiny head turn to screen-right.
+7.33–8.00 Head turns three-quarter to screen-left, lips parted, then the corners of her mouth lift into a soft smile.
+8.00–8.33 Soft smile, front teeth barely visible; a slow blink with the smile.
+8.33–8.67 Eyes open on the lens; small smile with a hint of teeth; head tilts further to screen-left.
+8.67–9.25 Head returns toward frontal; the smile settles, closed and soft.
+9.25–10.00 She holds a closed-lip soft smile and a warm confident gaze into the lens. Final frame: this held close-up. Hard end.
+
+ACTING: every change is gradual, eyes react before the mouth, no jumps between expressions. Natural blinks only where written.
+SOUND: silent (Bella adds the sound).
+
+NEGATIVE: no face change or drift, no second person, no extra hands or fingers, no rings or jewellery that are not in @image1,
+no text, no logo, no cuts, no slow motion, no beauty filter, no plastic skin, no darker face, no exaggerated grimace,
+no added props or actions, nothing that is not in this timeline.
+
+HARD RULES: face, nose and lips exactly as in @image1; one continuous take; every beat above in this order and timing,
+none dropped, merged, stretched or added; @video1 gives motion only.
