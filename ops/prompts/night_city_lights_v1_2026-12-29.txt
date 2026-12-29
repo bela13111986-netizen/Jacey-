@@ -1,0 +1,68 @@
+NIGHT CITY LIGHTS — 1:1 remake of Bella's reference (29.12)
+Reference: assets/refs_incoming/photo_animate/ref_photo_animate_2026-12-29.mp4 (720x1280, 30 fps, 10.0 s)
+ONE continuous shot, no cuts (scene detection: 0 cuts). Broken down at 12 fps.
+Face: assets/jacey_MASTER_2026-12-13.jpg (white ribbed tank, long loose waves — matches the reference outfit).
+Photo is NOT made in Higgsfield (Bella's rule): Bella makes it herself elsewhere with PROMPT 1.
+Video: Seedance 2.5 omni_reference, 9:16, 480p, 10 s. STATUS: NOT LAUNCHED.
+
+=== BREAKDOWN @12 fps (screen-left / screen-right as seen) ===
+Setting: night, on a grassy hilltop above a city; the city lights below are big soft bokeh discs (warm amber + a few cool blue).
+A dark, very out-of-focus foreground shape fills the bottom-left corner (camera shoots past it). She wears a white ribbed tank, a thin
+gold chain on her neck, long loose dark hair; at the end low-rise blue jeans show at the waist.
+0.00–0.33  Close-up, three-quarter, face turned to screen-right, eyes up and off to screen-right; lips parted mid-word, a soft smile, teeth showing.
+0.33–2.00  Lips close; calm soft face, gaze still up-right toward the lights, tiny breathing movement. Camera almost still.
+2.00–2.25  Eyes lower; head tilts slightly down.
+2.25–3.75  Looking down, eyelids lowered, lips closed, thoughtful, quiet. Slight drift.
+3.83–5.67  Eyes lift again up to screen-right; calm, open face, lips together, a faint dreamy look.
+5.75–6.25  Eyes close; lips part softly (a slow exhale).
+6.25–6.92  Head lowers, eyes stay closed, a small private smile.
+7.00–7.33  She turns her head and body away to screen-right: three-quarter back, then profile, then the back of her head.
+7.33–8.00  Back of her head fills frame; camera starts pulling back.
+8.00–10.00 Camera keeps pulling back and slightly down: her long hair, bare shoulders and the white tank from behind; by 9.6 the top of her
+           jeans; she stands still facing the city lights. End on this back view.
+
+=== PROMPT 1 — PHOTO (first frame) — for Bella to make outside Higgsfield ===
+Use @image1 (Jacey) as the only face and identity. Keep her face exactly as in @image1: same eyes, brows, nose, lips, jaw, skin and age;
+her nose exactly as in @image1, never smaller or refined; her lips exactly as in @image1, never thinner. Hair and white ribbed tank top
+exactly as in @image1, plus a very thin delicate gold chain necklace.
+Vertical 9:16 close-up portrait, three-quarter view: her face turned to the right of frame, eyes looking up and off to the right, lips
+softly parted in a small gentle smile, upper teeth just visible. Shot at night on a grassy hilltop above a city: the city lights behind her
+are large soft bokeh circles, mostly warm amber with a few soft blue ones, against a deep night-blue sky. A dark, very blurred foreground
+shape softly frames the bottom-left corner. Her face is softly and evenly lit from the front, bright and clear, with the same skin tone,
+glow and dewy sheen as in @image1, never darker than @image1. Real skin with pores and a light natural sheen, no beauty filter, no plastic
+skin, no HDR. Natural photographic look, shallow depth of field, focus on her eyes. No text, no logo, no other people.
+
+=== PROMPT 2 — VIDEO, Seedance 2.5 Omni Reference ===
+REFERENCES:
+@image1 = START FRAME: Bella's approved photo from PROMPT 1 (the clip begins exactly on it).
+@image2 = Jacey's face reference (jacey_MASTER). SHE ALWAYS means @image2.
+@video1 = Bella's reference clip with the face masked: use it ONLY for camera movement, timing, head and body motion.
+Never take face, hair, skin, clothes, location or light from @video1.
+
+IDENTITY LOCK: her face exactly as in @image2 in every frame: same eyes, brows, nose, lips, jaw, chin, skin and age. Her nose exactly as in
+@image2, never smaller, never straightened or refined. Her lips exactly as in @image2, never thinner. Hair, white ribbed tank, gold chain,
+location and light exactly as in @image1. Her face stays bright and evenly lit as in @image1, never darker or greyer. Real living skin with
+pores and a light healthy sheen; never plastic or waxy.
+
+SHOT: ONE continuous 10-second take, vertical 9:16. Close-up for 0–7 s with only a gentle handheld drift; 7.3–10 s a slow smooth pull-back
+and slightly down to a medium back view. No cuts. City lights stay soft bokeh; the dark blurred foreground shape stays in the bottom-left
+until the pull-back.
+
+TIMELINE (screen-right = the direction of the city lights she looks at):
+0.00–0.33 Three-quarter close-up exactly as @image1: eyes up and off to screen-right, lips parted mid-word, soft smile.
+0.33–2.00 Her lips close; calm soft face, gaze stays up toward the lights; only gentle breathing.
+2.00–2.25 Her eyes lower and her head tilts slightly down.
+2.25–3.75 She looks down, eyelids lowered, lips closed, quiet and thoughtful.
+3.75–5.67 Her eyes lift again up toward screen-right; calm, open, faintly dreamy face, lips together.
+5.67–6.25 Her eyes close and her lips part softly in a slow exhale.
+6.25–7.00 Her head lowers, eyes still closed, a small private smile.
+7.00–7.33 She turns her head and body away to screen-right: three-quarter back, profile, then the back of her head.
+7.33–8.00 The back of her head fills the frame; the camera begins to pull back.
+8.00–10.00 The camera keeps pulling back and slightly down: her long hair, shoulders and white tank from behind, the top of her blue jeans
+appears by 9.6 s; she stands still facing the glowing city lights. Final frame: this back view. Hard end.
+
+ACTING: every change is slow and gradual; the eyes move before the head; no sudden jumps. No talking after 0.33 s. Nobody looks into the lens.
+SOUND: silent (Bella adds the sound).
+NEGATIVE: no face change or drift, no older or darker face, no second person, no extra hands, no text, no logo, no cuts, no slow motion,
+no beauty filter, no added props or actions, nothing that is not in this timeline.
+HARD RULES: face, nose and lips exactly as in @image2; start exactly on @image1; one continuous take; every beat in this order and timing.
