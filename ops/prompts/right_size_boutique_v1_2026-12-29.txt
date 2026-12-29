@@ -1,0 +1,92 @@
+THE RIGHT SIZE — boutique scene, 20 s (Bella's script, 29.12)
+Model: Seedance 2.5, 9:16, 480p, 20 s. STATUS: NOT LAUNCHED — script + text storyboard first, then Bella's "да".
+Brand: fashion / boutique. Product moment: the scarlet-red evening dress. Hook: Jacey's face in the first 2 s.
+End frame: Jacey beside the red dress, clean ivory wall above her for a logo.
+Caption ends: "Brands: this could be your product. DM for collabs".
+
+CHANGES vs Bella's draft (need her OK):
+- The saleswoman's "younger woman" line does not read with Jacey's young face, so the beat is now about the dress being bold.
+- Removed every word that ages or darkens the face (mature, natural age, facial lines, film grain, shadows, side window light).
+- 30 s / 7 shots -> 20 s / 6 shots; Jacey never shares a close shot with another face.
+
+=== PROMPT ===
+REFERENCES (load in this order):
+@image1 = Jacey Moretti, her face. SHE / JACEY ALWAYS means @image1.
+@image2 = Jacey's outfit and handbag.
+@image3 = the gentleman. HE ALWAYS means @image3.
+@image4 = the boutique.
+@image5 = the saleswoman.
+Never merge faces. Each person keeps only their own face. DO NOT use any reference as the first frame.
+
+IDENTITY LOCK (every shot): Jacey's face exactly as in @image1: same eyes, brows, nose, lips, jaw, chin and skin, the same age as in @image1.
+Her nose exactly as in @image1, never smaller, never straightened or refined. Her lips exactly as in @image1, never thinner.
+Hair exactly as in @image1. Clothes and handbag exactly as in @image2, unchanged all film. Black handbag always in her LEFT hand.
+The gentleman exactly as in @image3, the saleswoman exactly as in @image5, clothes as in their photos.
+Room, furniture, colours and light exactly as in @image4.
+Faces bright from the front with the same light, colour and dewy sheen as in @image1, never darker, greyer, older or more orange.
+Windows never brighter than the faces. Real living skin with pores and a light healthy sheen; never plastic or waxy. No beauty filter.
+
+STORY: Jacey shops alone in an elegant boutique. A seated gentleman she has never met waits with a magazine.
+She asks about a scarlet-red evening dress; the saleswoman hints it is too bold for her; Jacey answers with calm dry wit.
+The gentleman, overhearing, goes from indifference to amused fascination. They never talk; one brief glance only.
+FINAL GOAL: the viewer sees a confident woman who chooses for herself, and wants that red dress.
+
+GEOGRAPHY (keep the 180-degree axis): brass rack with the red dress at the back-left; walnut counter back-right;
+upholstered bench on the RIGHT side, the gentleman seated on it about 4 m from Jacey, body angled to the room centre.
+Jacey stands by the rack; the saleswoman about 1 m in front of her, slightly to her right. Jacey looks screen-right toward
+the saleswoman; the saleswoman looks screen-left; the gentleman looks screen-left toward both women.
+
+CAMERA: eye level, natural cinematic coverage, motivated hard cuts on speakers and reactions, 50 mm look for mediums,
+85 mm look for close-ups, gentle background softness only. 6 shots, durations locked below; none dropped, merged or added.
+
+TIMELINE:
+SHOT 1 | 0.0–4.0 | Jacey, three-quarter medium close-up, 50 mm look, slow small push-in.
+  0.0–1.2 Her face fills the upper frame: she studies the scarlet-red dress on the brass rack, a small pleased smile. In the soft background right, the gentleman sits reading.
+  1.2–2.0 Her RIGHT hand touches the dress's sleeve; handbag in her LEFT hand.
+  2.0–2.4 She turns her head screen-right toward the approaching saleswoman.
+  2.4–3.8 JACEY (calm, friendly, ordinary): "Do you have this in my size?"
+  3.8–4.0 She waits, relaxed.
+SHOT 2 | 4.0–7.0 | Saleswoman, clean single medium close-up, 50 mm look, static. Jacey not in frame.
+  4.0–4.6 Her eyes go to the dress, then move to Jacey and give a brief polite assessing look down and up.
+  4.6–5.0 A small pause, professional half smile.
+  5.0–6.6 SALESWOMAN (polite, faintly condescending): "It's a very bold dress."
+  6.6–7.0 She holds the polite smile.
+SHOT 3 | 7.0–9.0 | Gentleman on the bench, medium close-up, 85 mm look, static, magazine in the lower foreground.
+  7.0–7.6 His eyes stop on the page.
+  7.6–8.6 He slowly lifts his gaze screen-left toward the women; brows rise a little: mild surprise, quiet curiosity. No smile yet.
+  8.6–9.0 He stays still, listening.
+SHOT 4 | 9.0–13.0 | Jacey, three-quarter close-up (head and shoulders), 85 mm look, completely still camera.
+  9.0–9.8 She looks at the saleswoman, composed; one eyebrow lifts very slightly. Not offended.
+  9.8–11.6 JACEY (dry, calm, a hint of a smile): "Good. I'm a very bold woman."
+  11.6–13.0 She holds the look, a tiny confident smile.
+SHOT 5 | 13.0–15.5 | Gentleman, same framing and light as shot 3.
+  13.0–13.8 A small genuine smile reaches the corners of his mouth.
+  13.8–14.6 He glances down at his magazine to hide it; one quiet chuckle.
+  14.6–15.5 He looks back screen-left at Jacey, openly fascinated. He never speaks.
+SHOT 6 | 15.5–20.0 | Jacey beside the red dress, medium shot, 50 mm look, static; ivory wall clear above her head.
+  15.5–16.2 She hears the chuckle and glances screen-right toward him for under a second; their eyes meet; a tiny knowing smile.
+  16.2–16.6 She turns back to the saleswoman (off frame, screen-right).
+  16.6–17.8 JACEY (light, certain): "I'll take the red one." Her free RIGHT hand gestures to the dress.
+  17.8–20.0 She stays beside the red dress, calm and pleased, eyes off-camera. Final frame: Jacey and the scarlet dress, clean wall above. Hard cut.
+
+ACTING: event -> reaction -> pause -> response; eyes react before the mouth; every reaction answers a spoken line.
+Jacey never embarrassed, never aggressive. The gentleman never stares from the start, never flirts openly.
+The saleswoman is polite, not a villain. No mugging, no wink, no exaggerated eyebrow acting. Nobody looks into the camera.
+
+EXACT DIALOGUE (only these, each once, natural American English, lip sync on the speaker):
+JACEY: "Do you have this in my size?"
+SALESWOMAN: "It's a very bold dress."
+JACEY: "Good. I'm a very bold woman."
+JACEY: "I'll take the red one."
+The gentleman: one quiet chuckle only. No other words, no narration, no music, no subtitles.
+SOUND: quiet boutique room tone, soft distant street, fabric rustle, magazine page, soft steps on carpet.
+
+PHYSICAL CONTINUITY: exactly one Jacey, one gentleman, one saleswoman. The gentleman stays seated with one magazine.
+One black handbag in Jacey's left hand all film. The red dress stays on the rack. Furniture never moves.
+
+NEGATIVE: no face change or drift, no older or darker face, no faces merging, no extra people, no duplicated hands or bags,
+no disappearing handbag, no outfit change, no text, no logos, no on-screen graphics, no phones, no slow motion,
+no added props or actions, nothing that is not in this timeline.
+
+HARD RULES: Jacey's face, nose and lips exactly as in @image1, never older; faces bright as in @image1;
+6 shots with the durations above; only the four lines; final frame Jacey with the red dress.
