@@ -3,7 +3,7 @@ Model: Muse (Bella generates herself). 2 parts x 15 s, 9:16.
 Camera: 1:1 with the original reel assets/refs_incoming/talk_remake/ref_talk_2026-12-31.mp4 (cuts measured by frame difference):
 0.90 1.83 3.80 5.07 6.77 6.93 7.23 8.30 9.77 11.63 12.40 | 15.07 16.03 16.63 19.10 19.80 20.80 21.73 22.73 23.70 25.10 26.23 27.07 (end 29.63)
 Part 1 = original 0.00–15.07 (11 shots). Part 2 = original 15.07–29.63 (12 shots), times below are local (0 = 15.07).
-Refs: @image1 Jacey face (jacey_face_2026-12-31.png — Bella to confirm), @image2 David, @image3 Jacey's dress, @image4 beach,
+Refs: @image1 Jacey face (jacey_face_2026-12-31.png — confirmed by Bella 31.12), @image2 David, @image3 Jacey's dress, @image4 beach,
 @image5 Moët Ice Impérial, @image6 glass.
 STATUS: prompts only, nothing launched.
 
@@ -53,4 +53,4 @@ SHOT 12 | 12.00–15.00 | Medium two-shot, then a smooth pull-back and slight ri
 ACTING: natural, spontaneous, genuine eye contact, real laughter; the kiss soft and natural. Nobody looks into the lens.
 DIALOGUE: only the three lines above, word for word, natural English, lip-synced. No other words, no narration, no subtitles, no "I love you".
 SOUND: no music at all. Only loud, rich, realistic fireworks (booms, crackles, whistles), waves, distant crowd cheering, the cork pop, champagne pouring, the clink of glasses, their laughter.
-NEGATIVE: no face change or drift, no merged faces, no extra people close to them, no outfit change, no duplicated bottle or glasses, no liquid on their faces, no text except the bottle label, no slow motion, no added props or actions.
+NEGATIVE: no face change or drift, no merged faces, no extra people close to them (only the unseen person's hand in shots 10–11), no outfit change, no duplicated bottle or glasses, no liquid on their faces, no text except the bottle label, no slow motion, no added props or actions.
