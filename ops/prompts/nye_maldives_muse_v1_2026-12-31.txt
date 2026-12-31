@@ -1,0 +1,54 @@
+MORE NIGHTS LIKE THIS — Jacey & David, NYE Maldives (Bella's script, 31.12)
+Model: Muse (Bella generates herself). 2 parts x 15 s, 9:16.
+Camera: 1:1 with the original reel assets/refs_incoming/talk_remake/ref_talk_2026-12-31.mp4 (cuts measured by frame difference):
+0.90 1.83 3.80 5.07 6.77 6.93 7.23 8.30 9.77 11.63 12.40 | 15.07 16.03 16.63 19.10 19.80 20.80 21.73 22.73 23.70 25.10 26.23 27.07 (end 29.63)
+Part 1 = original 0.00–15.07 (11 shots). Part 2 = original 15.07–29.63 (12 shots), times below are local (0 = 15.07).
+Refs: @image1 Jacey face (jacey_face_2026-12-31.png — Bella to confirm), @image2 David, @image3 Jacey's dress, @image4 beach,
+@image5 Moët Ice Impérial, @image6 glass.
+STATUS: prompts only, nothing launched.
+
+=== PART 1 (0–15 s) ===
+@image1 is Jacey, @image2 is David, @image3 is Jacey's dress, @image4 is the beach.
+Jacey's face exactly as in @image1 in every shot: same eyes, brows, nose, lips, jaw, skin and age; her nose exactly as in @image1, never smaller or refined; her lips exactly as in @image1, never thinner. Hair as in @image1. Her dress exactly as in @image3. David's face, hair, beard, tattoo, white linen shirt and white trousers exactly as in @image2. Never merge their faces. The beach, sand, ocean and starry sky exactly as in @image4, New Year's Eve at midnight with big colourful fireworks bursting over the ocean. Both faces bright and clearly lit from the front, with the same skin tone and sheen as in their photos, never darker; the fireworks add only soft coloured glints. Real living skin with pores, no beauty filter, no plastic skin, no HDR.
+Vertical 9:16, 15 seconds, 11 shots with hard cuts exactly at these times. Jacey stands on the left, David on the right (keep the 180-degree axis).
+
+SHOT 1 | 0.00–0.90 | Medium two-shot from the side, waist up, fireworks bursting above them, slow push-in. They hold hands. David looks into her eyes, smiling confidently. DAVID: "You know what I want this year?" — a loud firework bursts over his words.
+SHOT 2 | 0.90–1.83 | Close-up of Jacey over David's shoulder (his shoulder soft in the foreground, screen-right). She leans closer, smiling, her free hand raised to her ear. JACEY: "What? I can't hear you!"
+SHOT 3 | 1.83–3.80 | Reverse close-up of David over Jacey's shoulder (her hair soft in the foreground, screen-left); the camera gently follows his head. He laughs and repeats, louder. DAVID: "I said, do you know what I want this year?" On "this year" he lifts one arm toward the fireworks.
+SHOT 4 | 3.80–5.07 | Low shot at their feet: a wave rushes in around their ankles; the camera tilts up smoothly to a medium two-shot as she laughs and holds onto him, fireworks above.
+SHOT 5 | 5.07–6.77 | Close medium two-shot, faces close, fireworks behind. Jacey lowers her hand onto his chest, looks into his eyes with a mischievous smile. JACEY: "Surprise me."
+SHOT 6 | 6.77–6.93 | Same two-shot from a slightly different angle: she smiles up at him.
+SHOT 7 | 6.93–8.30 | Medium two-shot: she touches his face lightly, playful; he smiles.
+SHOT 8 | 8.30–9.77 | Close-up of David over her shoulder; his voice warm and close. DAVID: "More nights like this."
+SHOT 9 | 9.77–11.63 | Medium two-shot from the side, both in frame to the thighs, waves at their feet; he draws her closer by the waist. DAVID: "More trouble with you."
+SHOT 10 | 11.63–12.40 | Atmospheric extreme wide: the whole beach, the ocean and the fireworks with their reflections; the couple small in the centre, embracing.
+SHOT 11 | 12.40–15.00 | Close-up of David, her hand resting on his chest in the foreground, slow push-in. He looks up at the fireworks, then down into her eyes, confident and tender. DAVID (13.6–14.8): "And a lot more of this." On the last word he brings his face closer to hers. Cut just before the kiss.
+
+ACTING: eyes react before the mouth; every reaction answers a line; natural laughter and breathing. Jacey alive, playful, self-assured; David confident and charming. Nobody looks into the lens.
+DIALOGUE: only the five lines above, word for word, in natural English, lip-synced. No other words, no narration, no subtitles, no "I love you".
+SOUND: ocean waves, loud realistic fireworks, distant celebration, their voices.
+NEGATIVE: no face change or drift, no merged faces, no extra people close to them, no outfit change, no text, no logos, no slow motion, no added props or actions.
+
+=== PART 2 (15–30 s) ===
+Direct continuation of the previous clip: same people, outfits, beach, light and positions (Jacey left, David right).
+@image1 is Jacey, @image2 is David, @image3 is Jacey's dress, @image4 is the beach, @image5 is the champagne bottle, @image6 is the glass.
+Jacey's face exactly as in @image1 in every shot: same eyes, brows, nose, lips, jaw, skin and age; her nose exactly as in @image1, never smaller or refined; her lips exactly as in @image1, never thinner. Hair as in @image1. Her dress exactly as in @image3. David exactly as in @image2. Never merge their faces. Beach exactly as in @image4, New Year's midnight, big colourful fireworks over the ocean. The bottle exactly as in @image5, label readable; the two glasses exactly as in @image6, empty until he pours. Both faces bright and clearly lit from the front as in their photos, never darker; fireworks add only soft coloured glints. Real living skin with pores, no beauty filter, no HDR.
+Vertical 9:16, 15 seconds, 12 shots with hard cuts exactly at these times.
+
+SHOT 1 | 0.00–0.96 | Medium two-shot from the side, fireworks behind: David kisses Jacey; she kisses him back, her free hand on his cheek.
+SHOT 2 | 0.96–1.56 | Close-up of David over her shoulder: their lips part; he smiles.
+SHOT 3 | 1.56–4.03 | Medium shot of David from behind Jacey's shoulder (her hair and cheek soft in the foreground, screen-left), fireworks behind him. He listens, smiling. JACEY (1.9–4.6, amused): "Now that's a New Year's resolution I can support."
+SHOT 4 | 4.03–4.73 | Medium two-shot from the side: she finishes the line, smiling into his eyes.
+SHOT 5 | 4.73–5.73 | Close-up of David, his hand around her waist: he smiles confidently. DAVID: "Then let's make it a habit."
+SHOT 6 | 5.73–6.66 | Medium two-shot: she takes his face gently in both hands.
+SHOT 7 | 6.66–7.66 | Close-up of Jacey over his shoulder, her hand on his cheek, eyes sparkling, knowing smile. JACEY: "That part I heard."
+SHOT 8 | 7.66–8.63 | Close-up of David, her hands on his face: they both laugh and lean toward each other.
+SHOT 9 | 8.63–10.03 | Medium two-shot, a big firework bursting right behind them: a slow, beautiful, tender kiss, her hands on his face, his arms around her waist.
+SHOT 10 | 10.03–11.16 | Close-up of Jacey over his shoulder: she laughs happily; a hand of an unseen person reaches in from the edge of the frame holding the two empty glasses, and she takes them, one in each hand. The person is never seen, only the hand and forearm.
+SHOT 11 | 11.16–12.00 | Close-up of David: the same unseen hand reaches in from the edge of the frame and gives him the champagne bottle; he shakes it, the cork pops and a burst of foam shoots up toward the fireworks; he laughs.
+SHOT 12 | 12.00–15.00 | Medium two-shot, then a smooth pull-back and slight rise: he pours champagne into both glasses she holds (12.0–13.4), they clink glasses (13.6–14.0) and hold them up under the fireworks, smiling at each other, the bottle label toward the camera; the camera keeps pulling back over the ocean and the fireworks. Hard cut at exactly 15 s.
+
+ACTING: natural, spontaneous, genuine eye contact, real laughter; the kiss soft and natural. Nobody looks into the lens.
+DIALOGUE: only the three lines above, word for word, natural English, lip-synced. No other words, no narration, no subtitles, no "I love you".
+SOUND: waves, loud fireworks, the cork pop, champagne pouring, the clink of glasses, distant celebration, their laughter.
+NEGATIVE: no face change or drift, no merged faces, no extra people close to them, no outfit change, no duplicated bottle or glasses, no liquid on their faces, no text except the bottle label, no slow motion, no added props or actions.
